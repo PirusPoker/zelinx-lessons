@@ -1,0 +1,2351 @@
+{
+ "code": "3.2.2e",
+ "title": "The Charge of the Light Brigade",
+ "poet": "Alfred, Lord Tennyson",
+ "eyebrow": "AQA Power and Conflict · Poem 5 of 15",
+ "context": "written 1854, weeks after the Battle of Balaclava",
+ "publicDomain": true,
+ "categories": [
+  {
+   "id": "language",
+   "label": "Language & imagery",
+   "hue": "yellow"
+  },
+  {
+   "id": "death",
+   "label": "Death & religion",
+   "hue": "pink"
+  },
+  {
+   "id": "repetition",
+   "label": "Repetition & structure",
+   "hue": "green"
+  },
+  {
+   "id": "sound",
+   "label": "Sound & rhyme",
+   "hue": "blue"
+  },
+  {
+   "id": "power",
+   "label": "Power, command & blame",
+   "hue": "orange"
+  },
+  {
+   "id": "syntax",
+   "label": "Syntax & grammar",
+   "hue": "purple"
+  },
+  {
+   "id": "meter",
+   "label": "Meter & rhythm",
+   "hue": "lilac"
+  }
+ ],
+ "meter": {
+  "name": "Dactylic dimeter",
+  "explain": "Two feet per line, mostly dactyls. Many lines are **catalectic** (the last foot is cut short to a trochee). Both feet are **falling** (stress first), so every line pounds like a hoof and then drops away.",
+  "feet": [
+   {
+    "name": "Dactyl",
+    "marks": "/ – –",
+    "say": "DUM-da-da"
+   },
+   {
+    "name": "Trochee",
+    "marks": "/ –",
+    "say": "DUM-da"
+   },
+   {
+    "name": "Spondee",
+    "marks": "/ /",
+    "say": "DUM-DUM"
+   }
+  ],
+  "example": {
+   "stress": "/--|/-",
+   "syl": [
+    "Rode",
+    "the",
+    "six",
+    "hun",
+    "~dred"
+   ]
+  }
+ },
+ "stanzas": [
+  {
+   "label": "I",
+   "summary": "The brigade is already riding; an unnamed commander orders the charge.",
+   "rhythm": "Line 1 = shape A (full gallop). Lines 2, 4, 8 = shape B: cut short, ending on a weak, falling beat. Lines 3 and 7 add a final stress that lands hard on “Death”. Lines 5–6, the order, end on stressed beats like a shout.",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Half a league, half a league,",
+     "scan": {
+      "syl": [
+       "Half",
+       "a",
+       "league,",
+       "half",
+       "a",
+       "league,"
+      ],
+      "stress": "/--|/--"
+     }
+    },
+    {
+     "n": 2,
+     "text": "Half a league onward,",
+     "scan": {
+      "syl": [
+       "Half",
+       "a",
+       "league",
+       "on",
+       "~ward,"
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 3,
+     "text": "All in the valley of Death",
+     "scan": {
+      "syl": [
+       "All",
+       "in",
+       "the",
+       "val",
+       "~ley",
+       "of",
+       "Death"
+      ],
+      "stress": "/--|/--|/"
+     }
+    },
+    {
+     "n": 4,
+     "text": "Rode the six hundred.",
+     "scan": {
+      "syl": [
+       "Rode",
+       "the",
+       "six",
+       "hun",
+       "~dred."
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 5,
+     "text": "‘Forward, the Light Brigade!",
+     "scan": {
+      "syl": [
+       "‘For",
+       "~ward,",
+       "the",
+       "Light",
+       "Bri",
+       "~gade!"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 6,
+     "text": "Charge for the guns!’ he said:",
+     "scan": {
+      "syl": [
+       "Charge",
+       "for",
+       "the",
+       "guns!’",
+       "he",
+       "said:"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 7,
+     "text": "Into the valley of Death",
+     "scan": {
+      "syl": [
+       "In",
+       "~to",
+       "the",
+       "val",
+       "~ley",
+       "of",
+       "Death"
+      ],
+      "stress": "/--|/--|/"
+     }
+    },
+    {
+     "n": 8,
+     "text": "Rode the six hundred.",
+     "scan": {
+      "syl": [
+       "Rode",
+       "the",
+       "six",
+       "hun",
+       "~dred."
+      ],
+      "stress": "/--|/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "II",
+   "summary": "The men know the order is a mistake, but obey anyway.",
+   "rhythm": "Lines 13–15 = shape C: masculine endings (reply / why / die) snap shut like drill commands. Line 12 = shape B: “blunder’d” trails off on a weak syllable, as if the speaker cannot say it firmly.",
+   "lines": [
+    {
+     "n": 9,
+     "text": "‘Forward, the Light Brigade!’",
+     "scan": {
+      "syl": [
+       "‘For",
+       "~ward,",
+       "the",
+       "Light",
+       "Bri",
+       "~gade!’"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 10,
+     "text": "Was there a man dismay’d?",
+     "scan": {
+      "syl": [
+       "Was",
+       "there",
+       "a",
+       "man",
+       "dis",
+       "~may’d?"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 11,
+     "text": "Not tho’ the soldier knew",
+     "scan": {
+      "syl": [
+       "Not",
+       "tho’",
+       "the",
+       "sol",
+       "~dier",
+       "knew"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 12,
+     "text": "Some one had blunder’d:",
+     "scan": {
+      "syl": [
+       "Some",
+       "one",
+       "had",
+       "blun",
+       "~der’d:"
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 13,
+     "text": "Theirs not to make reply,",
+     "scan": {
+      "syl": [
+       "Theirs",
+       "not",
+       "to",
+       "make",
+       "re",
+       "~ply,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 14,
+     "text": "Theirs not to reason why,",
+     "scan": {
+      "syl": [
+       "Theirs",
+       "not",
+       "to",
+       "rea",
+       "~son",
+       "why,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 15,
+     "text": "Theirs but to do and die:",
+     "scan": {
+      "syl": [
+       "Theirs",
+       "but",
+       "to",
+       "do",
+       "and",
+       "die:"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 16,
+     "text": "Into the valley of Death",
+     "scan": {
+      "syl": [
+       "In",
+       "~to",
+       "the",
+       "val",
+       "~ley",
+       "of",
+       "Death"
+      ],
+      "stress": "/--|/--|/"
+     }
+    },
+    {
+     "n": 17,
+     "text": "Rode the six hundred.",
+     "scan": {
+      "syl": [
+       "Rode",
+       "the",
+       "six",
+       "hun",
+       "~dred."
+      ],
+      "stress": "/--|/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "III",
+   "summary": "Surrounded by artillery, the brigade rides on bravely into the guns.",
+   "rhythm": "Lines 18–20 = shape A, the only run of pure dactylic dimeter in the poem: a regular, relentless barrage. Lines 22–25 = shape C, hammering stresses onto “shell”, “well”, “Death”, “Hell”.",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Cannon to right of them,",
+     "scan": {
+      "syl": [
+       "Can",
+       "~non",
+       "to",
+       "right",
+       "of",
+       "them,"
+      ],
+      "stress": "/--|/--"
+     }
+    },
+    {
+     "n": 19,
+     "text": "Cannon to left of them,",
+     "scan": {
+      "syl": [
+       "Can",
+       "~non",
+       "to",
+       "left",
+       "of",
+       "them,"
+      ],
+      "stress": "/--|/--"
+     }
+    },
+    {
+     "n": 20,
+     "text": "Cannon in front of them",
+     "scan": {
+      "syl": [
+       "Can",
+       "~non",
+       "in",
+       "front",
+       "of",
+       "them"
+      ],
+      "stress": "/--|/--"
+     }
+    },
+    {
+     "n": 21,
+     "text": "Volley’d and thunder’d;",
+     "scan": {
+      "syl": [
+       "Vol",
+       "~ley’d",
+       "and",
+       "thun",
+       "~der’d;"
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 22,
+     "text": "Storm’d at with shot and shell,",
+     "scan": {
+      "syl": [
+       "Storm’d",
+       "at",
+       "with",
+       "shot",
+       "and",
+       "shell,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 23,
+     "text": "Boldly they rode and well,",
+     "scan": {
+      "syl": [
+       "Bold",
+       "~ly",
+       "they",
+       "rode",
+       "and",
+       "well,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 24,
+     "text": "Into the jaws of Death,",
+     "scan": {
+      "syl": [
+       "In",
+       "~to",
+       "the",
+       "jaws",
+       "of",
+       "Death,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 25,
+     "text": "Into the mouth of Hell",
+     "scan": {
+      "syl": [
+       "In",
+       "~to",
+       "the",
+       "mouth",
+       "of",
+       "Hell"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 26,
+     "text": "Rode the six hundred.",
+     "scan": {
+      "syl": [
+       "Rode",
+       "the",
+       "six",
+       "hun",
+       "~dred."
+      ],
+      "stress": "/--|/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "IV",
+   "summary": "The brigade reaches the guns and fights, then turns back with heavy losses.",
+   "rhythm": "Longest stanza (12 lines) = the chaos of battle. Spondees (“Flash’d all”, “Right thro’”) add weight, while triple rhymes speed it up. At “but not / Not” the sentence spills over the line break and the rhythm stumbles.",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Flash’d all their sabres bare,",
+     "scan": {
+      "syl": [
+       "Flash’d",
+       "all",
+       "their",
+       "sa",
+       "~bres",
+       "bare,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 28,
+     "text": "Flash’d as they turn’d in air",
+     "scan": {
+      "syl": [
+       "Flash’d",
+       "as",
+       "they",
+       "turn’d",
+       "in",
+       "air"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 29,
+     "text": "Sabring the gunners there,",
+     "scan": {
+      "syl": [
+       "Sa",
+       "~bring",
+       "the",
+       "gun",
+       "~ners",
+       "there,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 30,
+     "text": "Charging an army, while",
+     "scan": {
+      "syl": [
+       "Char",
+       "~ging",
+       "an",
+       "ar",
+       "~my,",
+       "while"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 31,
+     "text": "All the world wonder’d:",
+     "scan": {
+      "syl": [
+       "All",
+       "the",
+       "world",
+       "won",
+       "~der’d:"
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 32,
+     "text": "Plunged in the battery-smoke",
+     "scan": {
+      "syl": [
+       "Plunged",
+       "in",
+       "the",
+       "bat",
+       "~ter",
+       "~y-",
+       "~smoke"
+      ],
+      "stress": "/--|/--|/"
+     }
+    },
+    {
+     "n": 33,
+     "text": "Right thro’ the line they broke;",
+     "scan": {
+      "syl": [
+       "Right",
+       "thro’",
+       "the",
+       "line",
+       "they",
+       "broke;"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 34,
+     "text": "Cossack and Russian",
+     "scan": {
+      "syl": [
+       "Cos",
+       "~sack",
+       "and",
+       "Rus",
+       "~sian"
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 35,
+     "text": "Reel’d from the sabre-stroke",
+     "scan": {
+      "syl": [
+       "Reel’d",
+       "from",
+       "the",
+       "sa",
+       "~bre-",
+       "~stroke"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 36,
+     "text": "Shatter’d and sunder’d.",
+     "scan": {
+      "syl": [
+       "Shat",
+       "~ter’d",
+       "and",
+       "sun",
+       "~der’d."
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 37,
+     "text": "Then they rode back, but not",
+     "scan": {
+      "syl": [
+       "Then",
+       "they",
+       "rode",
+       "back,",
+       "but",
+       "not"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 38,
+     "text": "Not the six hundred.",
+     "scan": {
+      "syl": [
+       "Not",
+       "the",
+       "six",
+       "hun",
+       "~dred."
+      ],
+      "stress": "/--|/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "V",
+   "summary": "The survivors ride back through the same fire. Many men and horses fall.",
+   "rhythm": "Line 41 is shape B (5 syllables) where lines 39–40 were shape A (6 syllables): the pattern is literally one beat short, like the missing men.",
+   "lines": [
+    {
+     "n": 39,
+     "text": "Cannon to right of them,",
+     "scan": {
+      "syl": [
+       "Can",
+       "~non",
+       "to",
+       "right",
+       "of",
+       "them,"
+      ],
+      "stress": "/--|/--"
+     }
+    },
+    {
+     "n": 40,
+     "text": "Cannon to left of them,",
+     "scan": {
+      "syl": [
+       "Can",
+       "~non",
+       "to",
+       "left",
+       "of",
+       "them,"
+      ],
+      "stress": "/--|/--"
+     }
+    },
+    {
+     "n": 41,
+     "text": "Cannon behind them",
+     "scan": {
+      "syl": [
+       "Can",
+       "~non",
+       "be",
+       "~hind",
+       "them"
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 42,
+     "text": "Volley’d and thunder’d;",
+     "scan": {
+      "syl": [
+       "Vol",
+       "~ley’d",
+       "and",
+       "thun",
+       "~der’d;"
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 43,
+     "text": "Storm’d at with shot and shell,",
+     "scan": {
+      "syl": [
+       "Storm’d",
+       "at",
+       "with",
+       "shot",
+       "and",
+       "shell,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 44,
+     "text": "While horse and hero fell,",
+     "scan": {
+      "syl": [
+       "While",
+       "horse",
+       "and",
+       "he",
+       "~ro",
+       "fell,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 45,
+     "text": "They that had fought so well",
+     "scan": {
+      "syl": [
+       "They",
+       "that",
+       "had",
+       "fought",
+       "so",
+       "well"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 46,
+     "text": "Came thro’ the jaws of Death",
+     "scan": {
+      "syl": [
+       "Came",
+       "thro’",
+       "the",
+       "jaws",
+       "of",
+       "Death"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 47,
+     "text": "Back from the mouth of Hell,",
+     "scan": {
+      "syl": [
+       "Back",
+       "from",
+       "the",
+       "mouth",
+       "of",
+       "Hell,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 48,
+     "text": "All that was left of them,",
+     "scan": {
+      "syl": [
+       "All",
+       "that",
+       "was",
+       "left",
+       "of",
+       "them,"
+      ],
+      "stress": "/--|/--"
+     }
+    },
+    {
+     "n": 49,
+     "text": "Left of six hundred.",
+     "scan": {
+      "syl": [
+       "Left",
+       "of",
+       "six",
+       "hun",
+       "~dred."
+      ],
+      "stress": "/--|/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "VI",
+   "summary": "The poet steps out of the story and commands us to honour the men.",
+   "rhythm": "Shortest stanza (6 lines): stanza lengths run 8 / 9 / 9 / 12 / 11 / 6. Lines 50, 51, 53, 54 = shape C, strong final stresses for a ringing, ceremonial close. The poem ends on the falling shape B: “Noble six hundred!”",
+   "lines": [
+    {
+     "n": 50,
+     "text": "When can their glory fade?",
+     "scan": {
+      "syl": [
+       "When",
+       "can",
+       "their",
+       "glo",
+       "~ry",
+       "fade?"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 51,
+     "text": "O the wild charge they made!",
+     "scan": {
+      "syl": [
+       "O",
+       "the",
+       "wild",
+       "charge",
+       "they",
+       "made!"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 52,
+     "text": "All the world wonder’d.",
+     "scan": {
+      "syl": [
+       "All",
+       "the",
+       "world",
+       "won",
+       "~der’d."
+      ],
+      "stress": "/--|/-"
+     }
+    },
+    {
+     "n": 53,
+     "text": "Honour the charge they made!",
+     "scan": {
+      "syl": [
+       "Hon",
+       "~our",
+       "the",
+       "charge",
+       "they",
+       "made!"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 54,
+     "text": "Honour the Light Brigade,",
+     "scan": {
+      "syl": [
+       "Hon",
+       "~our",
+       "the",
+       "Light",
+       "Bri",
+       "~gade,"
+      ],
+      "stress": "/--|/-|/"
+     }
+    },
+    {
+     "n": 55,
+     "text": "Noble six hundred!",
+     "scan": {
+      "syl": [
+       "No",
+       "~ble",
+       "six",
+       "hun",
+       "~dred!"
+      ],
+      "stress": "/--|/-"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1",
+   "line": 1,
+   "phrase": "Half a league, half a league,",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Epizeuxis · repetition ×3 · in medias res",
+   "body": "Epizeuxis = a phrase repeated immediately. A league ≈ 3 miles, so this counts down 1.5 miles of open ground: dread and inevitability. Starting mid-charge gives no time to think, just like the soldiers.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 2,
+     "phrase": "Half a league"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "line": 2,
+   "phrase": "onward,",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Trochee · catalexis",
+   "body": "ON-ward = / –. The line is one syllable short of two dactyls (catalectic), so it ends on a weak, falling beat. The adverb means only forwards: no retreat.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n3",
+   "line": 3,
+   "phrase": "All",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Collective “All”",
+   "body": "Unity: not one man holds back. “All” returns in line 48, when it means only the survivors.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n4",
+   "line": 3,
+   "phrase": "valley of Death",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Biblical allusion · personification",
+   "body": "Psalm 23: “the valley of the shadow of death”. In the psalm God protects; here there is **no protection**. Capital D = Death as a waiting figure. A valley = trapped, the enemy on the hills.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n5",
+   "line": 4,
+   "phrase": "Rode",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Syntactic inversion (anastrophe)",
+   "body": "Verb before subject: “Rode the six hundred”, not “The six hundred rode”. The action comes first; the subject is held back to the end of the stanza.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n6",
+   "line": 5,
+   "phrase": "‘Forward, the Light Brigade!",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Imperatives · exclamatives · direct speech",
+   "body": "Absolute authority. “he said”: the commander is **unnamed**, so nobody is blamed. “the guns” is vague (which guns?), like the confused real order. The caesura after “guns!” isolates the command.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 6,
+     "phrase": "Charge for the guns!’ he said:"
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "line": 6,
+   "phrase": "said:",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": true,
+   "tech": "Half-rhyme",
+   "body": "Brigade / said nearly rhyme but don’t: a small jarring note at the exact moment the faulty order is given.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n8",
+   "line": 7,
+   "phrase": "Into the valley of Death",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Refrain",
+   "body": "Ends stanzas I–III, then is broken in IV–VI: a ballad convention used to count the dead. “the six hundred” = a number, not names: heroic as one, but anonymous and expendable.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 8,
+     "phrase": "Rode the six hundred."
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "line": 7,
+   "phrase": "Into",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Trochee · falling meter · no anacrusis",
+   "body": "IN-to = a trochee. Every line starts on a stress (no unstressed lead-in), and dactyls and trochees are both **falling** feet. Each line strikes like a hoof, then falls away, like the men.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n10",
+   "line": 9,
+   "phrase": "‘Forward, the Light Brigade!’",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Repeated command",
+   "body": "Now it stands alone in quotation marks: the order echoes in their heads. Obedience is automatic.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n11",
+   "line": 10,
+   "phrase": "Was there a man dismay’d?",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Hypophora",
+   "body": "The poet asks a question and answers it at once (“Not…”). The interrogative is shut down by a declarative: no room for doubt. “dismay’d” = losing courage.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n12",
+   "line": 11,
+   "phrase": "Not tho’",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Emphatic negative · spondee · enjambment",
+   "body": "NOT THO’ = two stresses together (spondee), slowing the line. “knew” = they understood the order was wrong and rode anyway. The line runs on into the blunder: knowledge and mistake joined.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 11,
+     "phrase": "knew"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "line": 11,
+   "phrase": "the soldier",
+   "occurrence": 1,
+   "cat": "language",
+   "second": true,
+   "tech": "Synecdoche (generic singular)",
+   "body": "“the soldier” stands for all 600. Individuals merge into one obedient type.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n14",
+   "line": 12,
+   "phrase": "Some one had blunder’d:",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Euphemism · understatement · indefinite pronoun",
+   "body": "The **only open criticism** in the poem. “blunder’d” is a mild word for a massacre, which makes it more chilling. “Some one” refuses to name the aristocratic officers.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n15",
+   "line": 12,
+   "phrase": "blunder’d",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": true,
+   "tech": "Feminine rhyme chain",
+   "body": "blunder’d / hundred / thunder’d / wonder’d / sunder’d: two-syllable rhymes ending on a weak beat. The sound chains the men to the mistake and the guns.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n16",
+   "line": 13,
+   "phrase": "Theirs",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Anaphora · tricolon · triple rhyme",
+   "body": "Soldiers can’t answer back or question, only act and die. A drilled slogan. Class: officers think, men obey. Two readings: **praise of duty** OR **criticism of a system that silences them**.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 14,
+     "phrase": "Theirs"
+    },
+    {
+     "line": 15,
+     "phrase": "Theirs"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "line": 13,
+   "phrase": "not to make reply,",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": true,
+   "tech": "Ellipsis · possessive pronoun",
+   "body": "The verb is missing: “Theirs [is] not to make reply”. Clipped, like army orders. “Theirs”: the only thing the soldiers own is the duty to die.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n18",
+   "line": 14,
+   "phrase": "reason why,",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": true,
+   "tech": "Parallelism (isocolon)",
+   "body": "Lines 13–15 have the same length (6 syllables) and the same grammar, like a catechism learned by heart. “reason” = thinking itself is forbidden.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n19",
+   "line": 15,
+   "phrase": "do and die:",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Plosive alliteration · masculine rhyme",
+   "body": "Hard “d” sounds and monosyllables. reply / why / die end on a stress: final, like a door shutting. It’s “do **and** die”, not “or”: death is certain.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n20",
+   "line": 18,
+   "phrase": "Cannon",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Anaphora · tricolon · symploce · metonymy",
+   "body": "Same start (“Cannon”) and same end (“of them”) = symploce. Surrounded on three sides; the repetition mimics relentless fire. Metonymy: “Cannon” stands for the gunners, so the enemy is faceless.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 19,
+     "phrase": "Cannon"
+    },
+    {
+     "line": 20,
+     "phrase": "Cannon"
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "line": 18,
+   "phrase": "of them,",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": true,
+   "tech": "Epistrophe",
+   "body": "Every line ends “of them”: the soldiers become the grammatical object, the things violence is done to.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n22",
+   "line": 20,
+   "phrase": "in front of them",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Pure dactylic dimeter",
+   "body": "/ – – | / – –: six syllables, two complete dactyls. The most regular lines in the poem: an even, pounding barrage.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n23",
+   "line": 21,
+   "phrase": "Volley’d and thunder’d;",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": true,
+   "tech": "Periodic sentence · delayed verb",
+   "body": "The subject “Cannon” waits three lines for its verb (“Volley’d”). The whole stanza is **one sentence**, and “the six hundred” comes last. Suspense builds like the barrage.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n24",
+   "line": 21,
+   "phrase": "Volley’d and thunder’d;",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Onomatopoeia · natural imagery",
+   "body": "Guns like a thunderstorm: huge, godlike, unstoppable.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n25",
+   "line": 22,
+   "phrase": "Storm’d at with shot and shell,",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Sibilance · passive voice",
+   "body": "“shot and shell” hisses like bullets. “Storm’d at” = weather metaphor; the passive voice makes the men helpless targets.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n26",
+   "line": 22,
+   "phrase": "Storm’d",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Elision (syncope)",
+   "body": "“Storm’d”, “Volley’d”, “Flash’d”: the apostrophe drops the “e”, so “-ed” isn’t a separate syllable. Keeps the syllable count tight and gives an archaic, epic register.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n27",
+   "line": 23,
+   "phrase": "Boldly",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Adverb of praise",
+   "body": "Courage and skill under fire. Chivalric, knight-like.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n28",
+   "line": 23,
+   "phrase": "they rode and well,",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": true,
+   "tech": "Hyperbaton",
+   "body": "Normal order: “they rode boldly and well”. Splitting the pair and fronting “Boldly” puts courage first and sounds elevated, like epic poetry.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n29",
+   "line": 24,
+   "phrase": "Into the jaws of Death,",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Metaphor · personification · religious imagery",
+   "body": "Death as a beast with jaws. “mouth of Hell” = the medieval **hellmouth** that swallows sinners. Escalation: a valley (place) → jaws (being eaten). “Into… Into” drives them deeper.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 25,
+     "phrase": "Into the mouth of Hell"
+    }
+   ]
+  },
+  {
+   "id": "n30",
+   "line": 27,
+   "phrase": "Flash’d",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Visual imagery · anaphora",
+   "body": "Glinting swords = glamour and heroism. But sabres vs cannon = outdated weapons against artillery: **futility**. “bare” = drawn, but also exposed.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 27,
+     "phrase": "bare,"
+    },
+    {
+     "line": 28,
+     "phrase": "Flash’d"
+    }
+   ]
+  },
+  {
+   "id": "n31",
+   "line": 29,
+   "phrase": "Sabring",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Polyptoton",
+   "body": "Same root, different forms: sabres → Sabring → sabre; Charge → Charging → charge. The noun becomes a verb: the weapon becomes the action. A rare moment the soldiers attack.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n32",
+   "line": 29,
+   "phrase": "there,",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": true,
+   "tech": "Triple rhyme",
+   "body": "bare / air / there, then smoke / broke / stroke. Clustered rhymes speed the stanza up: a rush of sound in the fighting.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n33",
+   "line": 30,
+   "phrase": "Charging an army,",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": true,
+   "tech": "Present participles · futility",
+   "body": "“Sabring”, “Charging”: -ing verbs = frantic, ongoing action. A few hundred horsemen “Charging an army”: the odds are absurd.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n34",
+   "line": 30,
+   "phrase": "while",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Hyperbole · metonymy · ambiguity · enjambment",
+   "body": "“the world” = the watching public. “wonder’d” = awe, OR **wondering why**, bewildered by the blunder. The run-on “while / All” is a held breath. War as newspaper spectacle.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 31,
+     "phrase": "All the world wonder’d:"
+    }
+   ]
+  },
+  {
+   "id": "n35",
+   "line": 32,
+   "phrase": "Plunged in the battery-smoke",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Verb choice · compound noun",
+   "body": "“Plunged” = diving into water: out of control, drowning. “battery-smoke” = confusion and blindness, the fog of war.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n36",
+   "line": 33,
+   "phrase": "Right thro’",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Spondaic substitution",
+   "body": "RIGHT THRO’ = two stresses together. The doubled stress forces its way through the line, as the men break through the Russian line.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n37",
+   "line": 34,
+   "phrase": "Cossack and Russian",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Generalised enemy · metonymy",
+   "body": "The enemy is a group, not individuals. “the sabre-stroke” stands for the cavalry. “Reel’d” = staggered: a brief triumph.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 35,
+     "phrase": "Reel’d"
+    }
+   ]
+  },
+  {
+   "id": "n38",
+   "line": 36,
+   "phrase": "Shatter’d and sunder’d.",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Sibilance · binomial pair · archaic lexis",
+   "body": "Hissing “s” sounds. “X and Y” pairs run all through (shot and shell, horse and hero, do and die): a steady drumbeat. “sunder’d” = biblical, epic register.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n39",
+   "line": 37,
+   "phrase": "not",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Anadiplosis · caesura · volta",
+   "body": "A word ending one line starts the next (anadiplosis): “not / Not”, like a catch in the voice. The caesura after “back,” is a pause before the news. The refrain breaks for the first time: the turning point.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 38,
+     "phrase": "Not"
+    }
+   ]
+  },
+  {
+   "id": "n40",
+   "line": 39,
+   "phrase": "Cannon",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Structural mirroring",
+   "body": "Stanza V mirrors III almost word for word, but now retreating. The ride back is just as deadly.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 40,
+     "phrase": "Cannon"
+    },
+    {
+     "line": 41,
+     "phrase": "Cannon"
+    }
+   ]
+  },
+  {
+   "id": "n41",
+   "line": 41,
+   "phrase": "behind them",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Structural change · catalexis",
+   "body": "“in front of them” → “behind them”. Still surrounded, and the line is one syllable shorter: the rhythm itself is broken.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n42",
+   "line": 44,
+   "phrase": "horse and hero fell,",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Alliteration · euphemism · binomial pair",
+   "body": "Soft “h” sounds, like a last breath. Horse and man are equal victims. “hero” = heroic lexis. “fell” is a gentle word for died.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n43",
+   "line": 45,
+   "phrase": "They that had fought so well",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Relative clause · past perfect",
+   "body": "“They that had fought so well”: formal, archaic grammar, like an epitaph carved on a memorial.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n44",
+   "line": 46,
+   "phrase": "thro’",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Preposition change",
+   "body": "“Into” (stanza III) → “thro’… Back from”: survival, but only just. “Death” and “Hell” keep their capitals: still personified, still waiting.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 47,
+     "phrase": "Back from"
+    }
+   ]
+  },
+  {
+   "id": "n45",
+   "line": 48,
+   "phrase": "All that was left of them,",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Anadiplosis · echo · refrain",
+   "body": "“left of them, / Left”. “All” echoes line 3 but now means only the survivors. The article “the” has gone: “Left of six hundred”. The unit is no longer whole.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 49,
+     "phrase": "Left of six hundred."
+    }
+   ]
+  },
+  {
+   "id": "n46",
+   "line": 48,
+   "phrase": "left of them,",
+   "occurrence": 1,
+   "cat": "language",
+   "second": true,
+   "tech": "Pun (polysemy)",
+   "body": "“left” = what remains, but it also echoes “Cannon to left of them” (line 40). The guns’ position has become the survivors’ condition.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n47",
+   "line": 50,
+   "phrase": "When can their glory fade?",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Rhetorical question",
+   "body": "Answer: never. The poem becomes a memorial and speaks directly to the reader.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n48",
+   "line": 50,
+   "phrase": "can",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": true,
+   "tech": "Tense shift · modal verb",
+   "body": "Past-tense story (Rode, Flash’d) → present (“can… fade”) and imperatives. The event becomes a living memorial. The modal “can” asks whether fading is even possible.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n49",
+   "line": 51,
+   "phrase": "O",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Apostrophe · ambiguity",
+   "body": "“O” = elevated, ode-like exclamation. “wild” = thrilling AND reckless, out of control.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 51,
+     "phrase": "wild"
+    }
+   ]
+  },
+  {
+   "id": "n50",
+   "line": 51,
+   "phrase": "made!",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": true,
+   "tech": "Assonance · rhyme",
+   "body": "fade / made / made / Brigade: the same long “ay” sound four times, a ringing closing chord. “Brigade” rhymes back to line 5.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n51",
+   "line": 52,
+   "phrase": "All the world wonder’d.",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Repetition",
+   "body": "Repeats line 31: their fame is confirmed.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n52",
+   "line": 53,
+   "phrase": "Honour",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Imperatives · cyclical structure",
+   "body": "Mirrors “Forward, the Light Brigade!”. The poem begins and ends with an order: the commander ordered the soldiers; **now the poet orders us**.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 54,
+     "phrase": "Honour"
+    }
+   ]
+  },
+  {
+   "id": "n53",
+   "line": 53,
+   "phrase": "charge they made!",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": true,
+   "tech": "Sentence moods",
+   "body": "Six lines use every sentence type: interrogative (50), exclamatives (51, 53, 55), imperatives (53–54). Exclamation marks = a public rallying cry.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n54",
+   "line": 55,
+   "phrase": "Noble",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Epithet · irony",
+   "body": "A Homeric-style epithet. An aristocratic word given to working-class soldiers: ironic, since the nobles blundered. “six hundred” restored: in memory they are whole again.",
+   "key": true,
+   "side": "right"
+  }
+ ],
+ "sections": [
+  {
+   "kind": "table",
+   "title": "The three line shapes",
+   "key": true,
+   "intro": "Tennyson uses three rhythm patterns. Spotting which one a line uses, and why, is a top-band AO2 point.",
+   "columns": [
+    "Shape",
+    "Pattern",
+    "Example",
+    "Ending",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "A: full dimeter",
+     "/–– | /––",
+     "“Cannon to right of them”",
+     "Feminine (weak), 6 syllables",
+     "The only complete, even pattern. Used for the barrage: relentless and regular."
+    ],
+    [
+     "B: catalectic",
+     "/–– | /–",
+     "“Rode the six hundred”",
+     "Feminine (weak), 5 syllables",
+     "Dactyl + trochee: one syllable short. Every refrain line uses it, so the refrain always ends on a dying fall."
+    ],
+    [
+     "C: stressed close",
+     "/–– | /– | /",
+     "“Theirs but to do and die”",
+     "Masculine (strong), 6 syllables",
+     "Ends on a hard stress. Used for commands, slogans and the words that must hit: “Death”, “Hell”, “die”."
+    ]
+   ],
+   "after": "**AO3 link:** Tennyson said the metre came from the phrase “some one had blundered” in *The Times*. Scan it: /–– | /–, shape B. The whole poem’s rhythm grows out of the blunder."
+  },
+  {
+   "kind": "chips",
+   "title": "Pronoun journey (syntax)",
+   "cat": "syntax",
+   "chips": [
+    {
+     "text": "he",
+     "sub": "l.6"
+    },
+    {
+     "text": "the soldier",
+     "sub": "l.11"
+    },
+    {
+     "text": "Theirs",
+     "sub": "l.13–15"
+    },
+    {
+     "text": "of them",
+     "sub": "l.18–20"
+    },
+    {
+     "text": "they",
+     "sub": "l.23, 27–37"
+    },
+    {
+     "text": "their glory",
+     "sub": "l.50"
+    },
+    {
+     "text": "[you]",
+     "sub": "implied by “Honour”, l.53"
+    }
+   ],
+   "after": "Power sits with a single unnamed “he”. The soldiers are a collective “they”: they own nothing but duty (“Theirs”) and become the grammatical object of violence (“of them”). Only in the fighting are they the active subject. Finally the imperatives pull the reader in as an implied “you” who must obey."
+  },
+  {
+   "kind": "chips",
+   "title": "How the refrain changes",
+   "cat": "repetition",
+   "key": true,
+   "chips": [
+    {
+     "text": "Rode the six hundred"
+    },
+    {
+     "text": "but not / Not the six hundred"
+    },
+    {
+     "text": "Left of six hundred"
+    },
+    {
+     "text": "Noble six hundred!"
+    }
+   ],
+   "after": "“six hundred” appears seven times. The refrain tracks the deaths: whole, then broken, then only a remnant. The article “the” disappears once men are lost. In the last line memory makes them whole and “Noble” again."
+  },
+  {
+   "kind": "techniques",
+   "title": "Every technique in the poem",
+   "rows": [
+    {
+     "group": "Meter & rhythm",
+     "tech": "Dactyl",
+     "what": "A foot of one stressed + two unstressed syllables (/ – –)",
+     "example": "“Cannon to” (18)",
+     "effect": "Galloping hooves; urgency and momentum"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Trochee",
+     "what": "A foot of one stressed + one unstressed syllable (/ –)",
+     "example": "“hundred” (4), “Into” (7)",
+     "effect": "A falling foot: lines end on a weak, dying beat"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Spondee",
+     "what": "Two stressed syllables together (/ /)",
+     "example": "“Not tho’” (11), “Right thro’” (33)",
+     "effect": "Heavy, slow, forceful: weight at key moments"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Dimeter",
+     "what": "Two feet per line",
+     "example": "Most lines",
+     "effect": "Short, breathless lines; speed"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Catalexis",
+     "what": "A line missing its final unstressed syllable(s)",
+     "example": "“Rode the six hundred” (4)",
+     "effect": "Lines stop short, abrupt like death"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Falling meter",
+     "what": "Stress comes first in each foot (dactyls, trochees)",
+     "example": "Throughout",
+     "effect": "The rhythm keeps “falling”, like the men"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "No anacrusis",
+     "what": "No unstressed syllable before the first stress",
+     "example": "Every line",
+     "effect": "Each line starts on the beat, like a hoof striking"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Masculine ending",
+     "what": "Line ends on a stressed syllable",
+     "example": "“die” (15), “Hell” (25)",
+     "effect": "Firm, final, commanding"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Feminine ending",
+     "what": "Line ends on an unstressed syllable",
+     "example": "“blunder’d” (12)",
+     "effect": "Trailing, unresolved, falling"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Elision (syncope)",
+     "what": "A letter dropped and marked by an apostrophe",
+     "example": "“Storm’d” (22), “thro’” (33)",
+     "effect": "Keeps the syllable count; archaic tone"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Caesura",
+     "what": "A pause in the middle of a line",
+     "example": "“back, but not” (37)",
+     "effect": "Halts the rhythm before bad news"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "Enjambment",
+     "what": "A sentence running over a line break",
+     "example": "“not / Not” (37–38)",
+     "effect": "Stumble, suspense, a catch in the voice"
+    },
+    {
+     "group": "Meter & rhythm",
+     "tech": "End-stopping",
+     "what": "Lines ending with punctuation",
+     "example": "Most lines",
+     "effect": "Control and order, like military drill"
+    },
+    {
+     "group": "Sound",
+     "tech": "Feminine rhyme",
+     "what": "Two-syllable rhyme, the second unstressed",
+     "example": "hundred / blunder’d / thunder’d",
+     "effect": "Links the men to the mistake and the guns"
+    },
+    {
+     "group": "Sound",
+     "tech": "Masculine rhyme",
+     "what": "One-syllable rhyme on a stress",
+     "example": "reply / why / die (13–15)",
+     "effect": "Snaps shut: final, absolute"
+    },
+    {
+     "group": "Sound",
+     "tech": "Half-rhyme",
+     "what": "Near-rhyme where sounds don’t fully match",
+     "example": "Brigade / said (5–6)",
+     "effect": "A jarring note at the faulty order"
+    },
+    {
+     "group": "Sound",
+     "tech": "Triple rhyme",
+     "what": "Three rhyming lines in a row",
+     "example": "bare / air / there (27–29)",
+     "effect": "Speeds up the action; chant-like"
+    },
+    {
+     "group": "Sound",
+     "tech": "Assonance",
+     "what": "Repeated vowel sounds",
+     "example": "fade / made / Brigade (50–54)",
+     "effect": "A ringing, ceremonial close"
+    },
+    {
+     "group": "Sound",
+     "tech": "Plosive alliteration",
+     "what": "Repeated hard b, d, p, t sounds",
+     "example": "“do and die” (15)",
+     "effect": "Blunt, violent, final"
+    },
+    {
+     "group": "Sound",
+     "tech": "Sibilance",
+     "what": "Repeated s sounds",
+     "example": "“Storm’d at with shot and shell” (22)",
+     "effect": "Hissing bullets"
+    },
+    {
+     "group": "Sound",
+     "tech": "Onomatopoeia",
+     "what": "Words that sound like their meaning",
+     "example": "“thunder’d” (21)",
+     "effect": "Noise of artillery"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Inversion (anastrophe)",
+     "what": "Normal word order reversed",
+     "example": "“Rode the six hundred” (4)",
+     "effect": "Action first; subject saved for the end"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Hyperbaton",
+     "what": "Words that belong together are split apart",
+     "example": "“Boldly they rode and well” (23)",
+     "effect": "Elevated, epic tone; courage put first"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Periodic sentence",
+     "what": "Main verb or subject delayed to the end",
+     "example": "Stanza III (18–26)",
+     "effect": "Suspense; one sentence like one barrage"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Ellipsis",
+     "what": "Words left out of a sentence",
+     "example": "“Theirs [is] not to make reply” (13)",
+     "effect": "Clipped, like military orders"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Parallelism (isocolon)",
+     "what": "Clauses of the same length and structure",
+     "example": "Lines 13–15",
+     "effect": "Drilled, memorised, chant-like"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Hypophora",
+     "what": "Asking a question, then answering it",
+     "example": "“Was there a man dismay’d? / Not…” (10–11)",
+     "effect": "Shuts down doubt"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Binomial pairs",
+     "what": "Two words joined by “and”",
+     "example": "shot and shell, horse and hero",
+     "effect": "Drumbeat rhythm; ballad simplicity"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Active vs passive voice",
+     "what": "Who does the action",
+     "example": "“Rode” (4) vs “Storm’d at” (22)",
+     "effect": "Soldiers shift from agents to victims"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Pronoun shift",
+     "what": "Change in who is “he” / “they” / “them”",
+     "example": "he → Theirs → them → you",
+     "effect": "Tracks who holds power"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Tense shift",
+     "what": "Change from past to present",
+     "example": "Stanza VI (50)",
+     "effect": "Story becomes a living memorial"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Sentence moods",
+     "what": "Interrogative, exclamative, imperative",
+     "example": "Stanza VI",
+     "effect": "A public rallying cry"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Relative clause",
+     "what": "A clause starting “that / who / which”",
+     "example": "“They that had fought so well” (45)",
+     "effect": "Formal, like an epitaph"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Present participles",
+     "what": "-ing verb forms",
+     "example": "“Sabring”, “Charging” (29–30)",
+     "effect": "Frantic, ongoing action"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Epizeuxis",
+     "what": "Immediate repetition of a word or phrase",
+     "example": "“Half a league, half a league” (1)",
+     "effect": "Counting down the distance; dread"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Anaphora",
+     "what": "Repetition at the start of lines",
+     "example": "“Theirs…” (13–15), “Cannon…” (18–20)",
+     "effect": "Relentlessness; drill"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Epistrophe",
+     "what": "Repetition at the end of lines",
+     "example": "“of them” (18–20)",
+     "effect": "Soldiers as objects"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Symploce",
+     "what": "Anaphora and epistrophe together",
+     "example": "“Cannon to right of them, / Cannon to left of them”",
+     "effect": "Total encirclement"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Anadiplosis",
+     "what": "The last word of a line starts the next",
+     "example": "“not / Not” (37–38), “left of them, / Left” (48–49)",
+     "effect": "Stutter of grief"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Polyptoton",
+     "what": "The same root in different forms",
+     "example": "sabres / Sabring / sabre",
+     "effect": "Weapon becomes action"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Tricolon",
+     "what": "A group of three",
+     "example": "“Theirs…” ×3, “Cannon…” ×3",
+     "effect": "Completeness; rhetorical force"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Refrain",
+     "what": "A repeated line that closes stanzas",
+     "example": "“Rode the six hundred”",
+     "effect": "Counts the losses as it changes"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Apostrophe",
+     "what": "An exclamation addressed to something",
+     "example": "“O the wild charge” (51)",
+     "effect": "Elevated, ode-like praise"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Rhetorical question",
+     "what": "A question needing no answer",
+     "example": "“When can their glory fade?” (50)",
+     "effect": "Implies glory is eternal"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Hyperbole",
+     "what": "Deliberate exaggeration",
+     "example": "“All the world wonder’d” (31)",
+     "effect": "Fame and spectacle"
+    },
+    {
+     "group": "Rhetoric & repetition",
+     "tech": "Euphemism / understatement",
+     "what": "A mild word for something terrible",
+     "example": "“blunder’d” (12), “fell” (44)",
+     "effect": "Chilling restraint; avoids blame"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Allusion",
+     "what": "A reference to another text",
+     "example": "Psalm 23: “valley of Death” (3)",
+     "effect": "Death without God’s protection"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Personification",
+     "what": "Giving human or living qualities to a thing",
+     "example": "“Death”, “Hell” with capitals",
+     "effect": "Death as a waiting figure"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Metaphor",
+     "what": "Saying one thing is another",
+     "example": "“jaws of Death” (24)",
+     "effect": "Death as a devouring beast"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Metonymy",
+     "what": "A related thing stands for the whole",
+     "example": "“Cannon” for the gunners, “the world” for the public",
+     "effect": "Faceless enemy; public spectacle"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Synecdoche",
+     "what": "A part (or one) stands for the whole",
+     "example": "“the soldier” (11)",
+     "effect": "Individuals merge into one type"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Epithet",
+     "what": "A descriptive title attached to a name",
+     "example": "“Noble six hundred” (55)",
+     "effect": "Epic, heroic status"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Pun",
+     "what": "A word with two meanings at once",
+     "example": "“left” (48–49)",
+     "effect": "What remains / the guns’ position"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Irony",
+     "what": "Meaning that clashes with the surface",
+     "example": "“Noble” for working-class men",
+     "effect": "The real nobles blundered"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Semantic field",
+     "what": "A group of related words",
+     "example": "war, religion, chivalry, weather",
+     "effect": "Glory and doom side by side"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Archaic lexis",
+     "what": "Old-fashioned words",
+     "example": "league, sunder’d, O, thro’",
+     "effect": "Epic, timeless, heroic tone"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Compound noun",
+     "what": "Two nouns joined",
+     "example": "“battery-smoke” (32)",
+     "effect": "Dense, compressed battle image"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Narrative ballad",
+     "what": "A story told in verse, often with a refrain",
+     "example": "Whole poem",
+     "effect": "Public, oral, memorable"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "In medias res",
+     "what": "Starting in the middle of the action",
+     "example": "Line 1",
+     "effect": "No time to think"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Mirrored stanzas",
+     "what": "Stanzas that echo each other",
+     "example": "III and V",
+     "effect": "The ride out repeats the ride in"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Volta",
+     "what": "A turning point",
+     "example": "Lines 37–38",
+     "effect": "Glory turns to loss"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Cyclical structure",
+     "what": "Ending echoes the beginning",
+     "example": "“Forward” (5) → “Honour” (53)",
+     "effect": "Orders frame the poem"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Irregular stanza lengths",
+     "what": "Stanzas of different sizes",
+     "example": "8 / 9 / 9 / 12 / 11 / 6",
+     "effect": "Swell in battle, shrink with loss"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Context (AO3)",
+   "paras": [
+    "**Battle of Balaclava, 25 October 1854**, Crimean War (1853–56): Britain, France and the Ottoman Empire against Russia.",
+    "A vague order from Lord Raglan, carried by Captain Nolan, was misread by Lord Lucan. Lord Cardigan led about 670 cavalry down the **wrong valley** towards a Russian gun battery.",
+    "Roughly 110 men were killed, many more wounded and around 375 horses lost (figures vary, so say “over a hundred”).",
+    "Tennyson was **Poet Laureate** (from 1850), so he wrote for the nation. He based the poem on William Howard Russell’s report in *The Times*; it was published in *The Examiner* on 9 December 1854.",
+    "**Victorian values:** duty, obedience, Empire, patriotism. **Class:** officers were aristocrats who often bought their rank; the men who died were mostly working class.",
+    "Copies were sent to troops in the Crimea. A French general said the charge was magnificent, but it was not war."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Form and structure (AO2)",
+   "paras": [
+    "**Narrative ballad** with a **third-person** narrator. No “I”: a public, collective voice, like a national memorial.",
+    "**6 stanzas of 8, 9, 9, 12, 11, 6 lines.** Irregular: they swell in the chaos of battle (IV) and shrink as men die.",
+    "**Mirrored structure:** stanza III (riding in) and stanza V (riding out) repeat “Cannon to right… left…”, but “in front” becomes “behind”.",
+    "**Cyclical structure:** opens with an order (“Forward”) and closes with one (“Honour”).",
+    "**Volta** at lines 37–38 (“but not / Not”): the turn from glory to loss.",
+    "**Irregular rhyme scheme** but dense rhyme: rhymes cluster in threes, and the feminine chain hundred / blunder’d / thunder’d / wonder’d / sunder’d runs through the whole poem."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Lexis: semantic fields",
+   "paras": [
+    "**War:** guns, Cannon, shot, shell, sabres, battery-smoke, gunners.",
+    "**Religion and the afterlife:** valley of Death, Hell, mouth of Hell, glory.",
+    "**Chivalry and honour:** Boldly, hero, glory, Honour, Noble.",
+    "**Weather and nature:** thunder’d, Storm’d, wild.",
+    "**Register:** archaic and elevated (league, sunder’d, O, thro’), but mostly short monosyllables (rode, guns, die, fell) that keep the pace fast.",
+    "**Names:** no individual is named, not the officers and not the men. Only groups: “the Light Brigade”, “Cossack and Russian”."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Themes",
+   "paras": [
+    "**Power and its failures:** unnamed leaders, “Some one had blunder’d”.",
+    "**Duty and obedience:** “Theirs not to reason why”.",
+    "**Heroism, glory and patriotism:** “Honour the Light Brigade”.",
+    "**Futility of war:** swords against cannon.",
+    "**Loss and memory:** the shrinking refrain; the poem as memorial.",
+    "**War as spectacle:** “All the world wonder’d”, the role of newspapers."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Compare with",
+   "paras": [
+    "**Bayonet Charge** (Hughes): another charge, but one terrified individual whose patriotic ideals collapse. Tennyson is collective and glorious.",
+    "**Exposure** (Owen): soldiers failed by leaders. Owen is first-hand and bitter, with a slow, dragging rhythm; Tennyson is second-hand and celebratory, with a galloping rhythm.",
+    "**Remains** (Armitage): collective glory vs individual trauma; both end on memory, but glory vs haunting.",
+    "**War Photographer** (Duffy): war and the media; how the public reacts.",
+    "**Kamikaze** (Garland): obedience to orders vs choosing to turn back.",
+    "**Ozymandias / My Last Duchess:** the fallibility of people in power."
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quotes to memorise",
+   "key": false,
+   "columns": [
+    "Quote",
+    "Technique",
+    "What to say about it"
+   ],
+   "rows": [
+    [
+     "“valley of Death”",
+     "Biblical allusion, personification",
+     "Echoes Psalm 23 but without God’s protection; Death waits for them."
+    ],
+    [
+     "“Some one had blunder’d”",
+     "Euphemism, indefinite pronoun, catalectic line",
+     "The only open criticism. Understates a massacre and refuses to name the leaders. The line the whole metre grew from."
+    ],
+    [
+     "“Theirs not to reason why, / Theirs but to do and die”",
+     "Anaphora, isocolon, ellipsis, masculine rhyme",
+     "Soldiers have no voice or choice. Praise of duty, or criticism of a system?"
+    ],
+    [
+     "“Cannon to right of them, / Cannon to left of them”",
+     "Symploce, tricolon, metonymy, pure dactylic dimeter",
+     "Surrounded; relentless fire; men as objects."
+    ],
+    [
+     "“Into the jaws of Death, / Into the mouth of Hell”",
+     "Metaphor, personification, religious imagery",
+     "Death as a devouring beast; the medieval hellmouth."
+    ],
+    [
+     "“All the world wonder’d”",
+     "Hyperbole, metonymy, ambiguity",
+     "Awe at their courage, or bewilderment at the blunder."
+    ],
+    [
+     "“but not / Not the six hundred”",
+     "Anadiplosis, enjambment, caesura, volta",
+     "A stutter of grief; the refrain breaks."
+    ],
+    [
+     "“Honour the Light Brigade, / Noble six hundred!”",
+     "Imperative, epithet, irony, cyclical structure",
+     "The poet commands the reader; ordinary soldiers called “Noble”."
+    ]
+   ]
+  }
+ ],
+ "thesis": "Tennyson presents conflict as both glorious and futile: the falling dactylic rhythm gallops with the soldiers’ courage, yet the euphemism “Some one had blunder’d” and the shrinking refrain quietly expose the cost of obeying those in power."
+}

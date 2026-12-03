@@ -1,0 +1,379 @@
+{
+  "code": "3.2.2j",
+  "title": "Poppies",
+  "poet": "Jane Weir",
+  "eyebrow": "AQA Power and Conflict · Poem 10 of 15",
+  "context": "written 2009, commissioned by Carol Ann Duffy as Poet Laureate",
+  "publicDomain": false,
+  "categories": [
+    {"id": "textile", "label": "Sewing & the home", "hue": "orange"},
+    {"id": "war", "label": "War & injury", "hue": "pink"},
+    {"id": "mother", "label": "Mother & son", "hue": "purple"},
+    {"id": "symbol", "label": "Remembrance & symbols", "hue": "green"},
+    {"id": "language", "label": "Imagery & contrast", "hue": "yellow"},
+    {"id": "structure", "label": "Time, form & structure", "hue": "blue"},
+    {"id": "sound", "label": "Sound & syntax", "hue": "lilac"}
+  ],
+  "meter": null,
+  "stanzas": [
+    {
+      "label": "I",
+      "summary": "Days before Remembrance Sunday, the mother pins a paper poppy onto her son’s blazer as he gets ready to leave.",
+      "rhythm": "Long, flowing, unrhymed lines. The caesura in line 3 turns from public graves to a private family, and the stanza closes on a full stop at the edge of the blazer.",
+      "lines": [{"n": 1}, {"n": 2}, {"n": 3}, {"n": 4}, {"n": 5}, {"n": 6}]
+    },
+    {
+      "label": "II",
+      "summary": "She picks cat hairs off his blazer and smooths his collar, holding back her tears and the urge to treat him like a small child, until her words fail.",
+      "rhythm": "Mid-line full stops (lines 11, 14, 16) show her starting, stopping and holding back. Heavy enjambment keeps her thoughts running, and the stanza ends on a comma, spilling into III.",
+      "lines": [{"n": 7}, {"n": 8}, {"n": 9}, {"n": 10}, {"n": 11}, {"n": 12}, {"n": 13}, {"n": 14}, {"n": 15}, {"n": 16}, {"n": 17}]
+    },
+    {
+      "label": "III",
+      "summary": "She walks him to the front door and he is gone in a moment; she frees a bird in his empty bedroom, then follows a dove towards the church yard.",
+      "rhythm": "Short clauses and caesurae (lines 18, 21) speed up the leaving, and the line break after line 19 swings the door open. The tense shifts at line 26 and the stanza runs over its break again.",
+      "lines": [{"n": 18}, {"n": 19}, {"n": 20}, {"n": 21}, {"n": 22}, {"n": 23}, {"n": 24}, {"n": 25}, {"n": 26}, {"n": 27}]
+    },
+    {
+      "label": "IV",
+      "summary": "Unprotected from the cold, she climbs the hill to the war memorial, traces the names and listens for her son’s childhood voice on the wind.",
+      "rhythm": "A broken, comma-heavy list opens the stanza; then calmer, longer lines, a last caesura in line 34 and one final end-stopped line that brings no answer.",
+      "lines": [{"n": 28}, {"n": 29}, {"n": 30}, {"n": 31}, {"n": 32}, {"n": 33}, {"n": 34}, {"n": 35}]
+    }
+  ],
+  "notes": [
+    {"id": "n1", "line": 1, "phrase": "Armistice Sunday", "occurrence": 1, "cat": "symbol", "second": false,
+     "tech": "Time marker · proper noun · in medias res",
+     "body": "The poem opens with a countdown to the day the nation remembers its war dead. **Armistice Day** (11 November 1918) ended the fighting of the First World War; Remembrance Sunday follows it each November. Weir blends the two names, so this son’s leaving is set inside **a century of mourning**. Starting days before the ceremony creates **dread**, as if the remembrance is already waiting for him.",
+     "key": true, "side": "left"},
+
+    {"id": "n2", "line": 1, "phrase": "Armistice Sunday", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Cyclical structure · frame",
+     "body": "The poem begins with remembrance and ends at a “war memorial”: **public mourning frames the private story**. The mother’s small, domestic grief is drawn into a national ritual, and the ending returns to where the poem began.",
+     "key": false, "side": "right"},
+
+    {"id": "n3", "line": 2, "phrase": "poppies", "occurrence": 1, "cat": "symbol", "second": false,
+     "tech": "Symbolism · title",
+     "body": "Red poppies grew on the churned-up battlefields of Flanders and have been worn for the war dead since 1921. Here they have **already** been laid on the graves before the son has even gone: a chilling hint that the mother links him with the dead from the start. The plural title makes his story **one of many**.",
+     "key": false, "side": "left"},
+
+    {"id": "n4", "line": 3, "phrase": "individual", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Adjective · the personal inside the national",
+     "body": "Each grave belongs to **one person**. Weir reminds us that every name on a memorial was somebody’s child, which is exactly what the poem does: it takes a huge public tragedy and shows it through **one family’s** small details.",
+     "key": false, "side": "right"},
+
+    {"id": "n5", "line": 3, "phrase": "you", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Second-person address · dramatic monologue · caesura",
+     "body": "After the full stop in line 3 the poem turns from public graves to a private family. From here on the mother speaks to her son as “you”, which feels **intimate**, like a letter or a last conversation. But he never answers: the one-sided address leaves her voice **alone** and makes us feel his absence.",
+     "key": false, "side": "left"},
+
+    {"id": "n6", "line": 4, "phrase": "crimped", "occurrence": 1, "cat": "textile", "second": false,
+     "tech": "Word from dressmaking and hairdressing · tactile imagery",
+     "body": "She pins the poppy to his lapel, its paper petals crimped: pinched into tight folds, like fabric or crimped hair. The poppy is **man-made and fragile**, remembrance turned into an object a mother can handle. Pinning it on recalls fixing a badge to a child’s blazer on the first day of school.",
+     "key": false, "side": "right"},
+
+    {"id": "n7", "line": 5, "phrase": "spasms of paper red", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Metaphor · plosive alliteration · word order",
+     "body": "Spasms are sudden, painful jerks of the body. The poppy on his chest looks like a **wound**, or blood spreading across the blazer, as if he has already been shot. Putting the colour after the noun makes red a thing in itself: **blood**. The hard ‘p’ sounds burst like gunfire. Before he has even left, the mother **imagines him hurt**.",
+     "key": true, "side": "left"},
+
+    {"id": "n8", "line": 5, "phrase": "blockade", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Military lexis · a battle in miniature",
+     "body": "A blockade is a military barrier that cuts off supplies. The red poppy disrupts the yellow edging of the blazer: a tiny **battle** fought on a piece of clothing. War vocabulary has **invaded the domestic scene**: the conflict reaches the mother’s home before her son reaches the war.",
+     "key": false, "side": "right"},
+
+    {"id": "n9", "line": 6, "phrase": "bias binding", "occurrence": 1, "cat": "textile", "second": false,
+     "tech": "Semantic field of sewing · colour symbolism",
+     "body": "Bias binding is a strip of fabric sewn around an edge to stop it fraying: a **dressmaker’s term**, and the mother’s natural language (Weir has worked as a textile designer). The blazer suggests **school uniform**, so in her eyes he is still a schoolboy. Yellow may recall the **yellow ribbons** families tie up while they wait for soldiers to come home.",
+     "key": false, "side": "left"},
+
+    {"id": "n10", "line": 6, "phrase": "bias binding", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Pun · alliteration",
+     "body": "Bias also means **one-sided**: perhaps the mother admits she cannot see her son objectively, or Weir hints at the one-sided stories that make war seem glorious. The repeated ‘b’ sounds (bias, binding, blazer) hold the line together like **neat stitching**, controlled before the emotion breaks through.",
+     "key": false, "side": "right"},
+
+    {"id": "n11", "line": 7, "phrase": "Sellotape bandaged", "occurrence": 1, "cat": "textile", "second": false,
+     "tech": "Domestic and medical imagery · verb choice",
+     "body": "She wraps sticky tape round her hand to lift cat hairs off his blazer, an everyday chore. But bandaged is a **medical word**: she is already dressing a wound, as if she is the one who is hurt, or **rehearsing** for his injuries. Sellotape is a modern brand, placing the poem in a **present-day home**: this is a contemporary war, not 1914.",
+     "key": true, "side": "left"},
+
+    {"id": "n12", "line": 8, "phrase": "cat hairs", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Domestic detail · colour imagery",
+     "body": "Picking off the cat hairs is a small, practical act of care, perhaps the **last thing** she can do for him. The hairs are traces of **home** clinging to him as he leaves, and their whiteness suggests innocence (or a flag of surrender). She gathers up as many as she can, which hints that she cannot get them all, just as she cannot keep him safe.",
+     "key": false, "side": "right"},
+
+    {"id": "n13", "line": 9, "phrase": "smoothed", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Tactile imagery · caring verb",
+     "body": "She smooths down his upturned collar, as a mother tidies a child before school. An upturned collar is a teenage style; smoothing it is a way to **touch him one last time** and make him look like her boy again. The gentle verb shows love expressed through **touch, not words**.",
+     "key": false, "side": "left"},
+
+    {"id": "n14", "line": 10, "phrase": "steeled the softening", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Metaphor · juxtaposition · sibilance",
+     "body": "To steel yourself is to harden, and steel is the metal of **weapons and armour**. Softening is her face starting to crumple into tears. The clash shows her **forcing herself to be strong** so he will not see her cry: a soldier’s courage, needed on the home front. The hushed ‘s’ sounds suit emotion held under the surface.",
+     "key": true, "side": "right"},
+
+    {"id": "n15", "line": 10, "phrase": "steeled the softening", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Enjambment",
+     "body": "The line ends before her face arrives at the start of line 11, so the softening is left hanging for a moment. Her composure is **stretched across the line break**, just as she holds back her tears.",
+     "key": false, "side": "left"},
+
+    {"id": "n16", "line": 11, "phrase": "wanted", "occurrence": 1, "cat": "sound", "second": false,
+     "tech": "Caesura · longing in the past tense",
+     "body": "A full stop halts the line, then she admits what she **longed** to do: rub noses with him as she did when he was little. Wanting but not doing runs through the whole stanza. The love she **holds back** is as moving as the love she shows.",
+     "key": false, "side": "right"},
+
+    {"id": "n17", "line": 13, "phrase": "Eskimos", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Flashback · childhood memory",
+     "body": "The nose-rubbing game takes her back to his **early childhood**, the first of several sudden time shifts. Memory keeps interrupting the present, which is how grief works. Today the word Eskimo is seen as **outdated and offensive** by many Inuit people; in an essay, call it the nose-rubbing game from his childhood.",
+     "key": false, "side": "left"},
+
+    {"id": "n18", "line": 14, "phrase": "resisted", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Verb of restraint · caesura · military connotation",
+     "body": "She resists the urge to run her fingers through his hair. She knows he is **too old** to be treated like a child, and that open affection might make leaving harder. Resistance is also a word from war: even her **self-control** is a fight. The restraint is itself a sign of love.",
+     "key": false, "side": "right"},
+
+    {"id": "n19", "line": 16, "phrase": "blackthorns", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Metaphor · enjambment",
+     "body": "His gelled, spiky hair is compared to blackthorn, a hedge shrub with long, sharp thorns: he is **prickly and grown-up**, no longer soft to touch. Thorns suggest pain and self-protection, perhaps even barbed wire or the crown of thorns (sacrifice). The line break between gelled and blackthorns holds her hand back at the edge of his hair.",
+     "key": false, "side": "left"},
+
+    {"id": "n20", "line": 17, "phrase": "turned into felt", "occurrence": 1, "cat": "textile", "second": false,
+     "tech": "Extended sewing metaphor · pun",
+     "body": "Felt is made by **pressing and rolling** wool until the fibres mat together, and her words go through exactly that process. The pun is the point: felt is also the past tense of **feel**. Her words turn into feelings she **cannot speak**; at the moment of goodbye, language fails her.",
+     "key": true, "side": "right"},
+
+    {"id": "n21", "line": 17, "phrase": "turned into felt", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Asyndetic list of verbs · tricolon",
+     "body": "Three verbs in a row with no joining word (flattened, rolled, turned) squeeze her speech smaller and smaller. The **list builds pressure** as her words are crushed, and the stanza ends on a comma, not a full stop: the sentence keeps going.",
+     "key": false, "side": "left"},
+
+    {"id": "n22", "line": 18, "phrase": "melting", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Enjambment across a stanza break",
+     "body": "The sentence runs from stanza II into stanza III, so her words melt **across the gap**. The structure mirrors emotion spilling over, and the softness of melting picks up her softening face. Her feelings will not stay inside the neat edges of a stanza.",
+     "key": false, "side": "right"},
+
+    {"id": "n23", "line": 18, "phrase": "brave", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Short clause · irony",
+     "body": "Bravery is the **soldier’s virtue**, but the mother claims it for herself. The short, simple clause sounds like **self-reassurance**, something she tells herself to get through the moment. Her courage is letting go: walking him to the door and opening it.",
+     "key": false, "side": "left"},
+
+    {"id": "n24", "line": 21, "phrase": "treasure chest", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Simile · contrasting perspectives",
+     "body": "As she throws open the front door, the world seems to overflow like a pirate’s **treasure chest**: adventure, excitement, riches. This is the **son’s view** of the world, and the childish image reminds us how young he is. Chest also recalls his body, where the poppy was pinned, and, darkly, a **box** like a coffin.",
+     "key": false, "side": "right"},
+
+    {"id": "n25", "line": 21, "phrase": "split second", "occurrence": 1, "cat": "sound", "second": false,
+     "tech": "Caesura · time",
+     "body": "After a mid-line full stop he is gone, almost instantly. Split suggests something **torn apart**: the family, or a body. The speed of the leaving contrasts with the slow, lingering detail of the first two stanzas; the moment she dreaded is **over before she can take it in**.",
+     "key": false, "side": "left"},
+
+    {"id": "n26", "line": 22, "phrase": "intoxicated", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Metaphor · ambiguity",
+     "body": "He is **drunk with excitement** and freedom, like any teenager leaving home or a recruit thrilled by the idea of war. But to be intoxicated is literally to be **poisoned**: by the glamour of war, perhaps, and the word recalls the poison gas of the First World War. The full stop closes the door on him.",
+     "key": false, "side": "right"},
+
+    {"id": "n27", "line": 24, "phrase": "song bird", "occurrence": 1, "cat": "symbol", "second": false,
+     "tech": "Symbolism · metaphor · ambiguity",
+     "body": "Alone in his empty bedroom, she sets a song bird free from its cage. It may be a real pet, or a metaphor: she **lets her son go**, or releases her own grief, or his **spirit** leaves home. The cage suggests home was safe but confining for a young man. The bird imagery leads straight to the dove and, later, the wishbone.",
+     "key": true, "side": "left"},
+
+    {"id": "n28", "line": 25, "phrase": "single dove", "occurrence": 1, "cat": "symbol", "second": false,
+     "tech": "Symbolism · religious imagery · irony",
+     "body": "A dove is the symbol of **peace** (ironic in a poem about war) and, in Christian art, of the **Holy Spirit** and the soul. Single stresses loneliness: one bird, one son, one mother. Pigeons and doves also carried messages in war; this one seems to lead her somewhere, like a guide.",
+     "key": false, "side": "right"},
+
+    {"id": "n29", "line": 26, "phrase": "led", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Tense shift · present perfect",
+     "body": "The tense moves towards the present: the dove has led her here, now. She follows it like a pilgrim, and past and present start to **blur**, as they do in grief. We are no longer sure how much time has passed since he left.",
+     "key": false, "side": "left"},
+
+    {"id": "n30", "line": 27, "phrase": "skirting", "occurrence": 1, "cat": "textile", "second": false,
+     "tech": "Pun · movement",
+     "body": "She walks around the **edges** of the church yard, perhaps reluctant to go in among the graves. Skirting hides a skirt: even her walk is described in the language of clothing. A church yard is full of graves, so her route quietly **foreshadows** the war memorial.",
+     "key": false, "side": "right"},
+
+    {"id": "n31", "line": 28, "phrase": "tucks, darts, pleats", "occurrence": 1, "cat": "textile", "second": false,
+     "tech": "Asyndetic list · metaphor · pun",
+     "body": "Her stomach is busy (the sentence runs over the stanza break) making **sewing folds**: tucks, darts and pleats all pinch and gather fabric, just as anxiety **twists her insides**. Darts are also **weapons**, so war slips into the sewing list. The commas and hard ‘t’, ‘d’ and ‘p’ sounds give a stabbing, stop-start rhythm, like the jab of a needle.",
+     "key": true, "side": "left"},
+
+    {"id": "n32", "line": 29, "phrase": "reinforcements", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Military lexis · vulnerability",
+     "body": "She has gone out without a hat or winter coat; even a scarf and gloves are described as **reinforcements**, the extra troops sent to support an army. She dressed her son carefully but has left herself **unprotected**, like a soldier without back-up. Grief makes her forget herself.",
+     "key": false, "side": "right"},
+
+    {"id": "n33", "line": 30, "phrase": "traced", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Tactile verb · touch",
+     "body": "At the top of the hill she runs her fingers over the names carved on the memorial. In stanza II she resisted touching her son’s hair; now she touches **cold stone**. Is she looking for his name, imagining it there, or reading the names of other mothers’ sons? Weir **never tells us**.",
+     "key": false, "side": "left"},
+
+    {"id": "n34", "line": 31, "phrase": "war memorial", "occurrence": 1, "cat": "symbol", "second": false,
+     "tech": "Symbol · ambiguity",
+     "body": "Almost every British town has a memorial listing its war dead. The journey ending here strongly **implies loss**, yet the poem never says the son has died: he may be dead, fighting, missing or simply away. The **ambiguity** lets this one mother stand for every family waiting for news.",
+     "key": false, "side": "right"},
+
+    {"id": "n35", "line": 32, "phrase": "wishbone", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Simile · ambiguity · bird imagery",
+     "body": "She leans against the memorial like a wishbone: thin, bent and **fragile**, her body shaped by grief. A wishbone is pulled by two people making a wish, so the simile holds **hope** that he will come home. But it is also a bare **bone**, easily snapped, hinting at a skeleton and death. It comes from a bird, too, linking her to the dove.",
+     "key": true, "side": "left"},
+
+    {"id": "n36", "line": 33, "phrase": "dove", "occurrence": 1, "cat": "symbol", "second": false,
+     "tech": "Personification · freedom and being left behind",
+     "body": "The dove returns, straining upward and away. Its freedom belongs to the bird (and the son), while the mother is **left on the ground**. The pulling suggests tension, like a thread drawn tight, and leads into the sewing metaphor of the next line.",
+     "key": false, "side": "right"},
+
+    {"id": "n37", "line": 34, "phrase": "ornamental stitch", "occurrence": 1, "cat": "textile", "second": false,
+     "tech": "Metaphor · sewing imagery · caesura",
+     "body": "From the hill the dove looks like a tiny decorative **stitch in the fabric of the sky**: the sewing imagery returns at the very end. But an ornamental stitch is decoration, not structure. It holds nothing together, and she **cannot mend this**. The full stop that follows gives a hushed pause before her final act: listening.",
+     "key": false, "side": "left"},
+
+    {"id": "n38", "line": 35, "phrase": "playground voice", "occurrence": 1, "cat": "mother", "second": false,
+     "tech": "Childhood imagery · aural imagery",
+     "body": "She hopes to hear his voice, but it is his **playground voice**: the child, not the soldier. Her mind goes back to his **innocence**, the boy she wanted to protect, as the time shifts have done all through the poem. The hope is fragile, and the poem ends **without an answer**.",
+     "key": true, "side": "right"},
+
+    {"id": "n39", "line": 35, "phrase": "wind", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Open, unresolved ending",
+     "body": "The last image is of something **invisible and fleeting**. There is no rhyme, no statement of death and no homecoming: she is left listening, and so are we. A voice catching on the wind could be snagging like thread on a nail, or **breaking with emotion**. The poem stops; her waiting does not.",
+     "key": false, "side": "left"}
+  ],
+  "sections": [
+    {"kind": "table", "title": "Two vocabularies (lexis)", "key": true,
+     "intro": "Weir weaves two semantic fields together: the mother’s world of sewing and caring, and the language of war and wounds. In an exam answer, pair a word from each column and explain the collision.",
+     "columns": ["", "Sewing & home", "War & injury"],
+     "rows": [
+       ["The poppy", "petals “crimped” like fabric", "“spasms” of red; a “blockade”"],
+       ["The blazer", "yellow “bias binding”", "a battle over the edging"],
+       ["Her hand", "a roll of “Sellotape”", "“bandaged” like a wound"],
+       ["Her face", "the “softening” of tears", "“steeled” like armour"],
+       ["Her words", "“turned into felt”", "crushed into silence"],
+       ["Her stomach", "“tucks” and “pleats”", "“darts”, a weapon"],
+       ["Her clothes", "no hat, coat, scarf or gloves", "no “reinforcements”"],
+       ["The dove", "an “ornamental stitch”", "a symbol of peace in wartime"]
+     ]},
+    {"kind": "chips", "title": "Journey through time and place (structure)", "cat": "structure", "key": true,
+     "chips": [
+       {"text": "before he leaves", "sub": "l.1–6"},
+       {"text": "tidying him at home", "sub": "l.7–11"},
+       {"text": "his early childhood", "sub": "l.11–16"},
+       {"text": "the front door", "sub": "l.18–22"},
+       {"text": "his empty bedroom", "sub": "l.23–24"},
+       {"text": "following the dove", "sub": "l.25–29"},
+       {"text": "the memorial on the hill", "sub": "l.30–33"},
+       {"text": "his childhood voice", "sub": "l.34–35"}
+     ],
+     "after": "The poem moves outward through places (house, front door, church yard, hilltop) and back and forth through time. As the mother moves into public space, her **private grief joins the public ritual** of remembrance. But her mind keeps slipping back to his childhood, and that is **where the poem ends**."},
+    {"kind": "chips", "title": "Love through her hands (touch)", "cat": "mother",
+     "chips": [
+       {"text": "pinning the poppy", "sub": "l.4"},
+       {"text": "taping up cat hairs", "sub": "l.7–9"},
+       {"text": "smoothing his collar", "sub": "l.9–10"},
+       {"text": "not rubbing noses", "sub": "l.11–14"},
+       {"text": "not touching his hair", "sub": "l.14–16"},
+       {"text": "tracing the names", "sub": "l.30–31"},
+       {"text": "leaning on the stone", "sub": "l.32"}
+     ],
+     "after": "Almost all the mother’s love is shown through **touch**, because her words fail at line 17. The touches she resists in stanza II are replaced by touching **cold stone** in stanza IV: where his body was, there is now a memorial."},
+    {"kind": "techniques", "title": "Every technique in the poem",
+     "rows": [
+       {"group": "Form & structure", "tech": "Free verse", "what": "No regular rhyme or metre", "example": "Whole poem", "effect": "A natural speaking voice; nothing closes neatly"},
+       {"group": "Form & structure", "tech": "Dramatic monologue", "what": "One speaker addressing a silent listener", "example": "“you” (3)", "effect": "Intimate, but the son never replies"},
+       {"group": "Form & structure", "tech": "Irregular stanzas", "what": "Stanzas of different lengths", "example": "6, 11, 10 and 8 lines", "effect": "Emotion that will not fit a tidy shape"},
+       {"group": "Form & structure", "tech": "Enjambment across stanzas", "what": "A sentence running over a stanza break", "example": "Lines 17–18 and 27–28", "effect": "Feelings spill over; time runs on"},
+       {"group": "Form & structure", "tech": "Non-linear time", "what": "Jumps between past, memory and present", "example": "“Eskimos” (13)", "effect": "Grief moves by memory, not in order"},
+       {"group": "Form & structure", "tech": "Tense shift", "what": "From past tense towards the present", "example": "“led” (26)", "effect": "Past and present blur together"},
+       {"group": "Form & structure", "tech": "Cyclical structure", "what": "The ending echoes the beginning", "example": "“poppies” (2) → “war memorial” (31)", "effect": "From remembrance back to remembrance"},
+       {"group": "Form & structure", "tech": "Movement outward", "what": "Settings move from inside to outside", "example": "Bedroom → church yard → hill", "effect": "Private grief joins public mourning"},
+       {"group": "Form & structure", "tech": "Open ending", "what": "No resolution or final answer", "example": "“wind” (35)", "effect": "His fate unknown; hope and fear together"},
+       {"group": "Syntax & sound", "tech": "Caesura", "what": "A pause in the middle of a line", "example": "Lines 3, 11, 14, 21, 34", "effect": "She stops and holds herself back"},
+       {"group": "Syntax & sound", "tech": "Enjambment", "what": "A sentence running over a line break", "example": "“steeled the softening” (10)", "effect": "Composure stretched; tears held back"},
+       {"group": "Syntax & sound", "tech": "Asyndetic list", "what": "A list with no joining words", "example": "“tucks, darts, pleats” (28)", "effect": "Anxiety twisting; pressure building"},
+       {"group": "Syntax & sound", "tech": "Short clause", "what": "A brief, simple statement", "example": "“brave” (18)", "effect": "Self-reassurance at the door"},
+       {"group": "Syntax & sound", "tech": "Plosive alliteration", "what": "Repeated hard p, b, t, d sounds", "example": "“spasms of paper red” (5)", "effect": "Bursting like gunfire"},
+       {"group": "Syntax & sound", "tech": "Sibilance", "what": "Repeated s sounds", "example": "“steeled the softening” (10)", "effect": "Hushed, held-back emotion"},
+       {"group": "Syntax & sound", "tech": "Second-person pronoun", "what": "Speaking to someone directly", "example": "“you” (3)", "effect": "Closeness and absence at once"},
+       {"group": "Imagery & lexis", "tech": "Metaphor", "what": "Saying one thing is another", "example": "“spasms of paper red” (5)", "effect": "The poppy as a wound"},
+       {"group": "Imagery & lexis", "tech": "Military lexis", "what": "Words from war", "example": "“blockade” (5), “reinforcements” (29)", "effect": "War invades the home"},
+       {"group": "Imagery & lexis", "tech": "Semantic field of sewing", "what": "Words from textiles", "example": "“bias binding” (6), “ornamental stitch” (34)", "effect": "Her world and her way of seeing"},
+       {"group": "Imagery & lexis", "tech": "Medical imagery", "what": "Words of injury and care", "example": "“Sellotape bandaged” (7)", "effect": "Caring becomes nursing a wound"},
+       {"group": "Imagery & lexis", "tech": "Juxtaposition", "what": "Opposites placed side by side", "example": "“steeled the softening” (10)", "effect": "Strength against tears"},
+       {"group": "Imagery & lexis", "tech": "Pun", "what": "A word with two meanings at once", "example": "“turned into felt” (17), “darts” (28)", "effect": "Feelings unspoken; weapons in the sewing"},
+       {"group": "Imagery & lexis", "tech": "Simile", "what": "A comparison using like or as", "example": "“treasure chest” (21), “wishbone” (32)", "effect": "Adventure for him; fragile hope for her"},
+       {"group": "Imagery & lexis", "tech": "Symbolism", "what": "An object standing for an idea", "example": "“poppies” (2), “single dove” (25)", "effect": "Remembrance, peace, the soul"},
+       {"group": "Imagery & lexis", "tech": "Bird imagery", "what": "Birds recurring through the poem", "example": "“song bird” (24), “dove” (33)", "effect": "Freedom, release, a soul leaving"},
+       {"group": "Imagery & lexis", "tech": "Childhood imagery", "what": "Memories of him as a little boy", "example": "“Eskimos” (13), “playground voice” (35)", "effect": "She sees the boy, not the soldier"},
+       {"group": "Imagery & lexis", "tech": "Tactile imagery", "what": "Images of touch", "example": "“smoothed” (9), “traced” (30)", "effect": "Love shown through touch, not words"},
+       {"group": "Imagery & lexis", "tech": "Colour imagery", "what": "Colours used for meaning", "example": "Red, yellow and white (5–8)", "effect": "Blood; waiting; innocence"},
+       {"group": "Imagery & lexis", "tech": "Ambiguity", "what": "More than one possible meaning", "example": "“intoxicated” (22), “war memorial” (31)", "effect": "Excited or poisoned; dead or away?"},
+       {"group": "Imagery & lexis", "tech": "Irony", "what": "The opposite of what we expect", "example": "“brave” (18), “single dove” (25)", "effect": "A soldier’s virtue in a mother; peace in war"},
+       {"group": "Imagery & lexis", "tech": "Proper nouns", "what": "Names of real days and things", "example": "“Armistice Sunday” (1), “Sellotape” (7)", "effect": "A national ritual; a modern home"}
+     ]},
+    {"kind": "text", "title": "Context (AO3)",
+     "paras": [
+       "**Jane Weir** is a British poet who has also worked as a **textile designer**. That is why the mother sees the world in fabric and stitches: sewing is her language, and Weir lends it to her speaker.",
+       "**Poppies** was **commissioned in 2009 by Carol Ann Duffy**, then Poet Laureate, who asked poets to respond to modern conflict while British troops were fighting in **Afghanistan and Iraq**. It was published that year in The Guardian alongside other new war poems.",
+       "Weir writes from a **mother’s point of view**. Most famous war poetry was written by men who fought; Poppies shows the war from the **home front**, where families wait, worry and grieve.",
+       "**2009** was the deadliest year for British forces in Afghanistan. Between 2007 and 2011 the coffins of soldiers flown home were driven through the town of **Wootton Bassett**, where crowds lined the streets in silence, so families’ grief became very public. In July 2009 two of the last British veterans of the First World War, **Henry Allingham** and **Harry Patch**, died.",
+       "**The poppy:** red poppies flowered on the churned-up battlefields of Flanders in the First World War, made famous by John McCrae’s poem **In Flanders Fields** (1915). The Royal British Legion has sold paper poppies since 1921 to support ex-servicemen and their families; people wear them in the weeks before Remembrance.",
+       "**Armistice Day** is 11 November: the fighting of the First World War stopped at 11 a.m. on 11 November 1918. **Remembrance Sunday** is the second Sunday in November, when services are held at war memorials and a two-minute silence is kept. Weir’s phrase combines the two.",
+       "**War memorials** stand in almost every British town and village. Most were built in the 1920s with the names of local men killed in the First World War, and names from later wars were added. Tracing a name with your fingers is a common act of mourning.",
+       "**Rubbing noses** is a children’s game named after a traditional Inuit greeting. The word Eskimo is now considered outdated and offensive by many Inuit, so describe it in your essay as the nose-rubbing game from his childhood."
+     ]},
+    {"kind": "text", "title": "Form and structure (AO2)",
+     "paras": [
+       "**Free verse dramatic monologue:** the mother speaks to her absent son as “you”. There is no rhyme scheme and no regular metre, so the poem sounds like **natural speech** or private thought: hesitant and unpolished.",
+       "**Four stanzas of uneven length** (6, 11, 10 and 8 lines). Sentences run over line breaks and even over **stanza breaks** (lines 17–18 and 27–28), so her emotion refuses to stay inside neat edges, like thread running from one piece of fabric into the next.",
+       "**Caesurae** (lines 3, 11, 14, 16, 18, 21, 34) break lines with full stops where she stops herself, gathers her composure or moves to a new memory.",
+       "**Time is non-linear:** before he leaves (I–II), a flashback to his childhood (II), the moment he goes (III), then his empty room, the dove and the memorial (III–IV), with a shift towards the present tense in line 26. The poem ends in his childhood again, with his “playground voice”. Memory keeps **breaking into the present**, as it does in grief.",
+       "**Movement outward:** from the hallway and his bedroom to the church yard and the top of the hill. As the mother moves into public space, her private grief joins the **public ritual of remembrance**.",
+       "**Cyclical frame and open ending:** poppies on war graves at the start, a war memorial at the end. The final line has no rhyme, no closure and no answer, only listening, so the reader is left as uncertain as the mother."
+     ]},
+    {"kind": "text", "title": "Lexis: semantic fields",
+     "paras": [
+       "**Sewing and textiles:** “crimped”, “bias binding”, “turned into felt”, “skirting”, “tucks, darts, pleats”, “ornamental stitch”. The mother understands the world through fabric; **making and mending** are set against a war that tears people apart.",
+       "**War and injury:** “spasms of paper red”, “blockade”, “Sellotape bandaged”, “steeled the softening”, “intoxicated”, “reinforcements”. Military words invade the home: the domestic scene becomes a **home front**.",
+       "**Childhood:** “Eskimos”, the cat, his bedroom, the “treasure chest”, his “playground voice”. She still sees **the boy inside the young man**.",
+       "**Remembrance and religion:** “Armistice Sunday”, “poppies”, war graves, the church yard, the “single dove”, the “war memorial”. Her journey follows the **rituals of public mourning**.",
+       "**Touch:** pinning, “smoothed”, the noses she does not rub, the hair she does not touch, “traced”, leaning. Love is shown with **hands rather than words**."
+     ]},
+    {"kind": "text", "title": "Has the son died? (ambiguity)",
+     "paras": [
+       "**Reading 1: he has been killed.** The war graves, the memorial, the names she traces and the dove (often a symbol of the soul) all point to death. The poem would then be her memory of the last time she saw him.",
+       "**Reading 2: he has gone to war and she is afraid.** Nothing says he has died. Her visit to the memorial may come soon after he leaves: she imagines the worst, and the poem captures the **fear every soldier’s family lives with**.",
+       "**Reading 3: he has simply grown up and left home.** The blazer looks like school uniform, and some readers see a parent letting go of a child; the war imagery shows how a leaving can feel like **a bereavement**.",
+       "**In the exam:** never state that the son is dead. Write that Weir **implies** loss and show how, then explain why the ambiguity matters: it lets one mother speak for **every family waiting for news**."
+     ]},
+    {"kind": "text", "title": "Themes",
+     "paras": [
+       "**The effects of conflict on families:** the war is felt at home before the son even reaches it (“spasms of paper red”, “Sellotape bandaged”).",
+       "**Loss and grief:** implied, never stated (“war memorial”, “wishbone”).",
+       "**Memory and childhood:** the mother keeps returning to the boy (“Eskimos”, “playground voice”).",
+       "**Letting go:** courage at home as well as at war (“steeled the softening”, “brave”, “song bird”).",
+       "**Remembrance:** public rituals of mourning set against private grief (“Armistice Sunday”, “poppies”)."
+     ]},
+    {"kind": "text", "title": "Compare with",
+     "paras": [
+       "**War Photographer** (Duffy): both show conflict from a distance, in ordinary British places. Weir’s mother feels loss intensely and privately; Duffy’s newspaper readers barely feel at all. Both use small domestic details to carry huge emotions.",
+       "**Kamikaze** (Garland): a family’s loss told by women, through memories of childhood. In both, a loved one is lost without a funeral: the pilot comes home but is treated as if he were dead, and the son in Poppies may or may not return.",
+       "**Remains** (Armitage): the aftermath of conflict at home. Armitage gives the soldier’s voice and his guilt; Weir gives the mother’s voice and her fear. Both endings are unresolved, and both speakers cannot let go of an image.",
+       "**The Émigrée** (Rumens): a speaker holding on to a bright, childlike memory of something lost; both use childhood images and leave the ending open.",
+       "**The Charge of the Light Brigade** (Tennyson) and **Exposure** (Owen): war poetry by men, about soldiers. Tennyson tells the nation to honour the dead; Weir shows what that honour costs one mother. Owen’s soldiers dream of home; Weir shows home dreaming of the soldier.",
+       "**Bayonet Charge** (Hughes): a young soldier’s terror in battle, the other side of Weir’s poem, where the mother can only imagine what her son will face."
+     ]},
+    {"kind": "table", "title": "Quotes to memorise", "key": false,
+     "columns": ["Quote", "Technique", "What to say about it"],
+     "rows": [
+       ["“spasms of paper red”", "Metaphor, plosives", "The poppy as a wound on his chest; war already enters the home."],
+       ["“Sellotape bandaged”", "Domestic and medical imagery", "Caring turns into nursing a wound."],
+       ["“steeled the softening”", "Juxtaposition, metaphor", "She hardens herself to hide her tears."],
+       ["“Eskimos”", "Flashback, childhood imagery", "She still sees the child, not the soldier."],
+       ["“turned into felt”", "Pun, asyndetic list", "Words fail; feeling replaces speech."],
+       ["“intoxicated”", "Metaphor, ambiguity", "Excited by freedom, or poisoned by the glamour of war."],
+       ["“song bird”", "Symbolism", "Letting him go; a soul released."],
+       ["“tucks, darts, pleats”", "Asyndetic list, pun", "Anxiety twisting her stomach; darts as weapons."],
+       ["“wishbone”", "Simile", "Fragile hope, and a hint of death."],
+       ["“playground voice”", "Childhood imagery, open ending", "She longs for the boy; no answer comes."]
+     ]}
+  ],
+  "thesis": "Weir presents the cost of conflict through a mother who never sees the battlefield: by stitching the language of war into her acts of care (“Sellotape bandaged”, “tucks, darts, pleats”) and ending, unresolved, at a war memorial where she listens for his “playground voice”, she shows that families fight their own war at home, and that every name remembered was somebody’s child."
+}

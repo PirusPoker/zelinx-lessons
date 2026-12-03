@@ -1,0 +1,1990 @@
+{
+ "code": "3.2.2f",
+ "title": "Exposure",
+ "poet": "Wilfred Owen",
+ "eyebrow": "AQA Power and Conflict · Poem 6 of 15",
+ "context": "drawn from the frozen trenches of the Western Front, January–February 1917; drafted 1917–18, published 1920, after his death",
+ "publicDomain": true,
+ "categories": [
+  {
+   "id": "language",
+   "label": "Language & imagery",
+   "hue": "yellow"
+  },
+  {
+   "id": "death",
+   "label": "Death, faith & home",
+   "hue": "pink"
+  },
+  {
+   "id": "structure",
+   "label": "Repetition & structure",
+   "hue": "green"
+  },
+  {
+   "id": "sound",
+   "label": "Sound & pararhyme",
+   "hue": "blue"
+  },
+  {
+   "id": "weather",
+   "label": "Weather as the enemy",
+   "hue": "orange"
+  },
+  {
+   "id": "syntax",
+   "label": "Syntax & questions",
+   "hue": "purple"
+  },
+  {
+   "id": "meter",
+   "label": "Metre & rhythm",
+   "hue": "lilac"
+  }
+ ],
+ "meter": {
+  "name": "Loose long lines + a short refrain line",
+  "explain": "No fixed metre. Each stanza has **four long lines** (12–15 syllables, about six beats) and a **short fifth line** of two or three beats. Owen loads the long lines with **spondees** (heavy double stresses) so they drag like the waiting; the short line drops away like a breath running out. The feet marked here only show where the stresses fall.",
+  "feet": [
+   {
+    "name": "Spondee",
+    "marks": "/ /",
+    "say": "DUM-DUM"
+   },
+   {
+    "name": "Iamb",
+    "marks": "– /",
+    "say": "da-DUM"
+   },
+   {
+    "name": "Anapaest",
+    "marks": "– – /",
+    "say": "da-da-DUM"
+   },
+   {
+    "name": "Trochee",
+    "marks": "/ –",
+    "say": "DUM-da"
+   }
+  ],
+  "example": {
+   "stress": "-/|-/-",
+   "syl": [
+    "But",
+    "noth",
+    "~ing",
+    "hap",
+    "~pens."
+   ]
+  }
+ },
+ "stanzas": [
+  {
+   "label": "I",
+   "summary": "Freezing and sleepless, the soldiers wait through a silent night, nervous of an attack that never comes.",
+   "rhythm": "Long lines weighed down by spondees (BRAINS ACHE, ICED EAST WINDS). The ellipses let lines 1–3 trail away. Line 5 drops to two beats: the anticlimax.",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Our brains ache, in the merciless iced east winds that knive us …",
+     "scan": {
+      "syl": [
+       "Our",
+       "brains",
+       "ache,",
+       "in",
+       "the",
+       "mer",
+       "~ci",
+       "~less",
+       "iced",
+       "east",
+       "winds",
+       "that",
+       "knive",
+       "us …"
+      ],
+      "stress": "-/|/-|-/|--|//|/-|/-"
+     }
+    },
+    {
+     "n": 2,
+     "text": "Wearied we keep awake because the night is silent …",
+     "scan": {
+      "syl": [
+       "Wear",
+       "~ied",
+       "we",
+       "keep",
+       "a",
+       "~wake",
+       "be",
+       "~cause",
+       "the",
+       "night",
+       "is",
+       "si",
+       "~lent …"
+      ],
+      "stress": "/-|-/|-/|-/|-/|-/-"
+     }
+    },
+    {
+     "n": 3,
+     "text": "Low, drooping flares confuse our memory of the salient …",
+     "scan": {
+      "syl": [
+       "Low,",
+       "droop",
+       "~ing",
+       "flares",
+       "con",
+       "~fuse",
+       "our",
+       "mem",
+       "~o",
+       "~ry",
+       "of",
+       "the",
+       "sa",
+       "~li",
+       "~ent …"
+      ],
+      "stress": "//|-/|-/|-/|--|--/|--"
+     }
+    },
+    {
+     "n": 4,
+     "text": "Worried by silence, sentries whisper, curious, nervous,",
+     "scan": {
+      "syl": [
+       "Wor",
+       "~ried",
+       "by",
+       "si",
+       "~lence,",
+       "sen",
+       "~tries",
+       "whis",
+       "~per,",
+       "cu",
+       "~ri",
+       "~ous,",
+       "ner",
+       "~vous,"
+      ],
+      "stress": "/--|/-|/-|/-|/--|/-"
+     }
+    },
+    {
+     "n": 5,
+     "text": "But nothing happens.",
+     "scan": {
+      "syl": [
+       "But",
+       "noth",
+       "~ing",
+       "hap",
+       "~pens."
+      ],
+      "stress": "-/|-/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "II",
+   "summary": "The wind tugs at the barbed wire; distant guns rumble like a rumour of someone else’s war.",
+   "rhythm": "Line 9 opens with a spondee (FAR OFF), then drifts in anapaests (like a DULL) as the gunfire fades into rumour. Line 10 is three blunt beats.",
+   "lines": [
+    {
+     "n": 6,
+     "text": "Watching, we hear the mad gusts tugging on the wire,",
+     "scan": {
+      "syl": [
+       "Watch",
+       "~ing,",
+       "we",
+       "hear",
+       "the",
+       "mad",
+       "gusts",
+       "tug",
+       "~ging",
+       "on",
+       "the",
+       "wire,"
+      ],
+      "stress": "/-|-/|-/|//|--|-/"
+     }
+    },
+    {
+     "n": 7,
+     "text": "Like twitching agonies of men among its brambles.",
+     "scan": {
+      "syl": [
+       "Like",
+       "twitch",
+       "~ing",
+       "ag",
+       "~o",
+       "~nies",
+       "of",
+       "men",
+       "a",
+       "~mong",
+       "its",
+       "bram",
+       "~bles."
+      ],
+      "stress": "-/|-/|--|-/|-/|-/-"
+     }
+    },
+    {
+     "n": 8,
+     "text": "Northward, incessantly, the flickering gunnery rumbles,",
+     "scan": {
+      "syl": [
+       "North",
+       "~ward,",
+       "in",
+       "~ces",
+       "~sant",
+       "~ly,",
+       "the",
+       "flick",
+       "~er",
+       "~ing",
+       "gun",
+       "~ner",
+       "~y",
+       "rum",
+       "~bles,"
+      ],
+      "stress": "/-|-/|--|-/|--|/-|-/-"
+     }
+    },
+    {
+     "n": 9,
+     "text": "Far off, like a dull rumour of some other war.",
+     "scan": {
+      "syl": [
+       "Far",
+       "off,",
+       "like",
+       "a",
+       "dull",
+       "ru",
+       "~mour",
+       "of",
+       "some",
+       "oth",
+       "~er",
+       "war."
+      ],
+      "stress": "//|--/|/-|--/|-/"
+     }
+    },
+    {
+     "n": 10,
+     "text": "What are we doing here?",
+     "scan": {
+      "syl": [
+       "What",
+       "are",
+       "we",
+       "do",
+       "~ing",
+       "here?"
+      ],
+      "stress": "/-|-/|-/"
+     }
+    }
+   ]
+  },
+  {
+   "label": "III",
+   "summary": "Dawn brings no hope, only more misery: the clouds attack like an army.",
+   "rhythm": "Line 12 is crammed with stresses (war LASTS, RAIN SOAKS … CLOUDS SAG): monotony you can hear. Line 14 marches in near-regular iambs, like ranks advancing.",
+   "lines": [
+    {
+     "n": 11,
+     "text": "The poignant misery of dawn begins to grow …",
+     "scan": {
+      "syl": [
+       "The",
+       "poign",
+       "~ant",
+       "mis",
+       "~er",
+       "~y",
+       "of",
+       "dawn",
+       "be",
+       "~gins",
+       "to",
+       "grow …"
+      ],
+      "stress": "-/|-/|--|-/|-/|-/"
+     }
+    },
+    {
+     "n": 12,
+     "text": "We only know war lasts, rain soaks, and clouds sag stormy.",
+     "scan": {
+      "syl": [
+       "We",
+       "on",
+       "~ly",
+       "know",
+       "war",
+       "lasts,",
+       "rain",
+       "soaks,",
+       "and",
+       "clouds",
+       "sag",
+       "storm",
+       "~y."
+      ],
+      "stress": "-/|-/|//|//|-/|//-"
+     }
+    },
+    {
+     "n": 13,
+     "text": "Dawn massing in the east her melancholy army",
+     "scan": {
+      "syl": [
+       "Dawn",
+       "mass",
+       "~ing",
+       "in",
+       "the",
+       "east",
+       "her",
+       "mel",
+       "~an",
+       "~chol",
+       "~y",
+       "ar",
+       "~my"
+      ],
+      "stress": "//|--|-/|-/|-/|-/-"
+     }
+    },
+    {
+     "n": 14,
+     "text": "Attacks once more in ranks on shivering ranks of grey,",
+     "scan": {
+      "syl": [
+       "At",
+       "~tacks",
+       "once",
+       "more",
+       "in",
+       "ranks",
+       "on",
+       "shiv",
+       "~er",
+       "~ing",
+       "ranks",
+       "of",
+       "grey,"
+      ],
+      "stress": "-/|-/|-/|-/|--/|-/"
+     }
+    },
+    {
+     "n": 15,
+     "text": "But nothing happens.",
+     "scan": {
+      "syl": [
+       "But",
+       "noth",
+       "~ing",
+       "hap",
+       "~pens."
+      ],
+      "stress": "-/|-/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "IV",
+   "summary": "A burst of bullets passes harmlessly; the snow is deadlier, drifting on the indifferent wind.",
+   "rhythm": "Line 16 runs fast and even, like the bullets. The commas of line 18 (“flock, pause, and renew”) make the reader stop and start like the snow.",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Sudden successive flights of bullets streak the silence.",
+     "scan": {
+      "syl": [
+       "Sud",
+       "~den",
+       "suc",
+       "~ces",
+       "~sive",
+       "flights",
+       "of",
+       "bul",
+       "~lets",
+       "streak",
+       "the",
+       "si",
+       "~lence."
+      ],
+      "stress": "/-|-/|-/|-/|-/|-/-"
+     }
+    },
+    {
+     "n": 17,
+     "text": "Less deadly than the air that shudders black with snow,",
+     "scan": {
+      "syl": [
+       "Less",
+       "dead",
+       "~ly",
+       "than",
+       "the",
+       "air",
+       "that",
+       "shud",
+       "~ders",
+       "black",
+       "with",
+       "snow,"
+      ],
+      "stress": "//|--|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 18,
+     "text": "With sidelong flowing flakes that flock, pause, and renew,",
+     "scan": {
+      "syl": [
+       "With",
+       "side",
+       "~long",
+       "flow",
+       "~ing",
+       "flakes",
+       "that",
+       "flock,",
+       "pause,",
+       "and",
+       "re",
+       "~new,"
+      ],
+      "stress": "-/|-/|-/|-/|/-|-/"
+     }
+    },
+    {
+     "n": 19,
+     "text": "We watch them wandering up and down the wind’s nonchalance,",
+     "scan": {
+      "syl": [
+       "We",
+       "watch",
+       "them",
+       "wan",
+       "~der",
+       "~ing",
+       "up",
+       "and",
+       "down",
+       "the",
+       "wind’s",
+       "non",
+       "~cha",
+       "~lance,"
+      ],
+      "stress": "-/|-/|--/|-/|-/|/--"
+     }
+    },
+    {
+     "n": 20,
+     "text": "But nothing happens.",
+     "scan": {
+      "syl": [
+       "But",
+       "noth",
+       "~ing",
+       "hap",
+       "~pens."
+      ],
+      "stress": "-/|-/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "V",
+   "summary": "Snow feels for their faces; numb with cold, the men drift into dreams of summer, and wonder if they are dying.",
+   "rhythm": "Lines 23–24 fall into soft dactyls and trochees (DEEP in-to GRASS-i-er), a lulling dream rhythm. The dash and short line 25 break the spell.",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Pale flakes with fingering stealth come feeling for our faces—",
+     "scan": {
+      "syl": [
+       "Pale",
+       "flakes",
+       "with",
+       "fin",
+       "~ger",
+       "~ing",
+       "stealth",
+       "come",
+       "feel",
+       "~ing",
+       "for",
+       "our",
+       "fa",
+       "~ces—"
+      ],
+      "stress": "//|-/|--/|-/|--|-/-"
+     }
+    },
+    {
+     "n": 22,
+     "text": "We cringe in holes, back on forgotten dreams, and stare, snow-dazed,",
+     "scan": {
+      "syl": [
+       "We",
+       "cringe",
+       "in",
+       "holes,",
+       "back",
+       "on",
+       "for",
+       "~got",
+       "~ten",
+       "dreams,",
+       "and",
+       "stare,",
+       "snow-",
+       "~dazed,"
+      ],
+      "stress": "-/|-/|/-|-/|-/|-/|//"
+     }
+    },
+    {
+     "n": 23,
+     "text": "Deep into grassier ditches. So we drowse, sun-dozed,",
+     "scan": {
+      "syl": [
+       "Deep",
+       "in",
+       "~to",
+       "grass",
+       "~i",
+       "~er",
+       "ditch",
+       "~es.",
+       "So",
+       "we",
+       "drowse,",
+       "sun-",
+       "~dozed,"
+      ],
+      "stress": "/--|/--|/-|--/|//"
+     }
+    },
+    {
+     "n": 24,
+     "text": "Littered with blossoms trickling where the blackbird fusses.",
+     "scan": {
+      "syl": [
+       "Lit",
+       "~tered",
+       "with",
+       "blos",
+       "~soms",
+       "trick",
+       "~ling",
+       "where",
+       "the",
+       "black",
+       "~bird",
+       "fus",
+       "~ses."
+      ],
+      "stress": "/--|/-|/-|/-|/-|/-"
+     }
+    },
+    {
+     "n": 25,
+     "text": "—Is it that we are dying?",
+     "scan": {
+      "syl": [
+       "—Is",
+       "it",
+       "that",
+       "we",
+       "are",
+       "dy",
+       "~ing?"
+      ],
+      "stress": "/-|--|-/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "VI",
+   "summary": "In their minds they go home, see the fire and the crickets, but find the doors closed to them.",
+   "rhythm": "Line 26 drags with stresses (GHOSTS DRAG HOME). Colons split line 29, so the doors shut in the middle of the line.",
+   "lines": [
+    {
+     "n": 26,
+     "text": "Slowly our ghosts drag home: glimpsing the sunk fires, glozed",
+     "scan": {
+      "syl": [
+       "Slow",
+       "~ly",
+       "our",
+       "ghosts",
+       "drag",
+       "home:",
+       "glimps",
+       "~ing",
+       "the",
+       "sunk",
+       "fires,",
+       "glozed"
+      ],
+      "stress": "/--|//|//|--/|//"
+     }
+    },
+    {
+     "n": 27,
+     "text": "With crusted dark-red jewels; crickets jingle there;",
+     "scan": {
+      "syl": [
+       "With",
+       "crust",
+       "~ed",
+       "dark-",
+       "~red",
+       "jew",
+       "~els;",
+       "crick",
+       "~ets",
+       "jin",
+       "~gle",
+       "there;"
+      ],
+      "stress": "-/|-/|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 28,
+     "text": "For hours the innocent mice rejoice: the house is theirs;",
+     "scan": {
+      "syl": [
+       "For",
+       "hours",
+       "the",
+       "in",
+       "~no",
+       "~cent",
+       "mice",
+       "re",
+       "~joice:",
+       "the",
+       "house",
+       "is",
+       "theirs;"
+      ],
+      "stress": "-/|-/|--/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 29,
+     "text": "Shutters and doors, all closed: on us the doors are closed,—",
+     "scan": {
+      "syl": [
+       "Shut",
+       "~ters",
+       "and",
+       "doors,",
+       "all",
+       "closed:",
+       "on",
+       "us",
+       "the",
+       "doors",
+       "are",
+       "closed,—"
+      ],
+      "stress": "/-|-/|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 30,
+     "text": "We turn back to our dying.",
+     "scan": {
+      "syl": [
+       "We",
+       "turn",
+       "back",
+       "to",
+       "our",
+       "dy",
+       "~ing."
+      ],
+      "stress": "-/|/-|-/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "VII",
+   "summary": "They try to justify their suffering: they lie out here so that home stays safe, but their faith is fading.",
+   "rhythm": "The most argued stanza, mostly iambic, like reasoning step by step. Spondees (KIND FIRES BURN, SUNS SMILE TRUE) weigh down the hope.",
+   "lines": [
+    {
+     "n": 31,
+     "text": "Since we believe not otherwise can kind fires burn;",
+     "scan": {
+      "syl": [
+       "Since",
+       "we",
+       "be",
+       "~lieve",
+       "not",
+       "oth",
+       "~er",
+       "~wise",
+       "can",
+       "kind",
+       "fires",
+       "burn;"
+      ],
+      "stress": "--|-/|//|--|-/|//"
+     }
+    },
+    {
+     "n": 32,
+     "text": "Nor ever suns smile true on child, or field, or fruit.",
+     "scan": {
+      "syl": [
+       "Nor",
+       "ev",
+       "~er",
+       "suns",
+       "smile",
+       "true",
+       "on",
+       "child,",
+       "or",
+       "field,",
+       "or",
+       "fruit."
+      ],
+      "stress": "//|-/|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 33,
+     "text": "For God’s invincible spring our love is made afraid;",
+     "scan": {
+      "syl": [
+       "For",
+       "God’s",
+       "in",
+       "~vin",
+       "~ci",
+       "~ble",
+       "spring",
+       "our",
+       "love",
+       "is",
+       "made",
+       "a",
+       "~fraid;"
+      ],
+      "stress": "-/|-/|--/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 34,
+     "text": "Therefore, not loath, we lie out here; therefore were born,",
+     "scan": {
+      "syl": [
+       "There",
+       "~fore,",
+       "not",
+       "loath,",
+       "we",
+       "lie",
+       "out",
+       "here;",
+       "there",
+       "~fore",
+       "were",
+       "born,"
+      ],
+      "stress": "/-|//|-/|-/|/-|-/"
+     }
+    },
+    {
+     "n": 35,
+     "text": "For love of God seems dying.",
+     "scan": {
+      "syl": [
+       "For",
+       "love",
+       "of",
+       "God",
+       "seems",
+       "dy",
+       "~ing."
+      ],
+      "stress": "-/|-/|-/-"
+     }
+    }
+   ]
+  },
+  {
+   "label": "VIII",
+   "summary": "The frost will kill more men tonight; the burying party, shaking, buries frozen comrades. Still nothing happens.",
+   "rhythm": "Line 36 is a perfectly regular iambic line: the frost’s certainty. The poem ends on the same two-beat refrain it began with.",
+   "lines": [
+    {
+     "n": 36,
+     "text": "Tonight, this frost will fasten on this mud and us,",
+     "scan": {
+      "syl": [
+       "To",
+       "~night,",
+       "this",
+       "frost",
+       "will",
+       "fas",
+       "~ten",
+       "on",
+       "this",
+       "mud",
+       "and",
+       "us,"
+      ],
+      "stress": "-/|-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 37,
+     "text": "Shrivelling many hands, puckering foreheads crisp.",
+     "scan": {
+      "syl": [
+       "Shriv",
+       "~el",
+       "~ling",
+       "man",
+       "~y",
+       "hands,",
+       "puck",
+       "~er",
+       "~ing",
+       "fore",
+       "~heads",
+       "crisp."
+      ],
+      "stress": "/-|-/|-/|/--|/-|/"
+     }
+    },
+    {
+     "n": 38,
+     "text": "The burying-party, picks and shovels in shaking grasp,",
+     "scan": {
+      "syl": [
+       "The",
+       "bur",
+       "~y",
+       "~ing-",
+       "~par",
+       "~ty,",
+       "picks",
+       "and",
+       "shov",
+       "~els",
+       "in",
+       "shak",
+       "~ing",
+       "grasp,"
+      ],
+      "stress": "-/|--/|-/|-/|--/|-/"
+     }
+    },
+    {
+     "n": 39,
+     "text": "Pause over half-known faces. All their eyes are ice,",
+     "scan": {
+      "syl": [
+       "Pause",
+       "o",
+       "~ver",
+       "half-",
+       "~known",
+       "fa",
+       "~ces.",
+       "All",
+       "their",
+       "eyes",
+       "are",
+       "ice,"
+      ],
+      "stress": "//|-/|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 40,
+     "text": "But nothing happens.",
+     "scan": {
+      "syl": [
+       "But",
+       "noth",
+       "~ing",
+       "hap",
+       "~pens."
+      ],
+      "stress": "-/|-/-"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1",
+   "line": 1,
+   "phrase": "Our brains ache",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Collective pronoun · allusion (Keats) · physical pain",
+   "body": "“Our” = one shared voice for all the men: no names, no “I”. It echoes Keats’s “My heart aches” (*Ode to a Nightingale*), but Romantic heartache becomes **literal pain**: the cold is inside their heads.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n2",
+   "line": 1,
+   "phrase": "Our brains ache",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Spondees · long line",
+   "body": "Stresses pile up: BRAINS ACHE … ICED EAST WINDS. Heavy beats make this 14-syllable line **drag** like the night. Compare the gallop of *The Charge of the Light Brigade*.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n3",
+   "line": 1,
+   "phrase": "merciless iced east winds",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Personification · weather as the enemy",
+   "body": "“merciless” gives the wind a soldier’s cruelty. It blows from the **east**, where the German lines were: the weather has taken the enemy’s place. This is the poem’s central idea.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n4",
+   "line": 1,
+   "phrase": "knive us",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Noun turned into a verb (neologism)",
+   "body": "Owen makes “knife” a verb: the wind **stabs**. The unusual spelling makes the reader stop on it, like a cut.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n5",
+   "line": 2,
+   "phrase": "Wearied we keep awake",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Paradox · alliteration (w) · ellipsis",
+   "body": "Exhausted, but unable to sleep in case of attack. The ellipsis at the end of lines 1–3 trails off into **silence and waiting**: there is nothing more to say.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n6",
+   "line": 3,
+   "phrase": "salient",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Military lexis · pararhyme (silent / salient)",
+   "body": "A **salient** is a bulge in the front line, exposed to fire on three sides. It half-rhymes with “silent” (line 2): the consonants match, the vowels jar. The near-miss unsettles the ear, as the flares “confuse” the men.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n7",
+   "line": 4,
+   "phrase": "sentries whisper",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Sibilance · asyndetic list",
+   "body": "“s” sounds hiss through the line like whispering, or the wind. The list of adjectives with no “and” (curious, nervous) **piles up anxiety**.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n8",
+   "line": 4,
+   "phrase": "nervous",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Pararhyme (knive us / nervous) · ABBAC rhyme scheme",
+   "body": "Owen’s signature: the consonants match (n-v-s) but the vowels change. Every stanza rhymes **ABBAC** in these near-misses, so the ear never hears the click of a full rhyme. **Nothing resolves**, just as nothing happens.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n9",
+   "line": 5,
+   "phrase": "But nothing happens.",
+   "occurrence": 1,
+   "cat": "structure",
+   "second": false,
+   "tech": "Refrain · anticlimax · short line",
+   "body": "Four long lines of tension collapse into two beats. “But” sets up an event and then denies it. Repeated four times (5, 15, 20, 40): **boredom and waiting are the war**.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n10",
+   "line": 6,
+   "phrase": "mad gusts tugging on the wire",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Personification · verb ‘tugging’",
+   "body": "The wind is **insane**, pulling at the barbed wire like a soldier trying to break through. Nature behaves like the enemy.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n11",
+   "line": 7,
+   "phrase": "twitching agonies of men",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Simile · imagery of the dying",
+   "body": "The wire jerks like dying men caught on it; “agonies” reduces the men to **pure pain**. The wire’s barbs are “brambles”, a hedgerow word: war has become part of the landscape.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n12",
+   "line": 9,
+   "phrase": "a dull rumour of some other war",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Simile · sound link (rumbles / rumour)",
+   "body": "The “rumbles” of line 8 become a “rumour”: real battle is distant **hearsay**. “some other war” suggests their war is a different one, against the cold.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 8,
+     "phrase": "rumbles,"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "line": 10,
+   "phrase": "What are we doing here?",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Rhetorical question · short line",
+   "body": "The refrain line becomes a blunt question about their position and the **whole war’s purpose**. No answer comes: the next stanza simply describes more misery.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n14",
+   "line": 11,
+   "phrase": "The poignant misery of dawn",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Subverted symbol · abstract noun",
+   "body": "Dawn usually brings **hope** and a new start (and was the usual time to attack). Here it brings only misery. poignant = painfully sharp.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n15",
+   "line": 12,
+   "phrase": "war lasts, rain soaks, and clouds sag stormy",
+   "occurrence": 1,
+   "cat": "structure",
+   "second": false,
+   "tech": "Tricolon · monosyllables · spondees",
+   "body": "Three short clauses of plain fact. Heavy monosyllables (LASTS, RAIN SOAKS, CLOUDS SAG) make the line **trudge**. “We only know”: the soldiers’ whole knowledge is endurance.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n16",
+   "line": 13,
+   "phrase": "her melancholy army",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Extended metaphor · personification · military lexis",
+   "body": "Dawn is a general **“massing” troops in the east**, where the Germans were. The grey clouds are her army, attacking “in ranks”. The real enemy never appears; the weather fights the war.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n17",
+   "line": 14,
+   "phrase": "shivering ranks of grey",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Ambiguity · repetition (ranks … ranks)",
+   "body": "Are the grey ranks the clouds, or the soldiers standing in lines, grey with cold? **Attackers and attacked blur together.** Grey was also the colour of German uniforms.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n18",
+   "line": 16,
+   "phrase": "Sudden successive flights of bullets",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Sibilance · the only direct fire",
+   "body": "“s” sounds whistle like bullets. This is the **only fire aimed at them** in the poem (the guns of line 8 are far off), and it streaks past in one line, changing nothing.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n19",
+   "line": 17,
+   "phrase": "Less deadly than the air",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Comparative · reversal of expectation",
+   "body": "The bullets are **less dangerous than the weather**. Owen states the poem’s argument outright: the cold kills more surely than the enemy.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n20",
+   "line": 17,
+   "phrase": "shudders black with snow",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Personification · colour imagery",
+   "body": "The air “shudders” like a freezing man. Snow, usually white and pure, is **black** against the night sky: nature turned dark.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n21",
+   "line": 18,
+   "phrase": "flowing flakes that flock, pause, and renew",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Alliteration (fl) · asyndetic verbs · caesura",
+   "body": "Soft “fl” sounds drift like snow; “flock” makes the flakes birds, or an army. The commas force the reader to **stop and start**, like the flurries.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n22",
+   "line": 19,
+   "phrase": "the wind’s nonchalance",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Personification · abstract noun",
+   "body": "nonchalance = casual unconcern. Nature is not cruel so much as **indifferent**: the men’s suffering means nothing to it.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n23",
+   "line": 21,
+   "phrase": "fingering stealth",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Personification · alliteration (f)",
+   "body": "The snow creeps up and touches their faces like a **thief or an assassin**. “flakes … fingering … feeling … faces”: soft “f” sounds make it intimate and sinister.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n24",
+   "line": 22,
+   "phrase": "We cringe in holes",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Animal imagery · dehumanisation",
+   "body": "“cringe” and “holes” make the men **frightened animals** in burrows. No heroism here, only cowering.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n25",
+   "line": 22,
+   "phrase": "snow-dazed",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Compound adjective · pararhyme (snow-dazed / sun-dozed)",
+   "body": "Dazed by snow, then “sun-dozed” in the next line: one vowel changes and frozen confusion becomes a **warm summer dream** of “grassier ditches”. The dream is a symptom of hypothermia.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 23,
+     "phrase": "sun-dozed,"
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "line": 24,
+   "phrase": "where the blackbird fusses",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Pastoral imagery · home",
+   "body": "An English spring: blossoms and a busy blackbird. The men escape into **memories of home**. But “Littered” is a battlefield word: even the dream is haunted.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n27",
+   "line": 25,
+   "phrase": "Is it that we are dying?",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Question · dash · return to reality",
+   "body": "The dash snaps the dream. The question is asked calmly, almost politely: drowsiness in the cold is a **sign of death**, and they half-know it.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n28",
+   "line": 26,
+   "phrase": "our ghosts drag home",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Metaphor · verb ‘drag’",
+   "body": "Their spirits, or their imaginations, travel home **as if they were already dead**. “drag” is the pace of exhausted men.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n29",
+   "line": 27,
+   "phrase": "crusted dark-red jewels",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Metaphor · colour imagery",
+   "body": "The embers of a home fire become precious stones: **warmth as treasure**. “dark-red” may also suggest blood.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n30",
+   "line": 27,
+   "phrase": "crickets jingle there",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Onomatopoeia · domestic imagery",
+   "body": "A cricket on the hearth was a traditional sign of a **happy home** (Dickens wrote *The Cricket on the Hearth*). The jingle is cosy, and out of reach.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n31",
+   "line": 28,
+   "phrase": "the innocent mice rejoice",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Personification · irony",
+   "body": "The mice own the house now: the men are absent, or already forgotten. “innocent” hints that the soldiers **no longer feel innocent**.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n32",
+   "line": 29,
+   "phrase": "on us the doors are closed",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Repetition · symbolism · caesura",
+   "body": "The doors are shut against them: home cannot be reached, or **has shut them out**. Repetition and the colon make it final. The men are abandoned by the country they are dying for.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n33",
+   "line": 30,
+   "phrase": "We turn back to our dying.",
+   "occurrence": 1,
+   "cat": "structure",
+   "second": false,
+   "tech": "Refrain variation · acceptance",
+   "body": "The question of line 25 is answered: they are dying, and they **go back to it like a job**. A calm statement is more disturbing than a cry.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n34",
+   "line": 31,
+   "phrase": "kind fires burn",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Allusion · justification",
+   "body": "Echoes the 1914 song **“Keep the Home Fires Burning”**. The men tell themselves they must suffer so that home stays warm and safe: the reason for their sacrifice, offered and doubted.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n35",
+   "line": 34,
+   "phrase": "therefore were born",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Repetition (Therefore … therefore) · litotes · fatalism",
+   "body": "Logical connectives make death sound **reasoned**: they were born for this. “not loath” = not unwilling, a weary acceptance rather than enthusiasm.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 34,
+     "phrase": "not loath"
+    }
+   ]
+  },
+  {
+   "id": "n36",
+   "line": 35,
+   "phrase": "For love of God seems dying.",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Ambiguity · refrain variation",
+   "body": "Is God’s love for them dying? Is their love of God dying? Or are they dying for the love of God? Owen keeps all three: **faith is failing**.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n37",
+   "line": 36,
+   "phrase": "this frost will fasten",
+   "occurrence": 1,
+   "cat": "weather",
+   "second": false,
+   "tech": "Future tense · alliteration (f) · personification",
+   "body": "“will” = **certainty**: tonight the frost will grip them, as it grips the mud. The frost acts like an enemy taking prisoners.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n38",
+   "line": 36,
+   "phrase": "this mud and us",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Zeugma · dehumanisation",
+   "body": "The frost fastens on two things at once, the mud and the men: they are **equal**, just more matter for the cold.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n39",
+   "line": 38,
+   "phrase": "The burying-party",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Compound noun · irony · plosives",
+   "body": "The living bury the frozen dead, but their own hands are **shaking**: they could be next. Plosives (picks, party, Pause) sound like digging.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n40",
+   "line": 39,
+   "phrase": "All their eyes are ice",
+   "occurrence": 1,
+   "cat": "death",
+   "second": false,
+   "tech": "Metaphor · ambiguity · assonance",
+   "body": "The dead men’s eyes are frozen, but it may be the burying party’s eyes too, **numb and emotionless**. The long “i” sounds (eyes / ice) chill the line. The faces are only “half-known”: death strips away identity.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 39,
+     "phrase": "half-known faces."
+    }
+   ]
+  },
+  {
+   "id": "n41",
+   "line": 40,
+   "phrase": "But nothing happens.",
+   "occurrence": 1,
+   "cat": "structure",
+   "second": false,
+   "tech": "Refrain · cyclical structure",
+   "body": "After deaths, burials and lost faith, the poem ends **where it began**. Death by cold does not count as an event. The circle shows a war going nowhere.",
+   "key": true,
+   "side": "left"
+  }
+ ],
+ "sections": [
+  {
+   "kind": "table",
+   "title": "Pararhyme pairs",
+   "key": true,
+   "intro": "Owen’s half-rhyme keeps the consonants and changes the vowel. Every stanza rhymes ABBAC this way. Naming a pair and its effect is a top-band AO2 point.",
+   "columns": [
+    "Stanza",
+    "Pararhymes",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "I",
+     "knive us / nervous · silent / salient",
+     "Sharp sounds that never settle: unease from the first line."
+    ],
+    [
+     "II",
+     "wire / war · brambles / rumbles",
+     "The wire and the war chime together: the landscape is the war."
+    ],
+    [
+     "III",
+     "grow / grey · stormy / army",
+     "Weather and army linked by sound."
+    ],
+    [
+     "IV",
+     "silence / nonchalance · snow / renew",
+     "Silence and indifference echo each other."
+    ],
+    [
+     "V",
+     "faces / fusses · snow-dazed / sun-dozed",
+     "Cold and warmth are one vowel apart: the dream is close to death."
+    ],
+    [
+     "VI",
+     "glozed / closed · there / theirs",
+     "The warm glow rhymes with the shut door."
+    ],
+    [
+     "VII",
+     "burn / born · fruit / afraid",
+     "To be born is to burn out: birth and sacrifice joined."
+    ],
+    [
+     "VIII",
+     "us / ice · crisp / grasp",
+     "“us” becomes “ice”: the men turn into the weather."
+    ]
+   ],
+   "after": "**Effect overall:** the rhymes almost close and never do. The ear waits for a resolution that does not come, exactly like the soldiers."
+  },
+  {
+   "kind": "chips",
+   "title": "How the refrain changes",
+   "cat": "structure",
+   "key": true,
+   "chips": [
+    {
+     "text": "But nothing happens.",
+     "sub": "I"
+    },
+    {
+     "text": "What are we doing here?",
+     "sub": "II"
+    },
+    {
+     "text": "But nothing happens.",
+     "sub": "III, IV"
+    },
+    {
+     "text": "Is it that we are dying?",
+     "sub": "V"
+    },
+    {
+     "text": "We turn back to our dying.",
+     "sub": "VI"
+    },
+    {
+     "text": "For love of God seems dying.",
+     "sub": "VII"
+    },
+    {
+     "text": "But nothing happens.",
+     "sub": "VIII"
+    }
+   ],
+   "after": "Stanzas I–IV end in **waiting and questioning**; V–VII end on **“dying”**: a question, then acceptance, then the death of faith. VIII returns to the opening words, so the poem is a **circle**: the waiting never ends."
+  },
+  {
+   "kind": "chips",
+   "title": "Pronoun journey (syntax)",
+   "cat": "syntax",
+   "chips": [
+    {
+     "text": "Our brains",
+     "sub": "l.1"
+    },
+    {
+     "text": "we hear",
+     "sub": "l.6"
+    },
+    {
+     "text": "We only know",
+     "sub": "l.12"
+    },
+    {
+     "text": "We cringe",
+     "sub": "l.22"
+    },
+    {
+     "text": "our ghosts",
+     "sub": "l.26"
+    },
+    {
+     "text": "on us",
+     "sub": "l.29"
+    },
+    {
+     "text": "we lie out here",
+     "sub": "l.34"
+    },
+    {
+     "text": "this mud and us",
+     "sub": "l.36"
+    },
+    {
+     "text": "their eyes",
+     "sub": "l.39"
+    }
+   ],
+   "after": "A **collective “we”** throughout: no names, no ranks, no “I”. The men are one suffering body. Their verbs are passive states, not deeds: watch, know, cringe, drowse, lie, turn back to dying. At the end “us” is lumped with the mud, and the dead become “their”: the speaker looks at the frozen bodies as if at his own future."
+  },
+  {
+   "kind": "techniques",
+   "title": "Every technique in the poem",
+   "rows": [
+    {
+     "group": "Form & structure",
+     "tech": "Cyclical structure",
+     "what": "The ending returns to the beginning",
+     "example": "“But nothing happens” (5, 40)",
+     "effect": "No progress: endless waiting"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Refrain",
+     "what": "A repeated closing line",
+     "example": "“But nothing happens” ×4",
+     "effect": "Boredom and anticlimax"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Five-line stanza (ABBAC)",
+     "what": "Four long lines and one short",
+     "example": "Every stanza",
+     "effect": "Each stanza runs out of breath"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Collective voice",
+     "what": "First-person plural",
+     "example": "“Our brains ache” (1)",
+     "effect": "Shared, anonymous suffering"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Shift into dream",
+     "what": "A move from the present into memory",
+     "example": "Stanzas V–VI",
+     "effect": "Hypothermia; longing for home"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Long lines",
+     "what": "12–15 syllables, about six beats",
+     "example": "Line 1",
+     "effect": "Slow, dragging time"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Spondee",
+     "what": "Two stresses together (/ /)",
+     "example": "“iced east winds” (1)",
+     "effect": "Weight and heaviness"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Short final line",
+     "what": "A line of two or three beats",
+     "example": "“What are we doing here?” (10)",
+     "effect": "Anticlimax; the breath gives out"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Caesura",
+     "what": "A pause in the middle of a line",
+     "example": "“flock, pause, and renew” (18)",
+     "effect": "Stop-start, like the snow"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Ellipsis",
+     "what": "Trailing dots",
+     "example": "“knive us …” (1)",
+     "effect": "Silence and waiting"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Falling rhythm",
+     "what": "Stress first in each foot (dactyls, trochees)",
+     "example": "“Deep into grassier ditches” (23)",
+     "effect": "A lulling, dream-like rhythm"
+    },
+    {
+     "group": "Sound",
+     "tech": "Pararhyme",
+     "what": "Consonants match, vowels change",
+     "example": "knive us / nervous (1, 4)",
+     "effect": "Unresolved and unsettling"
+    },
+    {
+     "group": "Sound",
+     "tech": "Sibilance",
+     "what": "Repeated “s” sounds",
+     "example": "“Sudden successive flights” (16)",
+     "effect": "Whistling bullets; hissing wind"
+    },
+    {
+     "group": "Sound",
+     "tech": "Alliteration",
+     "what": "Repeated first consonants",
+     "example": "“flowing flakes that flock” (18)",
+     "effect": "Drifting snow"
+    },
+    {
+     "group": "Sound",
+     "tech": "Onomatopoeia",
+     "what": "Words that sound like their meaning",
+     "example": "“rumbles” (8), “jingle” (27)",
+     "effect": "Distant guns; home comforts"
+    },
+    {
+     "group": "Sound",
+     "tech": "Assonance",
+     "what": "Repeated vowel sounds",
+     "example": "“eyes are ice” (39)",
+     "effect": "A chilling long vowel"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Rhetorical question",
+     "what": "A question with no answer",
+     "example": "“What are we doing here?” (10)",
+     "effect": "Questions the war’s purpose"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Asyndetic list",
+     "what": "A list without “and”",
+     "example": "“curious, nervous” (4)",
+     "effect": "Mounting anxiety"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Tricolon",
+     "what": "A group of three",
+     "example": "“war lasts, rain soaks, and clouds sag stormy” (12)",
+     "effect": "Monotony"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Repetition",
+     "what": "A word used again",
+     "example": "“Therefore … therefore” (34)",
+     "effect": "Reasoned fatalism"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Litotes",
+     "what": "Understatement by a negative",
+     "example": "“not loath” (34)",
+     "effect": "Weary acceptance"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Zeugma",
+     "what": "One verb with two different objects",
+     "example": "“fasten on this mud and us” (36)",
+     "effect": "Men equal to mud"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Future tense",
+     "what": "A verb about what will happen",
+     "example": "“this frost will fasten” (36)",
+     "effect": "Death is certain"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Present participles",
+     "what": "-ing verb forms",
+     "example": "“Watching”, “tugging” (6)",
+     "effect": "Ongoing, endless action"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Personification",
+     "what": "Giving human qualities to a thing",
+     "example": "“merciless iced east winds” (1)",
+     "effect": "The weather as the enemy"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Extended metaphor",
+     "what": "A metaphor developed over several lines",
+     "example": "“her melancholy army” (13)",
+     "effect": "Dawn as an attacking general"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Simile",
+     "what": "A comparison using like or as",
+     "example": "“like a dull rumour of some other war” (9)",
+     "effect": "Distant, unreal fighting"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Neologism",
+     "what": "A noun made into a verb",
+     "example": "“knive” (1)",
+     "effect": "The wind as a blade"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Allusion",
+     "what": "A reference to another text",
+     "example": "“Our brains ache” (Keats, 1); “kind fires” (song, 31)",
+     "effect": "Romantic and patriotic ideals undermined"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Ambiguity",
+     "what": "More than one meaning at once",
+     "example": "“For love of God seems dying” (35)",
+     "effect": "Faith failing"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Animal imagery",
+     "what": "Describing people as animals",
+     "example": "“We cringe in holes” (22)",
+     "effect": "Dehumanisation"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Metaphor",
+     "what": "Saying one thing is another",
+     "example": "“our ghosts drag home” (26)",
+     "effect": "Already dead"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Colour imagery",
+     "what": "Colours used for meaning",
+     "example": "“black with snow” (17), “dark-red jewels” (27)",
+     "effect": "Nature corrupted; the warmth of home"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Irony",
+     "what": "A meaning that clashes with expectation",
+     "example": "“Less deadly than the air” (17)",
+     "effect": "Bullets matter less than snow"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Symbolism",
+     "what": "An object standing for an idea",
+     "example": "“on us the doors are closed” (29)",
+     "effect": "Shut out by home"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Military lexis",
+     "what": "Vocabulary of war",
+     "example": "salient, sentries, flares, ranks",
+     "effect": "War words turned to the weather"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Context (AO3)",
+   "paras": [
+    "**Wilfred Owen (1893–1918)** enlisted in 1915 and reached the **Western Front** as an officer in January 1917, in one of the coldest winters on record. His letters home describe soldiers freezing to death in exposed positions.",
+    "In 1917 he was diagnosed with **shell shock** and sent to Craiglockhart War Hospital, Edinburgh, where he met the poet **Siegfried Sassoon**, who encouraged him to write honestly about the war.",
+    "*Exposure* was drafted in the winter of 1917–18 and revised in 1918. Owen went back to the front, won the Military Cross, and was **killed on 4 November 1918**, one week before the Armistice. His mother received the telegram as church bells rang for peace.",
+    "Very few of his poems were published in his lifetime; Sassoon helped publish his *Poems* in **1920**. Owen’s draft preface: “My subject is War, and the pity of War. The Poetry is in the pity.”",
+    "He wrote against the patriotic verse and propaganda that made war glorious: the tradition of poems like Tennyson’s *The Charge of the Light Brigade*, and the recruiting poems printed in newspapers. He admired **Keats**: line 1 echoes Keats’s “My heart aches”, turning Romantic feeling into physical pain.",
+    "A **salient** (line 3) is a bulge in the front line, exposed to fire on three sides, like the Ypres salient. The title means both **exposure** to the weather and exposing the truth of the war."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Form and structure (AO2)",
+   "paras": [
+    "**Eight stanzas of five lines:** four long lines and a short fifth, like a breath running out. Every stanza has the same shape: waiting, then the let-down.",
+    "**ABBAC rhyme in pararhyme** (half-rhyme): consonants match but vowels change (wire / war). The rhymes never resolve, like the waiting.",
+    "**Refrain:** “But nothing happens” ends stanzas I, III, IV and VIII. The other short lines are questions, then statements about dying: the poem moves from boredom to death.",
+    "**Cyclical structure:** the last line repeats the first stanza’s last line. No battle, no climax, no progress: the poem refuses a story with an ending.",
+    "**Collective first person** (we / our / us): a shared, anonymous experience. Owen speaks for all the men, and for none in particular.",
+    "**Present tense**, then future (“will fasten”): the suffering is ongoing and inevitable.",
+    "**Shift in stanzas V–VI** from the trench into dream and memory of home, then back to “our dying”."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Lexis: semantic fields",
+   "paras": [
+    "**Weather:** winds, snow, flakes, frost, ice, rain, clouds, dawn, air.",
+    "**War:** salient, sentries, flares, wire, gunnery, bullets, army, ranks, attacks, burying-party.",
+    "**Pain and the body:** brains ache, twitching agonies, cringe, shivering, Shrivelling, puckering.",
+    "**Home and nature:** fires, jewels, crickets, mice, blossoms, blackbird, child, field, fruit.",
+    "**Faith:** God’s invincible spring, love of God.",
+    "**Owen’s unusual words:** knive, glozed (glowing, glazed), nonchalance. Elsewhere the language is plain and monosyllabic: rain soaks, clouds sag."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Themes",
+   "paras": [
+    "**Nature as the enemy:** “merciless iced east winds”, “Less deadly than the air”.",
+    "**Futility and boredom of war:** “But nothing happens”.",
+    "**Suffering and death:** “All their eyes are ice”.",
+    "**Loss of faith:** “For love of God seems dying”.",
+    "**Home and alienation:** “on us the doors are closed”.",
+    "**Reality versus propaganda:** the title exposes what war is really like."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Compare with",
+   "paras": [
+    "**The Charge of the Light Brigade** (Tennyson): soldiers failed by those in power. Tennyson is second-hand and glorious, with a galloping rhythm; Owen is first-hand and bitter, with a slow, dragging one.",
+    "**Storm on the Island** (Heaney): weather described as a military attack, and a fear of “nothing”. Heaney’s islanders endure at home; Owen’s soldiers die in the open.",
+    "**Bayonet Charge** (Hughes): a First World War soldier, nature imagery, patriotism questioned. Hughes shows a moment of frantic action; Owen shows endless inaction.",
+    "**Remains** (Armitage): the mental cost of conflict. Armitage’s soldier is haunted by one killing; in Owen the enemy is never even seen.",
+    "**Kamikaze** (Garland): returning home and being shut out. “on us the doors are closed” against the pilot whose family treats him as if he were dead.",
+    "**The Prelude** (Wordsworth): the power of nature over people. Wordsworth’s fear becomes awe; Owen’s becomes death."
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quotes to memorise",
+   "key": false,
+   "columns": [
+    "Quote",
+    "Technique",
+    "What to say about it"
+   ],
+   "rows": [
+    [
+     "“Our brains ache, in the merciless iced east winds that knive us …”",
+     "Personification, allusion, spondees, neologism",
+     "The weather is the enemy; Romantic feeling turned into pain."
+    ],
+    [
+     "“But nothing happens.”",
+     "Refrain, anticlimax, cyclical structure",
+     "War as waiting; futility."
+    ],
+    [
+     "“What are we doing here?”",
+     "Rhetorical question",
+     "Questions the purpose of the war."
+    ],
+    [
+     "“Dawn massing in the east her melancholy army”",
+     "Extended metaphor, personification",
+     "Nature takes the enemy’s place."
+    ],
+    [
+     "“Less deadly than the air that shudders black with snow”",
+     "Comparative, personification",
+     "The cold kills more surely than bullets."
+    ],
+    [
+     "“Pale flakes with fingering stealth come feeling for our faces”",
+     "Personification, alliteration",
+     "The snow as a sinister intruder."
+    ],
+    [
+     "“on us the doors are closed”",
+     "Symbolism, repetition",
+     "Shut out and forgotten by home."
+    ],
+    [
+     "“For love of God seems dying.”",
+     "Ambiguity",
+     "Faith is failing."
+    ],
+    [
+     "“All their eyes are ice”",
+     "Metaphor, assonance, ambiguity",
+     "The dead and the living alike frozen and numb."
+    ]
+   ]
+  }
+ ],
+ "thesis": "Owen presents conflict as a slow, purposeless death in which nature, not the enemy, does the killing: the personified “merciless iced east winds”, the unresolved pararhymes and the circular refrain “But nothing happens” expose the futility of a war that patriotic poetry at home had made glorious."
+}

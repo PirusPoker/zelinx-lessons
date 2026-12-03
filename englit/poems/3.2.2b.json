@@ -1,0 +1,1253 @@
+{
+ "code": "3.2.2b",
+ "title": "London",
+ "poet": "William Blake",
+ "eyebrow": "AQA Power and Conflict · Poem 2 of 15",
+ "context": "published 1794 in Songs of Experience",
+ "publicDomain": true,
+ "categories": [
+  {
+   "id": "language",
+   "label": "Language & imagery",
+   "hue": "yellow"
+  },
+  {
+   "id": "suffering",
+   "label": "Suffering & innocence",
+   "hue": "pink"
+  },
+  {
+   "id": "repetition",
+   "label": "Repetition & structure",
+   "hue": "green"
+  },
+  {
+   "id": "sound",
+   "label": "Sound & rhyme",
+   "hue": "blue"
+  },
+  {
+   "id": "power",
+   "label": "Institutions & power",
+   "hue": "orange"
+  },
+  {
+   "id": "syntax",
+   "label": "Voice & syntax",
+   "hue": "purple"
+  },
+  {
+   "id": "meter",
+   "label": "Metre & rhythm",
+   "hue": "lilac"
+  }
+ ],
+ "meter": {
+  "name": "Iambic tetrameter",
+  "explain": "Four feet per line, mostly **iambs** (da-DUM). Many lines drop the first unstressed syllable, so they start on a stress and have only 7 syllables: these are **trochaic** (or “headless”) lines. The simple, sing-song beat of a hymn or nursery rhyme carries a furious protest, and the steady tread sounds like footsteps, or a march.",
+  "feet": [
+   {
+    "name": "Iamb",
+    "marks": "– /",
+    "say": "da-DUM"
+   },
+   {
+    "name": "Trochee",
+    "marks": "/ –",
+    "say": "DUM-da"
+   }
+  ],
+  "example": {
+   "stress": "-/|-/|-/|-/",
+   "syl": [
+    "I",
+    "wan",
+    "~der",
+    "through",
+    "each",
+    "char",
+    "~tered",
+    "street"
+   ]
+  }
+ },
+ "stanzas": [
+  {
+   "label": "I",
+   "summary": "The speaker walks through London and sees misery in every face.",
+   "rhythm": "Lines 1–3 = regular iambic tetrameter (8 syllables, da-DUM ×4): a steady walking beat. Line 4 drops to 7 syllables and starts on a stress, “MARKS of WEAK-ness”: the rhythm stumbles at the sight of the faces.",
+   "lines": [
+    {
+     "n": 1,
+     "text": "I wander through each chartered street,",
+     "scan": {
+      "syl": [
+       "I",
+       "wan",
+       "~der",
+       "through",
+       "each",
+       "char",
+       "~tered",
+       "street,"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 2,
+     "text": "Near where the chartered Thames does flow,",
+     "scan": {
+      "syl": [
+       "Near",
+       "where",
+       "the",
+       "char",
+       "~tered",
+       "Thames",
+       "does",
+       "flow,"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 3,
+     "text": "And mark in every face I meet",
+     "scan": {
+      "syl": [
+       "And",
+       "mark",
+       "in",
+       "ev",
+       "~ery",
+       "face",
+       "I",
+       "meet"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 4,
+     "text": "Marks of weakness, marks of woe.",
+     "scan": {
+      "syl": [
+       "Marks",
+       "of",
+       "weak",
+       "~ness,",
+       "marks",
+       "of",
+       "woe."
+      ],
+      "stress": "/-|/-|/-|/"
+     }
+    }
+   ]
+  },
+  {
+   "label": "II",
+   "summary": "He hears suffering in every voice, and names its cause: chains made in the mind.",
+   "rhythm": "All four lines are regular iambic tetrameter. The even beat, plus “In every…” at the start of three lines, sounds like a chant or a march. The verb “hear” is held back to the very last word of the stanza.",
+   "lines": [
+    {
+     "n": 5,
+     "text": "In every cry of every man,",
+     "scan": {
+      "syl": [
+       "In",
+       "ev",
+       "~ery",
+       "cry",
+       "of",
+       "ev",
+       "~ery",
+       "man,"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 6,
+     "text": "In every infant’s cry of fear,",
+     "scan": {
+      "syl": [
+       "In",
+       "ev",
+       "~ery",
+       "in",
+       "~fant’s",
+       "cry",
+       "of",
+       "fear,"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 7,
+     "text": "In every voice, in every ban,",
+     "scan": {
+      "syl": [
+       "In",
+       "ev",
+       "~ery",
+       "voice,",
+       "in",
+       "ev",
+       "~ery",
+       "ban,"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 8,
+     "text": "The mind-forged manacles I hear:",
+     "scan": {
+      "syl": [
+       "The",
+       "mind-",
+       "~forged",
+       "man",
+       "~a",
+       "~cles",
+       "I",
+       "hear:"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    }
+   ]
+  },
+  {
+   "label": "III",
+   "summary": "He links each victim to an institution: the child sweep to the Church, the soldier to the Palace.",
+   "rhythm": "Every line is a 7-syllable trochaic line that starts on a stress: HOW, EV-ery, AND, RUNS. The beat hits harder just as the poem names the guilty institutions.",
+   "lines": [
+    {
+     "n": 9,
+     "text": "How the chimney-sweeper’s cry",
+     "scan": {
+      "syl": [
+       "How",
+       "the",
+       "chim",
+       "~ney-",
+       "~sweep",
+       "~er’s",
+       "cry"
+      ],
+      "stress": "/-|/-|/-|/"
+     }
+    },
+    {
+     "n": 10,
+     "text": "Every black’ning church appalls,",
+     "scan": {
+      "syl": [
+       "Ev",
+       "~ery",
+       "black’",
+       "~ning",
+       "church",
+       "ap",
+       "~palls,"
+      ],
+      "stress": "/-|/-|/-|/"
+     }
+    },
+    {
+     "n": 11,
+     "text": "And the hapless soldier’s sigh",
+     "scan": {
+      "syl": [
+       "And",
+       "the",
+       "hap",
+       "~less",
+       "sol",
+       "~dier’s",
+       "sigh"
+      ],
+      "stress": "/-|/-|/-|/"
+     }
+    },
+    {
+     "n": 12,
+     "text": "Runs in blood down palace walls.",
+     "scan": {
+      "syl": [
+       "Runs",
+       "in",
+       "blood",
+       "down",
+       "pal",
+       "~ace",
+       "walls."
+      ],
+      "stress": "/-|/-|/-|/"
+     }
+    }
+   ]
+  },
+  {
+   "label": "IV",
+   "summary": "Worst of all, at midnight: a young prostitute’s curse infects new-born babies and marriage itself.",
+   "rhythm": "Iambic (13) → trochaic (14–15) → iambic (16). The final line returns to the steady da-DUM beat, like a slow funeral march, and ends on the heavy stress of “hearse”.",
+   "lines": [
+    {
+     "n": 13,
+     "text": "But most through midnight streets I hear",
+     "scan": {
+      "syl": [
+       "But",
+       "most",
+       "through",
+       "mid",
+       "~night",
+       "streets",
+       "I",
+       "hear"
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 14,
+     "text": "How the youthful harlot’s curse",
+     "scan": {
+      "syl": [
+       "How",
+       "the",
+       "youth",
+       "~ful",
+       "har",
+       "~lot’s",
+       "curse"
+      ],
+      "stress": "/-|/-|/-|/"
+     }
+    },
+    {
+     "n": 15,
+     "text": "Blasts the new-born infant’s tear,",
+     "scan": {
+      "syl": [
+       "Blasts",
+       "the",
+       "new-",
+       "~born",
+       "in",
+       "~fant’s",
+       "tear,"
+      ],
+      "stress": "/-|/-|/-|/"
+     }
+    },
+    {
+     "n": 16,
+     "text": "And blights with plagues the marriage hearse.",
+     "scan": {
+      "syl": [
+       "And",
+       "blights",
+       "with",
+       "plagues",
+       "the",
+       "mar",
+       "~riage",
+       "hearse."
+      ],
+      "stress": "-/|-/|-/|-/"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1",
+   "line": 1,
+   "phrase": "I wander",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "First person · present tense · verb choice",
+   "body": "“wander” suggests aimless, free walking, yet every street he walks is owned and controlled. The present tense makes it happen now, every day. The speaker is an eyewitness, almost like a reporter walking through the city.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n2",
+   "line": 1,
+   "phrase": "chartered street,",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Repetition · pun · political lexis",
+   "body": "“chartered” = owned, mapped and controlled by law. A charter was a legal document giving rights and property to the rich (companies, landowners). Repeated twice, it suggests that **every** street, and even the river, belongs to someone. Freedom has been bought and sold.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 2,
+     "phrase": "chartered"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "line": 1,
+   "phrase": "street,",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Iambic tetrameter · masculine ending",
+   "body": "i WAN | der THROUGH | each CHAR | tered STREET: four even da-DUM beats, like steady footsteps. Each line ends on a stress (street / meet), firm and final.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n4",
+   "line": 2,
+   "phrase": "Thames does flow,",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Juxtaposition: nature vs control",
+   "body": "A river should be wild and free, yet even the Thames is “chartered”: used for trade and owned. “flow” suggests a freedom that has been taken away. As a Romantic, Blake is angry that **nothing escapes control, not even nature**.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n5",
+   "line": 3,
+   "phrase": "mark",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Polyptoton · pun · biblical echo",
+   "body": "“mark” (verb) = notice; “Marks” (noun) = signs, scars, stains. The speaker’s noticing becomes the people’s damage. It echoes the Bible (Ezekiel 9), where those who “sigh” and “cry” in a sinful city are **marked** on the forehead: Blake as a prophet.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 4,
+     "phrase": "Marks"
+    },
+    {
+     "line": 4,
+     "phrase": "marks"
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "line": 3,
+   "phrase": "every face I meet",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Universal determiner · first “every”",
+   "body": "“every” appears 7 times in the poem (6 in the first eight lines). Not one person is untouched: suffering is universal, not bad luck. The word soon becomes a chant.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n7",
+   "line": 4,
+   "phrase": "weakness, marks of woe.",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Alliteration · binomial pair · ABAB rhyme",
+   "body": "Soft, breathy “w” sounds, like a sigh or a groan. Physical weakness and emotional woe: the city damages bodies and minds. The neat ABAB rhyme (flow / woe) is like a nursery rhyme: even the river’s movement rhymes with misery.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n8",
+   "line": 4,
+   "phrase": "Marks",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Headless (trochaic) line",
+   "body": "MARKS of | WEAK-ness | MARKS of | WOE: 7 syllables, starting on a stress. The walking rhythm stumbles, as if the sight of the faces stops him in his tracks.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n9",
+   "line": 5,
+   "phrase": "In every cry of every man,",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "Anaphora · tricolon · listing",
+   "body": "Three lines start “In every…”, and “every” appears five times in three lines. Man, infant, everyone: **no exceptions**. The repetition traps the reader as the people are trapped, and the rhythm becomes a drumbeat or a march.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 6,
+     "phrase": "In every"
+    },
+    {
+     "line": 7,
+     "phrase": "In every"
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "line": 6,
+   "phrase": "infant’s cry of fear,",
+   "occurrence": 1,
+   "cat": "suffering",
+   "second": false,
+   "tech": "Innocence · emotive language",
+   "body": "Even babies are afraid: suffering starts at birth. Children are Blake’s symbol of innocence (*Songs of Innocence*); here innocence is already being crushed. “cry” is repeated (5, 6, 9): the city is full of crying.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n11",
+   "line": 7,
+   "phrase": "voice,",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Auditory imagery · shift from sight to sound",
+   "body": "Stanza I was about sight (“mark”, “face”); stanza II is all **sound**: cry, cry, voice, ban, hear. Suffering can be heard everywhere, even where it can’t be seen.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n12",
+   "line": 7,
+   "phrase": "ban,",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Pun (polysemy)",
+   "body": "“ban” = a law forbidding something, a curse, and the marriage “banns” (a wedding announced in church). One small word links the law, the Church and marriage: the institutions the poem attacks.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n13",
+   "line": 8,
+   "phrase": "mind-forged manacles",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Metaphor · alliteration · compound adjective",
+   "body": "“manacles” = handcuffs or chains. They are “mind-forged”: made in people’s minds by the ideas they are taught (obey the King, accept your place, fear God). People are imprisoned by what they believe. “forged” can also mean **faked**: the chains are not real, so they could be broken. Heavy “m” sounds clank like chains.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n14",
+   "line": 8,
+   "phrase": "I hear:",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Inversion · delayed verb · colon",
+   "body": "Normal order: “I hear the mind-forged manacles”. The verb is held back to the end of a four-line sentence, so we hear every cry before the cause is named. The colon then opens on the examples that follow.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n15",
+   "line": 9,
+   "phrase": "How",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Trochaic metre · stressed openings",
+   "body": "HOW the | CHIM-ney | SWEEP-er’s | CRY: every line of stanza III starts on a stress and has 7 syllables. The rhythm **hammers** as the poem names who is to blame.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n16",
+   "line": 9,
+   "phrase": "chimney-sweeper’s cry",
+   "occurrence": 1,
+   "cat": "suffering",
+   "second": false,
+   "tech": "Child labour · auditory image",
+   "body": "Chimney sweeps were small boys, some only 4 or 5, sold or apprenticed to climb inside narrow, hot chimneys. Many were burnt, injured or died young. Their street cry “Sweep!” sounded like “weep!”: the child’s cry is the voice of exploitation.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n17",
+   "line": 10,
+   "phrase": "Every",
+   "occurrence": 1,
+   "cat": "repetition",
+   "second": false,
+   "tech": "The seventh “every”",
+   "body": "The universal word now applies to the institutions: not one church, but **every** church is guilty.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n18",
+   "line": 10,
+   "phrase": "black’ning church",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Double meaning · symbolism",
+   "body": "Literally blackened by soot from the chimneys the sweeps clean. Morally blackened by **hypocrisy**: the Church should protect children, yet it stays silent while they suffer. The present participle (“-ing”) means the corruption is still spreading.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n19",
+   "line": 10,
+   "phrase": "appalls,",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Pun · rhyme appalls / walls",
+   "body": "“appalls” = shocks or horrifies, but it also contains “pall” (the cloth over a coffin) and “pale”. Is the Church shocked into action, or just embarrassed? It does nothing. The rhyme appalls / walls ties the Church to the Palace: both are guilty.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n20",
+   "line": 11,
+   "phrase": "hapless soldier’s sigh",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Sibilance · adjective",
+   "body": "“hapless” = unlucky. Soldiers were usually poor men, sent to fight in Britain’s war with France (from 1793). Soft “s” sounds turn the sigh into a dying breath.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n21",
+   "line": 12,
+   "phrase": "Runs in blood down palace walls.",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Metaphor · synaesthesia · revolution",
+   "body": "A sound (sigh) becomes a sight (blood): synaesthesia. The soldier’s blood stains the **monarchy** that sent him to die: the King is guilty. In 1794 it also hints at the French Revolution, when royal palaces really did run with blood: a warning.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n22",
+   "line": 12,
+   "phrase": "palace walls.",
+   "occurrence": 1,
+   "cat": "language",
+   "second": true,
+   "tech": "Symbolism · metonymy",
+   "body": "“palace” stands for the King and government (metonymy). Walls = separation: the royals are shut away from the suffering they cause. The blood still reaches them: guilt cannot be walled out.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n23",
+   "line": 13,
+   "phrase": "But most",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Conjunction · climax",
+   "body": "“But most” signals the worst thing of all, saved for last. The poem has built up from adults to children to soldiers; now comes the climax.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n24",
+   "line": 13,
+   "phrase": "midnight streets",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Setting · darkness · cyclical structure",
+   "body": "The walk moves into night: the darkest time, for the darkest sight. The poem began in the “street” (line 1) and returns to the streets: there is no way out. Midnight joins one day to the next: the suffering never stops.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n25",
+   "line": 14,
+   "phrase": "youthful harlot’s curse",
+   "occurrence": 1,
+   "cat": "suffering",
+   "second": false,
+   "tech": "Juxtaposition · double meaning",
+   "body": "“youthful” = she is only a girl; “harlot” = prostitute. Poverty has forced a child into prostitution. Her “curse” = her swearing, but also a spell of doom, and the **disease** she carries (syphilis). Society created her, and she now infects society.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n26",
+   "line": 15,
+   "phrase": "Blasts",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Plosive verb · alliteration",
+   "body": "“Blasts” and “blights” (16) are violent verbs: “blast” = to wither, as frost kills a young plant. Hard, spitting “b” and “p” sounds (Blasts, blights, plagues) carry Blake’s anger.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n27",
+   "line": 15,
+   "phrase": "new-born infant’s tear,",
+   "occurrence": 1,
+   "cat": "suffering",
+   "second": false,
+   "tech": "Disease imagery · cycle of suffering",
+   "body": "Babies could be born blind from diseases passed on by their parents, so the “tear” may be an infected eye. The baby is damaged on its first day: suffering is passed from **generation to generation**. “infant” echoes line 6: the cycle repeats.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n28",
+   "line": 16,
+   "phrase": "blights with plagues",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Disease imagery · metaphor",
+   "body": "“blights” = diseases that destroy crops; “plagues” = deadly epidemics. The curse spreads through society like an infection, from the prostitute to the husband to the wife and child.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n29",
+   "line": 16,
+   "phrase": "And blights",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Return to iambic metre",
+   "body": "and BLIGHTS | with PLAGUES | the MAR | riage HEARSE: after two hammering trochaic lines the poem returns to steady iambs, like a slow funeral procession that ends on the heavy stress of “hearse”.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n30",
+   "line": 16,
+   "phrase": "marriage hearse.",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Oxymoron · final image · rhyme curse / hearse",
+   "body": "A hearse carries a coffin; marriage should be a new beginning. Blake joins them: **marriage is a kind of death**. Men who visit prostitutes bring disease home, and loveless marriages for money create the demand. The institution destroys itself. The curse / hearse rhyme makes the last sound of the poem a funeral.",
+   "key": true,
+   "side": "right"
+  }
+ ],
+ "sections": [
+  {
+   "kind": "table",
+   "title": "Victims and the institutions Blake blames",
+   "key": true,
+   "intro": "Blake pairs each victim with the power responsible. Naming the institution, not just the suffering, is what lifts an answer into the top band.",
+   "columns": [
+    "Victim",
+    "Quote",
+    "Institution blamed",
+    "How Blake shows it"
+   ],
+   "rows": [
+    [
+     "Everyone",
+     "“every face I meet”",
+     "Commerce and the law (charters)",
+     "Even the streets and the river are owned; people are marked like property."
+    ],
+    [
+     "The poor",
+     "“mind-forged manacles”",
+     "Ideas taught by those in power",
+     "Chains made in the mind: people accept their own oppression."
+    ],
+    [
+     "Child sweeps",
+     "“chimney-sweeper’s cry”",
+     "The Church",
+     "“black’ning church”: blackened by soot and by hypocrisy."
+    ],
+    [
+     "Soldiers",
+     "“hapless soldier’s sigh”",
+     "The monarchy (the Palace)",
+     "Blood on “palace walls”: the King is guilty, and revolution threatens."
+    ],
+    [
+     "Young women",
+     "“youthful harlot’s curse”",
+     "Poverty and marriage",
+     "A girl forced into prostitution spreads disease."
+    ],
+    [
+     "Babies and families",
+     "“new-born infant’s tear”, “marriage hearse”",
+     "Marriage",
+     "Disease passes to wives and children; marriage becomes a funeral."
+    ]
+   ]
+  },
+  {
+   "kind": "chips",
+   "title": "The walk: sight → sound → blame → night",
+   "cat": "repetition",
+   "chips": [
+    {
+     "text": "mark in every face",
+     "sub": "sight, l.3"
+    },
+    {
+     "text": "In every cry",
+     "sub": "sound, l.5"
+    },
+    {
+     "text": "mind-forged manacles",
+     "sub": "the cause, l.8"
+    },
+    {
+     "text": "black’ning church",
+     "sub": "l.10"
+    },
+    {
+     "text": "palace walls",
+     "sub": "l.12"
+    },
+    {
+     "text": "midnight streets",
+     "sub": "l.13"
+    },
+    {
+     "text": "marriage hearse",
+     "sub": "death, l.16"
+    }
+   ],
+   "after": "The poem is an argument, not a list. It moves from what can be seen to what can only be heard, then names the guilty, then goes into the dark. It narrows from “every face” to one girl and one baby, and ends on the poem’s final word: a hearse."
+  },
+  {
+   "kind": "chips",
+   "title": "Sounds of suffering (auditory imagery)",
+   "cat": "language",
+   "chips": [
+    {
+     "text": "cry",
+     "sub": "l.5"
+    },
+    {
+     "text": "cry of fear",
+     "sub": "l.6"
+    },
+    {
+     "text": "voice",
+     "sub": "l.7"
+    },
+    {
+     "text": "ban",
+     "sub": "l.7"
+    },
+    {
+     "text": "I hear",
+     "sub": "l.8"
+    },
+    {
+     "text": "cry",
+     "sub": "l.9"
+    },
+    {
+     "text": "sigh",
+     "sub": "l.11"
+    },
+    {
+     "text": "I hear",
+     "sub": "l.13"
+    },
+    {
+     "text": "curse",
+     "sub": "l.14"
+    }
+   ],
+   "after": "After stanza I, London is mostly **heard**, not seen. The speaker is a listener, and the people have no words, only cries, sighs and curses. Even the chains are something he “hears”."
+  },
+  {
+   "kind": "techniques",
+   "title": "Every technique in the poem",
+   "rows": [
+    {
+     "group": "Metre & rhythm",
+     "tech": "Iambic tetrameter",
+     "what": "Four iambs (da-DUM) per line",
+     "example": "“I wander through each chartered street” (1)",
+     "effect": "A steady walking beat; footsteps or a march"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Trochaic (headless) lines",
+     "what": "7-syllable lines that start on a stress",
+     "example": "“How the chimney-sweeper’s cry” (9)",
+     "effect": "Hammering emphasis when the guilty are named"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Masculine endings",
+     "what": "Lines ending on a stressed syllable",
+     "example": "street / meet (1, 3)",
+     "effect": "Firm, final, unescapable"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "End-stopping",
+     "what": "Lines ending with punctuation",
+     "example": "Most lines",
+     "effect": "Controlled and confined, like the city"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Regular quatrains",
+     "what": "Four stanzas of four lines",
+     "example": "Whole poem",
+     "effect": "A rigid, hymn-like order"
+    },
+    {
+     "group": "Sound",
+     "tech": "ABAB rhyme",
+     "what": "Alternate lines rhyme",
+     "example": "street / flow / meet / woe (1–4)",
+     "effect": "Nursery-rhyme simplicity carrying horror"
+    },
+    {
+     "group": "Sound",
+     "tech": "Alliteration",
+     "what": "Repeated consonant sounds",
+     "example": "“weakness… woe” (4), “mind-forged manacles” (8)",
+     "effect": "Sighing misery; clanking chains"
+    },
+    {
+     "group": "Sound",
+     "tech": "Plosives",
+     "what": "Hard b, p, t sounds",
+     "example": "“Blasts… blights with plagues” (15–16)",
+     "effect": "Violent, spitting anger"
+    },
+    {
+     "group": "Sound",
+     "tech": "Sibilance",
+     "what": "Repeated s sounds",
+     "example": "“hapless soldier’s sigh” (11)",
+     "effect": "A soft, dying breath"
+    },
+    {
+     "group": "Sound",
+     "tech": "Linking rhymes",
+     "what": "Rhymes that connect ideas",
+     "example": "appalls / walls (10, 12), curse / hearse (14, 16)",
+     "effect": "Church joined to Palace; the curse ends in death"
+    },
+    {
+     "group": "Voice & syntax",
+     "tech": "First person, present tense",
+     "what": "“I” speaking about now",
+     "example": "“I wander” (1)",
+     "effect": "An eyewitness report"
+    },
+    {
+     "group": "Voice & syntax",
+     "tech": "Inversion",
+     "what": "Unusual word order",
+     "example": "“The mind-forged manacles I hear” (8)",
+     "effect": "Delays the verb; stresses the chains"
+    },
+    {
+     "group": "Voice & syntax",
+     "tech": "Long sentence",
+     "what": "A sentence running over many lines",
+     "example": "Lines 5–8",
+     "effect": "Builds up cries before naming the cause"
+    },
+    {
+     "group": "Voice & syntax",
+     "tech": "Conjunction for climax",
+     "what": "A linking word that ranks ideas",
+     "example": "“But most” (13)",
+     "effect": "Saves the worst till last"
+    },
+    {
+     "group": "Voice & syntax",
+     "tech": "Colon",
+     "what": "Punctuation that introduces what follows",
+     "example": "“I hear:” (8)",
+     "effect": "Leads from the cause to the examples"
+    },
+    {
+     "group": "Voice & syntax",
+     "tech": "Present participle",
+     "what": "An -ing verb form",
+     "example": "“black’ning” (10)",
+     "effect": "Corruption still happening"
+    },
+    {
+     "group": "Repetition",
+     "tech": "Anaphora",
+     "what": "Repetition at the start of lines",
+     "example": "“In every…” (5–7)",
+     "effect": "A chant; no escape"
+    },
+    {
+     "group": "Repetition",
+     "tech": "Repetition",
+     "what": "A word used again and again",
+     "example": "“every” ×7, “chartered” ×2, “cry” ×3",
+     "effect": "Suffering and control are everywhere"
+    },
+    {
+     "group": "Repetition",
+     "tech": "Polyptoton",
+     "what": "The same root in different forms",
+     "example": "mark / Marks / marks (3–4)",
+     "effect": "Noticing becomes scarring"
+    },
+    {
+     "group": "Repetition",
+     "tech": "Tricolon",
+     "what": "A group of three",
+     "example": "Lines 5–7",
+     "effect": "Rhetorical force; completeness"
+    },
+    {
+     "group": "Repetition",
+     "tech": "Pun",
+     "what": "A word with two meanings",
+     "example": "“chartered”, “ban”, “forged”, “appalls”, “curse”",
+     "effect": "Every word hides an accusation"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Metaphor",
+     "what": "Saying one thing is another",
+     "example": "“mind-forged manacles” (8)",
+     "effect": "Oppression is mental"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Synaesthesia",
+     "what": "One sense described as another",
+     "example": "“sigh / Runs in blood” (11–12)",
+     "effect": "A sound becomes visible guilt"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Oxymoron",
+     "what": "Two opposite ideas together",
+     "example": "“marriage hearse” (16)",
+     "effect": "Life and death joined; marriage poisoned"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Juxtaposition",
+     "what": "Contrasting words side by side",
+     "example": "“youthful harlot” (14), “chartered Thames” (2)",
+     "effect": "Innocence and nature corrupted"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Symbolism",
+     "what": "Something that stands for an idea",
+     "example": "church, palace, walls, chimney-sweeper",
+     "effect": "Victims and institutions"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Metonymy",
+     "what": "A related thing stands for the whole",
+     "example": "“palace” for the King (12)",
+     "effect": "Blame aimed at the monarchy"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Auditory imagery",
+     "what": "Descriptions of sound",
+     "example": "cry, voice, sigh, curse",
+     "effect": "Suffering heard everywhere"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Disease imagery",
+     "what": "Words of sickness",
+     "example": "“blights with plagues” (16)",
+     "effect": "Society infected"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Biblical allusion",
+     "what": "A reference to the Bible",
+     "example": "“mark” (3): Ezekiel 9",
+     "effect": "Blake as a prophet judging the city"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Semantic field of control",
+     "what": "Related words about power",
+     "example": "chartered, ban, manacles",
+     "effect": "A city run by rules and chains"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "First-person lyric",
+     "what": "One speaker, close to the poet, in his own voice",
+     "example": "Whole poem",
+     "effect": "One witness, one angry voice"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Journey structure",
+     "what": "The poem follows a walk",
+     "example": "street (1) → midnight streets (13)",
+     "effect": "Sight → sound → blame → night"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Climax",
+     "what": "Building to the most powerful point",
+     "example": "Stanza IV",
+     "effect": "The worst saved for last"
+    },
+    {
+     "group": "Structure & form",
+     "tech": "Cyclical echoes",
+     "what": "Images that return",
+     "example": "“infant’s” (6, 15)",
+     "effect": "Suffering passed down the generations"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Context (AO3)",
+   "paras": [
+    "**William Blake (1757–1827)** was a London-born poet, painter and engraver, a radical and a visionary. He engraved and hand-coloured his own books. *London* is from **Songs of Experience (1794)**, the darker partner to *Songs of Innocence* (1789): innocence, then what the world does to it.",
+    "**1790s London** was the largest city in Europe: huge wealth beside extreme poverty, child labour, disease and prostitution. Blake lived there almost all his life and walked its streets.",
+    "**Revolution:** the French Revolution began in 1789. King Louis XVI was executed in January 1793, and Britain went to war with France the same year. The British government feared a revolution at home and cracked down on radicals; Blake supported the revolution’s early ideals.",
+    "**Charters:** royal charters gave trading rights and property to companies and the wealthy. Thomas Paine’s *Rights of Man* (1791) argued that charters take rights away from ordinary people. In Blake’s notebook draft the streets and the Thames were “dirty”; he changed the word to “chartered”, making the attack political.",
+    "**Chimney sweeps:** boys as young as 4 or 5 were sold or apprenticed to master sweeps and sent up narrow flues. Many were burnt, injured or died young. Blake wrote a poem called *The Chimney Sweeper* in both *Innocence* and *Experience*.",
+    "**Church and State:** the Church of England was tied to the monarchy (the monarch is its Supreme Governor). Blake was deeply spiritual but hated organised religion, which he thought used guilt and rules to keep the poor obedient."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Form and structure (AO2)",
+   "paras": [
+    "**First-person lyric** (“I wander… I hear”): one speaker, close to Blake himself, in the present tense, like an eyewitness report. It is not a dramatic monologue: there is no invented character and no listener.",
+    "**Four quatrains with ABAB rhyme:** the simple, regular shape of a hymn, ballad or nursery rhyme, carrying a shocking message. The rigid pattern mirrors the control of the city: nothing breaks out of it.",
+    "**Iambic tetrameter** that keeps tipping into 7-syllable lines starting on a stress (all of stanza III): the beat hammers when the institutions are named.",
+    "**A journey:** stanza I sight → stanza II sound → stanza III causes (Church, Palace) → stanza IV night and the worst of all. It narrows from “every face” to one girl and one baby.",
+    "**No escape:** the poem starts and ends in the streets, and “infant” appears in stanzas II and IV: suffering repeats from one generation to the next.",
+    "**Climax:** “But most” ranks the last stanza as the worst, and the final word is “hearse”: the poem ends in death. The repetitions (“every” ×7, “cry” ×3, “chartered” ×2) keep the language itself trapped in a loop."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Lexis: semantic fields",
+   "paras": [
+    "**Control and law:** chartered, ban, manacles, forged.",
+    "**Institutions:** church, palace, marriage (and the soldier for the army and the State).",
+    "**Suffering and sound:** cry ×3, fear, voice, sigh, curse, tear, woe.",
+    "**Disease and death:** blasts, blights, plagues, blood, hearse.",
+    "**Innocence and youth:** infant ×2, new-born, youthful, chimney-sweeper.",
+    "**Register:** simple, mostly one-syllable words a child could read, like a nursery rhyme, but almost every word is loaded with a second meaning."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Themes",
+   "paras": [
+    "**Abuse of power by institutions:** “black’ning church”, “palace walls”.",
+    "**Oppression of the mind:** “mind-forged manacles”.",
+    "**Loss of innocence:** “infant’s cry of fear”, “youthful harlot”.",
+    "**Control of people and nature:** “chartered Thames”.",
+    "**Suffering that is universal and inherited:** “every”, “new-born infant’s tear”.",
+    "**Anger and revolution:** “Runs in blood down palace walls”."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Compare with",
+   "paras": [
+    "**Ozymandias** (Shelley): both Romantic attacks on power, both told by a first-person walker or traveller. Shelley shows a tyrant’s power already in ruins; Blake shows power still at work, invisible and everywhere.",
+    "**Checking Out Me History** (Agard): power that controls how people think. Blake’s “mind-forged manacles” and Agard’s “Bandage up me eye” both show the powerful shaping minds; Agard’s speaker breaks free, Blake’s Londoners do not.",
+    "**The Émigrée** (Rumens): a city under a powerful regime. Rumens’ city is remembered as bright and loved; Blake’s is dark and diseased.",
+    "**Exposure** (Owen) / **The Charge of the Light Brigade** (Tennyson): ordinary soldiers suffer for those in power. Blake’s “hapless soldier” is one of the poor sent to die for the Palace.",
+    "**Extract from The Prelude** (Wordsworth): Romantic views of nature. Blake’s Thames is controlled (“chartered”); Wordsworth’s lake and mountain are wild and more powerful than any person.",
+    "**My Last Duchess** (Browning): women controlled by men and by marriage. The Duchess is silenced; the harlot is cursed; both are victims of male power."
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quotes to memorise",
+   "key": false,
+   "columns": [
+    "Quote",
+    "Technique",
+    "What to say about it"
+   ],
+   "rows": [
+    [
+     "“I wander through each chartered street, / Near where the chartered Thames does flow”",
+     "Repetition, pun, juxtaposition",
+     "Everything is owned and controlled, even nature."
+    ],
+    [
+     "“Marks of weakness, marks of woe”",
+     "Polyptoton, alliteration",
+     "Suffering is written on every face."
+    ],
+    [
+     "“In every cry of every man”",
+     "Anaphora, tricolon",
+     "Suffering is universal: no exceptions."
+    ],
+    [
+     "“The mind-forged manacles I hear”",
+     "Metaphor, inversion",
+     "People are imprisoned by ideas: oppression is mental."
+    ],
+    [
+     "“Every black’ning church appalls”",
+     "Double meaning, pun",
+     "Church hypocrisy: soot and sin."
+    ],
+    [
+     "“the hapless soldier’s sigh / Runs in blood down palace walls”",
+     "Synaesthesia, metonymy",
+     "The monarchy is guilty; a hint of revolution."
+    ],
+    [
+     "“the youthful harlot’s curse”",
+     "Juxtaposition, double meaning",
+     "Innocence destroyed by poverty; disease spreads."
+    ],
+    [
+     "“the marriage hearse”",
+     "Oxymoron",
+     "Marriage and society poisoned; the poem ends in death."
+    ]
+   ]
+  }
+ ],
+ "thesis": "Blake presents power as a man-made system that reaches into every life: the repeated “chartered” and “every” show control spreading through the streets, the river and every face, while the “mind-forged manacles” and the oxymoron “marriage hearse” reveal how the Church, the monarchy and marriage turn innocence into suffering."
+}

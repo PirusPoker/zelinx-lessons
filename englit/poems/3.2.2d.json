@@ -1,0 +1,2238 @@
+{
+ "code": "3.2.2d",
+ "title": "My Last Duchess",
+ "poet": "Robert Browning",
+ "eyebrow": "AQA Power and Conflict · Poem 4 of 15",
+ "context": "published 1842 in Dramatic Lyrics; set in 16th-century Ferrara",
+ "publicDomain": true,
+ "categories": [
+  {
+   "id": "language",
+   "label": "Language & imagery",
+   "hue": "yellow"
+  },
+  {
+   "id": "art",
+   "label": "Art & objectification",
+   "hue": "pink"
+  },
+  {
+   "id": "irony",
+   "label": "Voice & dramatic irony",
+   "hue": "green"
+  },
+  {
+   "id": "sound",
+   "label": "Sound & rhyme",
+   "hue": "blue"
+  },
+  {
+   "id": "power",
+   "label": "Power, pride & possession",
+   "hue": "orange"
+  },
+  {
+   "id": "syntax",
+   "label": "Syntax & grammar",
+   "hue": "purple"
+  },
+  {
+   "id": "meter",
+   "label": "Metre & rhythm",
+   "hue": "lilac"
+  }
+ ],
+ "meter": {
+  "name": "Iambic pentameter in rhyming couplets",
+  "explain": "Five **iambs** per line (da-DUM ×5), rhymed in pairs: AA BB CC (**heroic couplets**). Browning hides the rhymes with **enjambment** and full stops in mid-line, so it sounds like natural speech, but the pattern never breaks, like the Duke’s control. Where the beat bends (a **trochee** on “Never”, **spondees** on “nine-hundred-years-old name”), his feelings show through.",
+  "feet": [
+   {
+    "name": "Iamb",
+    "marks": "– /",
+    "say": "da-DUM"
+   },
+   {
+    "name": "Trochee",
+    "marks": "/ –",
+    "say": "DUM-da"
+   },
+   {
+    "name": "Spondee",
+    "marks": "/ /",
+    "say": "DUM-DUM"
+   },
+   {
+    "name": "Pyrrhic",
+    "marks": "– –",
+    "say": "da-da"
+   }
+  ],
+  "example": {
+   "stress": "-/|-/|-/|-/|-/",
+   "syl": [
+    "That’s",
+    "my",
+    "last",
+    "Duch",
+    "~ess",
+    "paint",
+    "~ed",
+    "on",
+    "the",
+    "wall,"
+   ]
+  }
+ },
+ "stanzas": [
+  {
+   "label": "Ferrara",
+   "summary": "One unbroken speech: showing a visitor his dead wife’s portrait, the Duke complains that she smiled too freely, reveals he had her killed, and turns straight back to the dowry for his next bride.",
+   "rhythm": "Regular iambic pentameter almost throughout, rhymed in couplets that enjambment hides (wall / call, hands / stands). The beat bends where feeling leaks out: spondees on “nine-hundred-years-old name” (33) and “smiles stopped” (46), a trochee on “Never” (43). The confession clause in line 45 (“I gave commands”) keeps a perfectly regular beat: calm, controlled, unbothered.",
+   "lines": [
+    {
+     "n": 1,
+     "text": "That’s my last Duchess painted on the wall,",
+     "scan": {
+      "syl": [
+       "That’s",
+       "my",
+       "last",
+       "Duch",
+       "~ess",
+       "paint",
+       "~ed",
+       "on",
+       "the",
+       "wall,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 2,
+     "text": "Looking as if she were alive. I call",
+     "scan": {
+      "syl": [
+       "Look",
+       "~ing",
+       "as",
+       "if",
+       "she",
+       "were",
+       "a",
+       "~live.",
+       "I",
+       "call"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 3,
+     "text": "That piece a wonder, now: Frà Pandolf’s hands",
+     "scan": {
+      "syl": [
+       "That",
+       "piece",
+       "a",
+       "won",
+       "~der,",
+       "now:",
+       "Frà",
+       "Pan",
+       "~dolf’s",
+       "hands"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 4,
+     "text": "Worked busily a day, and there she stands.",
+     "scan": {
+      "syl": [
+       "Worked",
+       "bus",
+       "~i",
+       "~ly",
+       "a",
+       "day,",
+       "and",
+       "there",
+       "she",
+       "stands."
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 5,
+     "text": "Will’t please you sit and look at her? I said",
+     "scan": {
+      "syl": [
+       "Will’t",
+       "please",
+       "you",
+       "sit",
+       "and",
+       "look",
+       "at",
+       "her?",
+       "I",
+       "said"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 6,
+     "text": "‘Frà Pandolf’ by design, for never read",
+     "scan": {
+      "syl": [
+       "‘Frà",
+       "Pan",
+       "~dolf’",
+       "by",
+       "de",
+       "~sign,",
+       "for",
+       "nev",
+       "~er",
+       "read"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 7,
+     "text": "Strangers like you that pictured countenance,",
+     "scan": {
+      "syl": [
+       "Stran",
+       "~gers",
+       "like",
+       "you",
+       "that",
+       "pic",
+       "~tured",
+       "coun",
+       "~te",
+       "~nance,"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 8,
+     "text": "The depth and passion of its earnest glance,",
+     "scan": {
+      "syl": [
+       "The",
+       "depth",
+       "and",
+       "pas",
+       "~sion",
+       "of",
+       "its",
+       "ear",
+       "~nest",
+       "glance,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 9,
+     "text": "But to myself they turned (since none puts by",
+     "scan": {
+      "syl": [
+       "But",
+       "to",
+       "my",
+       "~self",
+       "they",
+       "turned",
+       "(since",
+       "none",
+       "puts",
+       "by"
+      ],
+      "stress": "--|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 10,
+     "text": "The curtain I have drawn for you, but I)",
+     "scan": {
+      "syl": [
+       "The",
+       "cur",
+       "~tain",
+       "I",
+       "have",
+       "drawn",
+       "for",
+       "you,",
+       "but",
+       "I)"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 11,
+     "text": "And seemed as they would ask me, if they durst,",
+     "scan": {
+      "syl": [
+       "And",
+       "seemed",
+       "as",
+       "they",
+       "would",
+       "ask",
+       "me,",
+       "if",
+       "they",
+       "durst,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 12,
+     "text": "How such a glance came there; so, not the first",
+     "scan": {
+      "syl": [
+       "How",
+       "such",
+       "a",
+       "glance",
+       "came",
+       "there;",
+       "so,",
+       "not",
+       "the",
+       "first"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 13,
+     "text": "Are you to turn and ask thus. Sir, ’twas not",
+     "scan": {
+      "syl": [
+       "Are",
+       "you",
+       "to",
+       "turn",
+       "and",
+       "ask",
+       "thus.",
+       "Sir,",
+       "’twas",
+       "not"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 14,
+     "text": "Her husband’s presence only, called that spot",
+     "scan": {
+      "syl": [
+       "Her",
+       "hus",
+       "~band’s",
+       "pres",
+       "~ence",
+       "on",
+       "~ly,",
+       "called",
+       "that",
+       "spot"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 15,
+     "text": "Of joy into the Duchess’ cheek: perhaps",
+     "scan": {
+      "syl": [
+       "Of",
+       "joy",
+       "in",
+       "~to",
+       "the",
+       "Duch",
+       "~ess’",
+       "cheek:",
+       "per",
+       "~haps"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 16,
+     "text": "Frà Pandolf chanced to say ‘Her mantle laps",
+     "scan": {
+      "syl": [
+       "Frà",
+       "Pan",
+       "~dolf",
+       "chanced",
+       "to",
+       "say",
+       "‘Her",
+       "man",
+       "~tle",
+       "laps"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 17,
+     "text": "Over my lady’s wrist too much,’ or ‘Paint",
+     "scan": {
+      "syl": [
+       "O",
+       "~ver",
+       "my",
+       "la",
+       "~dy’s",
+       "wrist",
+       "too",
+       "much,’",
+       "or",
+       "‘Paint"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 18,
+     "text": "Must never hope to reproduce the faint",
+     "scan": {
+      "syl": [
+       "Must",
+       "nev",
+       "~er",
+       "hope",
+       "to",
+       "re",
+       "~pro",
+       "~duce",
+       "the",
+       "faint"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 19,
+     "text": "Half-flush that dies along her throat’: such stuff",
+     "scan": {
+      "syl": [
+       "Half-",
+       "~flush",
+       "that",
+       "dies",
+       "a",
+       "~long",
+       "her",
+       "throat’:",
+       "such",
+       "stuff"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 20,
+     "text": "Was courtesy, she thought, and cause enough",
+     "scan": {
+      "syl": [
+       "Was",
+       "cour",
+       "~te",
+       "~sy,",
+       "she",
+       "thought,",
+       "and",
+       "cause",
+       "e",
+       "~nough"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 21,
+     "text": "For calling up that spot of joy. She had",
+     "scan": {
+      "syl": [
+       "For",
+       "call",
+       "~ing",
+       "up",
+       "that",
+       "spot",
+       "of",
+       "joy.",
+       "She",
+       "had"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 22,
+     "text": "A heart—how shall I say?—too soon made glad,",
+     "scan": {
+      "syl": [
+       "A",
+       "heart—",
+       "~how",
+       "shall",
+       "I",
+       "say?—",
+       "~too",
+       "soon",
+       "made",
+       "glad,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 23,
+     "text": "Too easily impressed; she liked whate’er",
+     "scan": {
+      "syl": [
+       "Too",
+       "eas",
+       "~i",
+       "~ly",
+       "im",
+       "~pressed;",
+       "she",
+       "liked",
+       "what",
+       "~e’er"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 24,
+     "text": "She looked on, and her looks went everywhere.",
+     "scan": {
+      "syl": [
+       "She",
+       "looked",
+       "on,",
+       "and",
+       "her",
+       "looks",
+       "went",
+       "ev",
+       "~ery",
+       "~where."
+      ],
+      "stress": "-/|/-|-/|-/|-/"
+     }
+    },
+    {
+     "n": 25,
+     "text": "Sir, ’twas all one! My favour at her breast,",
+     "scan": {
+      "syl": [
+       "Sir,",
+       "’twas",
+       "all",
+       "one!",
+       "My",
+       "fa",
+       "~vour",
+       "at",
+       "her",
+       "breast,"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 26,
+     "text": "The dropping of the daylight in the West,",
+     "scan": {
+      "syl": [
+       "The",
+       "drop",
+       "~ping",
+       "of",
+       "the",
+       "day",
+       "~light",
+       "in",
+       "the",
+       "West,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 27,
+     "text": "The bough of cherries some officious fool",
+     "scan": {
+      "syl": [
+       "The",
+       "bough",
+       "of",
+       "cher",
+       "~ries",
+       "some",
+       "of",
+       "~fi",
+       "~cious",
+       "fool"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 28,
+     "text": "Broke in the orchard for her, the white mule",
+     "scan": {
+      "syl": [
+       "Broke",
+       "in",
+       "the",
+       "or",
+       "~chard",
+       "for",
+       "her,",
+       "the",
+       "white",
+       "mule"
+      ],
+      "stress": "/-|-/|-/|--|//"
+     }
+    },
+    {
+     "n": 29,
+     "text": "She rode with round the terrace—all and each",
+     "scan": {
+      "syl": [
+       "She",
+       "rode",
+       "with",
+       "round",
+       "the",
+       "ter",
+       "~race—",
+       "~all",
+       "and",
+       "each"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 30,
+     "text": "Would draw from her alike the approving speech,",
+     "scan": {
+      "syl": [
+       "Would",
+       "draw",
+       "from",
+       "her",
+       "a",
+       "~like",
+       "the",
+       "ap",
+       "~prov",
+       "~ing",
+       "speech,"
+      ],
+      "stress": "-/|-/|-/|--/|-/"
+     }
+    },
+    {
+     "n": 31,
+     "text": "Or blush, at least. She thanked men,—good! but thanked",
+     "scan": {
+      "syl": [
+       "Or",
+       "blush,",
+       "at",
+       "least.",
+       "She",
+       "thanked",
+       "men,—",
+       "~good!",
+       "but",
+       "thanked"
+      ],
+      "stress": "-/|-/|-/|//|-/"
+     }
+    },
+    {
+     "n": 32,
+     "text": "Somehow—I know not how—as if she ranked",
+     "scan": {
+      "syl": [
+       "Some",
+       "~how—",
+       "~I",
+       "know",
+       "not",
+       "how—",
+       "~as",
+       "if",
+       "she",
+       "ranked"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 33,
+     "text": "My gift of a nine-hundred-years-old name",
+     "scan": {
+      "syl": [
+       "My",
+       "gift",
+       "of",
+       "a",
+       "nine-",
+       "~hun",
+       "~dred-",
+       "~years-",
+       "~old",
+       "name"
+      ],
+      "stress": "-/|--|//|-/|//"
+     }
+    },
+    {
+     "n": 34,
+     "text": "With anybody’s gift. Who’d stoop to blame",
+     "scan": {
+      "syl": [
+       "With",
+       "an",
+       "~y",
+       "~bod",
+       "~y’s",
+       "gift.",
+       "Who’d",
+       "stoop",
+       "to",
+       "blame"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 35,
+     "text": "This sort of trifling? Even had you skill",
+     "scan": {
+      "syl": [
+       "This",
+       "sort",
+       "of",
+       "tri",
+       "~fling?",
+       "E",
+       "~ven",
+       "had",
+       "you",
+       "skill"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 36,
+     "text": "In speech—(which I have not)—to make your will",
+     "scan": {
+      "syl": [
+       "In",
+       "speech—",
+       "~(which",
+       "I",
+       "have",
+       "not)—",
+       "~to",
+       "make",
+       "your",
+       "will"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 37,
+     "text": "Quite clear to such an one, and say, ‘Just this",
+     "scan": {
+      "syl": [
+       "Quite",
+       "clear",
+       "to",
+       "such",
+       "an",
+       "one,",
+       "and",
+       "say,",
+       "‘Just",
+       "this"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 38,
+     "text": "Or that in you disgusts me; here you miss,",
+     "scan": {
+      "syl": [
+       "Or",
+       "that",
+       "in",
+       "you",
+       "dis",
+       "~gusts",
+       "me;",
+       "here",
+       "you",
+       "miss,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 39,
+     "text": "Or there exceed the mark’—and if she let",
+     "scan": {
+      "syl": [
+       "Or",
+       "there",
+       "ex",
+       "~ceed",
+       "the",
+       "mark’—",
+       "~and",
+       "if",
+       "she",
+       "let"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 40,
+     "text": "Herself be lessoned so, nor plainly set",
+     "scan": {
+      "syl": [
+       "Her",
+       "~self",
+       "be",
+       "les",
+       "~soned",
+       "so,",
+       "nor",
+       "plain",
+       "~ly",
+       "set"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 41,
+     "text": "Her wits to yours, forsooth, and made excuse,",
+     "scan": {
+      "syl": [
+       "Her",
+       "wits",
+       "to",
+       "yours,",
+       "for",
+       "~sooth,",
+       "and",
+       "made",
+       "ex",
+       "~cuse,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 42,
+     "text": "—E’en then would be some stooping; and I choose",
+     "scan": {
+      "syl": [
+       "—E’en",
+       "then",
+       "would",
+       "be",
+       "some",
+       "stoop",
+       "~ing;",
+       "and",
+       "I",
+       "choose"
+      ],
+      "stress": "-/|-/|-/|--|//"
+     }
+    },
+    {
+     "n": 43,
+     "text": "Never to stoop. Oh sir, she smiled, no doubt,",
+     "scan": {
+      "syl": [
+       "Nev",
+       "~er",
+       "to",
+       "stoop.",
+       "Oh",
+       "sir,",
+       "she",
+       "smiled,",
+       "no",
+       "doubt,"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 44,
+     "text": "Whene’er I passed her; but who passed without",
+     "scan": {
+      "syl": [
+       "When",
+       "~e’er",
+       "I",
+       "passed",
+       "her;",
+       "but",
+       "who",
+       "passed",
+       "with",
+       "~out"
+      ],
+      "stress": "-/|-/|--|//|-/"
+     }
+    },
+    {
+     "n": 45,
+     "text": "Much the same smile? This grew; I gave commands;",
+     "scan": {
+      "syl": [
+       "Much",
+       "the",
+       "same",
+       "smile?",
+       "This",
+       "grew;",
+       "I",
+       "gave",
+       "com",
+       "~mands;"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 46,
+     "text": "Then all smiles stopped together. There she stands",
+     "scan": {
+      "syl": [
+       "Then",
+       "all",
+       "smiles",
+       "stopped",
+       "to",
+       "~geth",
+       "~er.",
+       "There",
+       "she",
+       "stands"
+      ],
+      "stress": "-/|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 47,
+     "text": "As if alive. Will’t please you rise? We’ll meet",
+     "scan": {
+      "syl": [
+       "As",
+       "if",
+       "a",
+       "~live.",
+       "Will’t",
+       "please",
+       "you",
+       "rise?",
+       "We’ll",
+       "meet"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 48,
+     "text": "The company below, then. I repeat,",
+     "scan": {
+      "syl": [
+       "The",
+       "com",
+       "~pa",
+       "~ny",
+       "be",
+       "~low,",
+       "then.",
+       "I",
+       "re",
+       "~peat,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 49,
+     "text": "The Count your master’s known munificence",
+     "scan": {
+      "syl": [
+       "The",
+       "Count",
+       "your",
+       "mas",
+       "~ter’s",
+       "known",
+       "mu",
+       "~nif",
+       "~i",
+       "~cence"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 50,
+     "text": "Is ample warrant that no just pretence",
+     "scan": {
+      "syl": [
+       "Is",
+       "am",
+       "~ple",
+       "war",
+       "~rant",
+       "that",
+       "no",
+       "just",
+       "pre",
+       "~tence"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 51,
+     "text": "Of mine for dowry will be disallowed;",
+     "scan": {
+      "syl": [
+       "Of",
+       "mine",
+       "for",
+       "dow",
+       "~ry",
+       "will",
+       "be",
+       "dis",
+       "~al",
+       "~lowed;"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 52,
+     "text": "Though his fair daughter’s self, as I avowed",
+     "scan": {
+      "syl": [
+       "Though",
+       "his",
+       "fair",
+       "daugh",
+       "~ter’s",
+       "self,",
+       "as",
+       "I",
+       "a",
+       "~vowed"
+      ],
+      "stress": "--|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 53,
+     "text": "At starting, is my object. Nay, we’ll go",
+     "scan": {
+      "syl": [
+       "At",
+       "start",
+       "~ing,",
+       "is",
+       "my",
+       "ob",
+       "~ject.",
+       "Nay,",
+       "we’ll",
+       "go"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 54,
+     "text": "Together down, sir. Notice Neptune, though,",
+     "scan": {
+      "syl": [
+       "To",
+       "~geth",
+       "~er",
+       "down,",
+       "sir.",
+       "No",
+       "~tice",
+       "Nep",
+       "~tune,",
+       "though,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 55,
+     "text": "Taming a sea-horse, thought a rarity,",
+     "scan": {
+      "syl": [
+       "Ta",
+       "~ming",
+       "a",
+       "sea-",
+       "~horse,",
+       "thought",
+       "a",
+       "ra",
+       "~ri",
+       "~ty,"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 56,
+     "text": "Which Claus of Innsbruck cast in bronze for me!",
+     "scan": {
+      "syl": [
+       "Which",
+       "Claus",
+       "of",
+       "Inns",
+       "~bruck",
+       "cast",
+       "in",
+       "bronze",
+       "for",
+       "me!"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1",
+   "line": 1,
+   "phrase": "That’s",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Demonstrative · contraction · in medias res",
+   "body": "He points, as if we are standing beside him: we arrive **mid-tour**, like the envoy. The casual contraction turns a dead woman into small talk, and she is introduced as a thing to be pointed at.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n2",
+   "line": 1,
+   "phrase": "my last Duchess",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Possessive pronoun · adjective ‘last’",
+   "body": "“my” = **ownership**, before she is even described. “last” = the most recent in a series: there was one before and there will be a next. She is never named, only given **his** title.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n3",
+   "line": 1,
+   "phrase": "painted on the wall",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Objectification · setting",
+   "body": "She now exists only as a **picture**, fixed in the place where he hung her. The living woman has become one more item in his collection.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n4",
+   "line": 2,
+   "phrase": "as if she were alive",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Subjunctive mood · foreshadowing",
+   "body": "“were” is the subjunctive: something that is **not true**. The first hint that she is dead. He admires the lifelike painting more than he admired her, because the painting can be owned. Echoed in line 47: “As if alive”.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 47,
+     "phrase": "As if alive."
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "line": 2,
+   "phrase": "I call",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Enjambment · hidden couplet",
+   "body": "wall / call rhyme, but the sentence runs straight on into line 3, so the ear barely notices. Browning **disguises his rhyming couplets** as relaxed conversation, just as the Duke hides menace under good manners.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n6",
+   "line": 3,
+   "phrase": "That piece a wonder",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Noun ‘piece’ · objectification",
+   "body": "A “piece” is a work of art, but also a thing, a possession. He praises the object as a “wonder”; he never once praises the woman.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n7",
+   "line": 3,
+   "phrase": "Frà Pandolf’s hands",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Proper noun · name-dropping · contrast",
+   "body": "The painter (an invented monk: “Frà” = Brother) is named three times; the Duchess never is. The Duke shows off the famous artist he paid for. **Only men have names** in this poem.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 6,
+     "phrase": "‘Frà Pandolf’"
+    },
+    {
+     "line": 16,
+     "phrase": "Frà Pandolf"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "line": 4,
+   "phrase": "there she stands",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Rhyming couplet (hands / stands) · present tense",
+   "body": "She “stands” only as paint; the present tense keeps her on display for ever. The rhyme ties the painter’s hands to her pose: she has been **made**, not born. Line 46 repeats the phrase straight after the murder.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n9",
+   "line": 5,
+   "phrase": "Will’t please you sit and look at her?",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Interrogative used as a command · silent listener",
+   "body": "Polite in form, an **order** in function: the guest cannot refuse. We never hear the listener; we work out what he does from the Duke’s words. This is how a **dramatic monologue** works.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n10",
+   "line": 6,
+   "phrase": "by design",
+   "occurrence": 1,
+   "cat": "irony",
+   "second": false,
+   "tech": "Dramatic irony · calculated speech",
+   "body": "He admits he dropped the painter’s name **on purpose**. Nothing he says is accidental, except what he gives away about himself.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n11",
+   "line": 8,
+   "phrase": "its earnest glance",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Pronoun shift: her → its",
+   "body": "Three lines after “look at her”, she becomes “its”. The glance now belongs to the painting. The grammar turns the woman into an **object**.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n12",
+   "line": 10,
+   "phrase": "The curtain I have drawn for you, but I",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Parenthesis · symbolism · line ends on ‘I’",
+   "body": "Only he may draw the curtain. In life he could not control who she smiled at; in death he **controls who sees her smile**. The brackets close round the words like the curtain round the portrait, and the line ends on his favourite word: “I”.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 9,
+     "phrase": "(since none puts by"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "line": 11,
+   "phrase": "if they durst",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Archaic verb · fear",
+   "body": "durst = dared. Visitors are too frightened to ask how that look came to be on her face. His power silences everyone, not just his wife.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n14",
+   "line": 13,
+   "phrase": "Sir, ’twas not",
+   "occurrence": 1,
+   "cat": "irony",
+   "second": false,
+   "tech": "Vocative · direct address · caesura",
+   "body": "“Sir” appears four times (13, 25, 43, 54), keeping the envoy as his audience. The mid-line full stop starts a new, more confiding sentence: the **courtesy never slips** while the content gets darker.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n15",
+   "line": 14,
+   "phrase": "that spot",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Euphemism · double meaning",
+   "body": "“spot / Of joy” = a blush. But a spot is also a **stain** or blemish, something to be removed. Her happiness is, to him, a mark on his property. Repeated in line 21.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 15,
+     "phrase": "Of joy"
+    },
+    {
+     "line": 21,
+     "phrase": "that spot of joy"
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "line": 16,
+   "phrase": "Her mantle laps",
+   "occurrence": 1,
+   "cat": "irony",
+   "second": false,
+   "tech": "Reported speech · ventriloquism",
+   "body": "The Duke imagines the painter’s compliments and quotes them. Everyone speaks in this poem **except the Duchess**: even her blushes are explained by men.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n17",
+   "line": 19,
+   "phrase": "Half-flush that dies along her throat",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Foreshadowing · verb ‘dies’",
+   "body": "A delicate picture of a fading blush, but “dies” and “throat” hint at **violence**. The language of her beauty already contains her death.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n18",
+   "line": 22,
+   "phrase": "how shall I say?",
+   "occurrence": 1,
+   "cat": "irony",
+   "second": false,
+   "tech": "Rhetorical question · parenthetical dashes · false hesitation",
+   "body": "He pretends to search for a tactful word, **performing reasonableness**. The pause lets him make kindness sound like a crime: her fault is that she was easily pleased.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n19",
+   "line": 22,
+   "phrase": "too soon made glad",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Repetition of ‘too’ · criticism",
+   "body": "“too soon … Too easily”: the adverb ‘too’ turns **virtues into faults**. Being glad and impressed are only wrong to a man who wants to be the only cause of them.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 23,
+     "phrase": "Too easily impressed"
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "line": 24,
+   "phrase": "her looks went everywhere",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Polyptoton (looked / looks) · ambiguity · hyperbole",
+   "body": "“looks” = glances, but also her happy face. He hears **flirtation**; we hear a warm, curious young woman. “everywhere” exaggerates his jealousy.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n21",
+   "line": 25,
+   "phrase": "My favour at her breast",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Possessive · start of a list",
+   "body": "His gift (a jewel or ribbon worn on her dress) is the first item in a list of things that pleased her **equally**. He is outraged that his token ranked no higher than the rest.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n22",
+   "line": 26,
+   "phrase": "The dropping of the daylight",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Alliteration · natural imagery",
+   "body": "Repeated “d” sounds slow the line for a sunset. Nature pleased her as much as his favour did. It is an image of something **falling and fading**, like her.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n23",
+   "line": 27,
+   "phrase": "some officious fool",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Insult · class contempt",
+   "body": "officious = interfering. A servant who picked cherries for her is sneered at. The Duke resents **anyone, of any rank**, who gave her pleasure.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n24",
+   "line": 28,
+   "phrase": "the white mule",
+   "occurrence": 1,
+   "cat": "irony",
+   "second": false,
+   "tech": "Bathos · anticlimax in a list",
+   "body": "The list sinks from his gift to a sunset, some cherries… and a mule. **Bathos**: he is jealous of a farm animal, and does not notice how absurd that sounds. Two heavy stresses (WHITE MULE) end the line.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n25",
+   "line": 31,
+   "phrase": "good! but thanked",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Exclamation · concession then ‘but’",
+   "body": "He admits that thanking people is good, then cannot say what was wrong. “I know not how” (line 32) confesses that he has **no real complaint**.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 32,
+     "phrase": "I know not how"
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "line": 33,
+   "phrase": "nine-hundred-years-old name",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Compound adjective · spondees · pride in lineage",
+   "body": "Hyphens weld nine centuries into one heavy adjective, and the stresses pile up: NINE-HUN-dred-YEARS-OLD NAME. He thinks his ancient title should have outranked every other gift. **Rank is his whole identity.**",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n27",
+   "line": 34,
+   "phrase": "Who’d stoop to blame",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Rhetorical question · ‘stoop’ motif",
+   "body": "To stoop = to lower yourself. Talking to his wife about a problem would be **beneath his rank**. The word returns twice in lines 42–43.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n28",
+   "line": 35,
+   "phrase": "This sort of trifling?",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Dismissive noun",
+   "body": "trifling = trivial behaviour. He calls her “crime” trivial, yet it was enough for a death sentence: the **gap between fault and punishment** is the horror.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n29",
+   "line": 36,
+   "phrase": "(which I have not)",
+   "occurrence": 1,
+   "cat": "irony",
+   "second": false,
+   "tech": "Parenthesis · false modesty · dramatic irony",
+   "body": "He claims to have no skill with words in the middle of a brilliantly controlled speech. We see through him: it is not that he **couldn’t** speak to her, it is that he **wouldn’t**.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n30",
+   "line": 38,
+   "phrase": "disgusts me",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Imagined direct speech · emotive verb",
+   "body": "The lecture he never gave reveals his real feeling: disgust. Even in a hypothetical he talks to her like a **teacher to a child**, and she never answers.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n31",
+   "line": 40,
+   "phrase": "lessoned",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Verb · patronising tone",
+   "body": "lessoned = taught, corrected. A wife is a **pupil to be trained**, or an animal to be broken in, as the Neptune statue will suggest.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n32",
+   "line": 43,
+   "phrase": "Never to stoop",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Enjambment · trochaic inversion · polyptoton (stoop / stooping)",
+   "body": "The line break after “I choose” throws the stress onto **NEV-er** (a trochee, / –). His refusal lands with full force. Pride matters more to him than his marriage, or her life.",
+   "key": true,
+   "side": "right",
+   "also": [
+    {
+     "line": 42,
+     "phrase": "some stooping"
+    }
+   ]
+  },
+  {
+   "id": "n33",
+   "line": 45,
+   "phrase": "This grew",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Short sentence · ambiguity",
+   "body": "Two words, no object: did her smiling grow, or **his jealousy**? The vagueness lets him skip the details and hurries us on to the next clause.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n34",
+   "line": 45,
+   "phrase": "I gave commands",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Euphemism · first-person agency · caesurae",
+   "body": "**The murder, in three words.** “commands” never names the act: to him it was routine, like ordering a bronze. Semicolons on each side isolate it, yet the clause keeps a perfectly regular iambic beat: no flicker of guilt.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n35",
+   "line": 46,
+   "phrase": "all smiles stopped together",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Sibilance · spondee · euphemism",
+   "body": "Hissing “s” sounds, then the heavy double stress SMILES STOPPED. “all” = every smile, at once and for good. A death described as a **change of facial expression**.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n36",
+   "line": 46,
+   "phrase": "There she stands",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Rhyme (commands / stands) · echo of line 4",
+   "body": "The couplet joins **his order to her pose**: because he commanded, she now only “stands” in paint. He moves on mid-line (“As if alive”) without a pause; the reader is the one who stops.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n37",
+   "line": 47,
+   "phrase": "Will’t please you rise?",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Echo of line 5 · abrupt change of subject",
+   "body": "The same polite command that opened the tour now ends it. The confession is over in a breath, and **business resumes**.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n38",
+   "line": 49,
+   "phrase": "The Count your master’s known munificence",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Revelation · formal Latinate lexis",
+   "body": "Now we learn who the listener is: an envoy from a Count. munificence = generosity. The Duke is **negotiating his next marriage** and expects a large dowry (line 51): the story was a warning to pass on.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 51,
+     "phrase": "for dowry"
+    }
+   ]
+  },
+  {
+   "id": "n39",
+   "line": 53,
+   "phrase": "my object",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Pun · possessive",
+   "body": "He insists the daughter herself is his “object” (his aim), not her money. But an object is also a **thing he will own**. The next Duchess is already part of the collection.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n40",
+   "line": 54,
+   "phrase": "Notice Neptune",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Imperative · alliteration",
+   "body": "Another command, and a swift change of subject to the next artwork. The Duchess is **filed between** the painting and the bronze.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n41",
+   "line": 55,
+   "phrase": "Taming a sea-horse",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Symbolism · present participle",
+   "body": "Neptune, god of the sea, **subduing a wild creature**: the Duke’s picture of himself and of marriage. “Taming” is what he failed to do to his wife and will try on the next one.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n42",
+   "line": 56,
+   "phrase": "for me!",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Final words · masculine ending · egotism",
+   "body": "The poem ends on a stressed “me”. Art, wives and the listener all exist **for him**. He gets the last word because the Duchess never had one.",
+   "key": false,
+   "side": "right"
+  }
+ ],
+ "sections": [
+  {
+   "kind": "table",
+   "title": "The Duke’s speech in six moves",
+   "key": false,
+   "intro": "One unbroken stanza, but the speech moves in clear stages. Track what he says against what we realise.",
+   "columns": [
+    "Lines",
+    "What the Duke says",
+    "What we realise"
+   ],
+   "rows": [
+    [
+     "1–13",
+     "Shows the envoy the portrait, and the curtain only he may draw.",
+     "He controls her image now, as he could not control her in life."
+    ],
+    [
+     "13–24",
+     "Explains the “spot of joy”: she blushed at the painter’s compliments.",
+     "Her “fault” was being happy without him."
+    ],
+    [
+     "25–34",
+     "Lists what pleased her equally: his favour, a sunset, cherries, a mule.",
+     "Jealousy so petty it becomes absurd (bathos)."
+    ],
+    [
+     "34–43",
+     "Says he would never “stoop” to tell her what annoyed him.",
+     "Pride of rank mattered more than the marriage."
+    ],
+    [
+     "43–47",
+     "“I gave commands; / Then all smiles stopped together.”",
+     "He had her killed, and tells it in a breath."
+    ],
+    [
+     "47–56",
+     "Returns to the dowry and points out a bronze of Neptune.",
+     "He is arranging his next wife; the story was a warning."
+    ]
+   ]
+  },
+  {
+   "kind": "chips",
+   "title": "How the Duchess is named (syntax)",
+   "cat": "syntax",
+   "chips": [
+    {
+     "text": "my last Duchess",
+     "sub": "l.1"
+    },
+    {
+     "text": "her",
+     "sub": "l.5"
+    },
+    {
+     "text": "its earnest glance",
+     "sub": "l.8"
+    },
+    {
+     "text": "the Duchess’ cheek",
+     "sub": "l.15"
+    },
+    {
+     "text": "my lady’s wrist",
+     "sub": "l.17 (Pandolf)"
+    },
+    {
+     "text": "such an one",
+     "sub": "l.37"
+    },
+    {
+     "text": "As if alive",
+     "sub": "l.47"
+    },
+    {
+     "text": "my object",
+     "sub": "l.53 (the next one)"
+    }
+   ],
+   "after": "She is **never given a name**. She slides from wife to painting to “it”, and the next bride is an “object” before she even arrives. The Duke names the painter and the sculptor; the women are only titles and pronouns."
+  },
+  {
+   "kind": "chips",
+   "title": "The ‘stoop’ motif",
+   "cat": "power",
+   "key": true,
+   "chips": [
+    {
+     "text": "Who’d stoop to blame",
+     "sub": "l.34"
+    },
+    {
+     "text": "some stooping",
+     "sub": "l.42"
+    },
+    {
+     "text": "Never to stoop",
+     "sub": "l.43"
+    },
+    {
+     "text": "I gave commands",
+     "sub": "l.45"
+    }
+   ],
+   "after": "**Polyptoton**: three forms of one verb in ten lines. Speaking to his wife would lower his rank; having her killed does not. Two lines after “Never to stoop” comes the murder: the lowest act in the poem is the one he thinks is beneath nobody."
+  },
+  {
+   "kind": "table",
+   "title": "Rhythm moments",
+   "key": true,
+   "intro": "The pentameter is steady; where it bends, the Duke’s feelings show. Spotting these is a top-band AO2 point.",
+   "columns": [
+    "Moment",
+    "Pattern",
+    "Example",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Regular pentameter",
+     "–/ | –/ | –/ | –/ | –/",
+     "“That’s my last Duchess painted on the wall” (1)",
+     "Calm, polished, in control: the voice of a man used to being obeyed."
+    ],
+    [
+     "Hidden couplet",
+     "rhyme + enjambment",
+     "“I call / That piece a wonder” (2–3)",
+     "The rhyme is there but the sentence runs past it: control disguised as chat."
+    ],
+    [
+     "Spondees",
+     "–/ | –– | // | –/ | //",
+     "“My gift of a nine-hundred-years-old name” (33)",
+     "Heavy, pompous stresses: his name weighs more than anything."
+    ],
+    [
+     "Trochaic inversion",
+     "/– | –/ | –/ | –/ | –/",
+     "“Never to stoop” (43)",
+     "The stress hits the first word: an emphatic refusal."
+    ],
+    [
+     "Perfect regularity",
+     "/– | –/ | –/ | –/ | –/",
+     "“Much the same smile? This grew; I gave commands;” (45)",
+     "After a trochee on “Much”, the murder clause is perfectly regular: no stumble, no guilt."
+    ],
+    [
+     "Spondee at the murder",
+     "–/ | // | –/ | –/ | –/",
+     "“Then all smiles stopped together” (46)",
+     "The double stress stops the line as the smiles stop."
+    ]
+   ],
+   "after": "**AO2 link:** heroic couplets were the metre of polished 18th-century wit. Browning gives that elegant form to a murderer, so the beauty of the verse becomes part of the menace."
+  },
+  {
+   "kind": "techniques",
+   "title": "Every technique in the poem",
+   "rows": [
+    {
+     "group": "Form & structure",
+     "tech": "Dramatic monologue",
+     "what": "One character speaks to a silent listener",
+     "example": "Whole poem",
+     "effect": "The Duke reveals more than he means to"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Silent listener",
+     "what": "An addressee who never speaks",
+     "example": "“Sir” (13, 25, 43, 54)",
+     "effect": "We infer his reactions; the reader becomes the judge"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Single stanza",
+     "what": "One unbroken block of verse",
+     "example": "Lines 1–56",
+     "effect": "One uninterrupted voice: nobody else gets a turn"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "In medias res",
+     "what": "Starting in the middle of the action",
+     "example": "“That’s my last Duchess” (1)",
+     "effect": "We join the tour already under way"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Echo / framing",
+     "what": "An image repeated later",
+     "example": "“as if she were alive” (2) → “As if alive” (47)",
+     "effect": "The confession is framed by the portrait"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Iambic pentameter",
+     "what": "Five iambs (– /) per line",
+     "example": "“That’s my last Duchess painted on the wall” (1)",
+     "effect": "Measured, polished, aristocratic speech"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Heroic couplets",
+     "what": "Pairs of rhyming pentameter lines",
+     "example": "wall / call (1–2)",
+     "effect": "Control and order under the surface"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Enjambment",
+     "what": "A sentence running over a line break",
+     "example": "“I choose / Never to stoop” (42–43)",
+     "effect": "Hides the rhymes; throws stress onto key words"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Caesura",
+     "what": "A pause in the middle of a line",
+     "example": "“This grew; I gave commands;” (45)",
+     "effect": "Isolates the murder in short clauses"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Trochaic inversion",
+     "what": "A trochee (/ –) in place of an iamb",
+     "example": "“Never” (43)",
+     "effect": "An emphatic refusal"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Spondee",
+     "what": "Two stresses together (/ /)",
+     "example": "“smiles stopped” (46), “white mule” (28)",
+     "effect": "Weight: the line stops with the smiles"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Masculine ending",
+     "what": "A line ending on a stressed syllable",
+     "example": "“for me!” (56)",
+     "effect": "Firm and final: the last stress falls on himself"
+    },
+    {
+     "group": "Sound",
+     "tech": "Rhyming couplet",
+     "what": "Two consecutive lines that rhyme",
+     "example": "commands / stands (45–46)",
+     "effect": "Links his order to her painted pose"
+    },
+    {
+     "group": "Sound",
+     "tech": "Alliteration",
+     "what": "Repeated first consonants",
+     "example": "“dropping of the daylight” (26), “Notice Neptune” (54)",
+     "effect": "A gentle sunset; a showman’s flourish"
+    },
+    {
+     "group": "Sound",
+     "tech": "Sibilance",
+     "what": "Repeated “s” sounds",
+     "example": "“all smiles stopped” (46)",
+     "effect": "A hushed, sinister stillness"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Parenthesis",
+     "what": "An aside in brackets or dashes",
+     "example": "“(since none puts by …)” (9–10), “(which I have not)” (36)",
+     "effect": "Asides that reveal control and false modesty"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Rhetorical question",
+     "what": "A question that needs no answer",
+     "example": "“Who’d stoop to blame / This sort of trifling?” (34–35)",
+     "effect": "He assumes we agree with him"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Interrogative as command",
+     "what": "A question that is really an order",
+     "example": "“Will’t please you sit and look at her?” (5)",
+     "effect": "Politeness masking power"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Imperative",
+     "what": "A command",
+     "example": "“Notice Neptune” (54)",
+     "effect": "He directs the envoy’s attention"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Pronoun shift",
+     "what": "A change from one pronoun to another",
+     "example": "“her” (5) → “its” (8)",
+     "effect": "The woman becomes an object"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Subjunctive mood",
+     "what": "A verb form for what is unreal",
+     "example": "“as if she were alive” (2)",
+     "effect": "First hint of her death"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Imagined speech",
+     "what": "Dialogue that never happened",
+     "example": "“Just this / Or that in you disgusts me” (37–38)",
+     "effect": "Shows his contempt; she never replies"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Short sentence",
+     "what": "A very brief sentence",
+     "example": "“This grew” (45)",
+     "effect": "Vague and abrupt: he avoids details"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Euphemism",
+     "what": "A mild phrase for something terrible",
+     "example": "“I gave commands” (45)",
+     "effect": "Murder as administration"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Symbolism",
+     "what": "An object standing for an idea",
+     "example": "“Neptune … Taming a sea-horse” (54–55)",
+     "effect": "The Duke’s view of marriage"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Foreshadowing",
+     "what": "A hint of what is to come",
+     "example": "“Half-flush that dies along her throat” (19)",
+     "effect": "Her death hidden in her beauty"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Bathos",
+     "what": "A drop from the serious to the trivial",
+     "example": "“the white mule” (28)",
+     "effect": "His jealousy becomes absurd"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Compound adjective",
+     "what": "Words hyphenated into one",
+     "example": "“nine-hundred-years-old name” (33)",
+     "effect": "The weight of pride and lineage"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Pun / double meaning",
+     "what": "One word, two meanings",
+     "example": "“my object” (53), “spot / Of joy” (14–15)",
+     "effect": "Wife as thing; joy as a stain"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Polyptoton",
+     "what": "The same root in different forms",
+     "example": "stoop / stooping (34, 42, 43)",
+     "effect": "Pride as an obsession"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Archaic lexis",
+     "what": "Old-fashioned words",
+     "example": "durst, forsooth, ’twas, E’en",
+     "effect": "Courtly, aristocratic register"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Objectification",
+     "what": "Treating a person as a thing",
+     "example": "“That piece a wonder” (3)",
+     "effect": "She is part of his collection"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Dramatic irony",
+     "what": "The reader understands more than the speaker",
+     "example": "“(which I have not)” (36)",
+     "effect": "We judge him by his own words"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Repetition",
+     "what": "A word used again for emphasis",
+     "example": "“too soon … Too easily” (22–23)",
+     "effect": "Her virtues turned into faults"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Context (AO3)",
+   "paras": [
+    "**Robert Browning (1812–1889)** published the poem in *Dramatic Lyrics* (1842) under the title “Italy”; it was renamed “My Last Duchess” in 1849. Browning made the **dramatic monologue** famous: a character speaks and gives himself away.",
+    "It is set in **Renaissance Italy** and based on **Alfonso II d’Este, Duke of Ferrara** (1533–1597). He married **Lucrezia de’ Medici** in 1558, when she was about 13; she died in 1561, still a teenager, and **poison was rumoured**.",
+    "Alfonso’s next marriage, to **Barbara of Austria**, was arranged through the court at Innsbruck: hence the “Count” and “Claus of Innsbruck”. Frà Pandolf and Claus are Browning’s inventions.",
+    "Renaissance dukes were great **collectors and patrons** of art: owning paintings and statues displayed wealth and power. The Duke treats his wife the same way.",
+    "**Victorian women:** until the Married Women’s Property Acts (1870, 1882) a wife’s property belonged to her husband, and divorce was almost impossible for a woman. Browning sets the story in the past, but readers could see the **power of husbands** in their own society.",
+    "Browning later (1846) eloped with the poet **Elizabeth Barrett**, whose father forbade any of his children to marry: a real controlling patriarch."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Form and structure (AO2)",
+   "paras": [
+    "**Dramatic monologue:** one speaker (the Duke), one silent listener (the Count’s envoy), one moment (a tour of the art collection). Everything reaches us through the Duke, so we **read between his lines**.",
+    "**One stanza of 56 lines:** an unbroken flow. No one interrupts him: the envoy never speaks, and the Duchess never speaks at all.",
+    "**Rhyming couplets in iambic pentameter** (heroic couplets), hidden by **enjambment** and mid-line full stops so it sounds like natural talk. Control under casual speech: the Duke in a nutshell. Some critics hear the relentless rhyme as a **compulsion** he cannot escape.",
+    "**Structure:** portrait → her “faults” → his pride → the murder (45–46) → the dowry → Neptune. The confession comes near the end, and he moves straight on to business.",
+    "**Framed by art:** it opens with a painting and closes with a bronze. The Duchess is filed between two objects in a collection.",
+    "**Caesura** at the key moment: lines 45–47 break into short clauses, then he changes the subject mid-line."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Lexis: semantic fields",
+   "paras": [
+    "**Art and collecting:** painted, piece, wonder, Frà Pandolf, curtain, pictured countenance, bronze, rarity.",
+    "**Rank and power:** Duchess, nine-hundred-years-old name, stoop, commands, Count, master, dowry.",
+    "**Her joy and life:** spot of joy, glad, blush, smiled, daylight, cherries.",
+    "**Courtly register:** Will’t please you, durst, forsooth, munificence, avowed: polished, polite and cold.",
+    "**Possessives:** my, mine, for me. Its first line claims “my last Duchess”; its last word is “me”."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Themes",
+   "paras": [
+    "**Power and control:** over his wife, over the curtain, over the listener.",
+    "**Pride and status:** “nine-hundred-years-old name”, “Never to stoop”.",
+    "**Jealousy and possession:** “my last Duchess”, “all smiles stopped together”.",
+    "**Art and objectification:** women as collectables, “my object”.",
+    "**The power of language:** he controls the story; she has no voice."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Compare with",
+   "paras": [
+    "**Ozymandias** (Shelley): arrogant rulers preserved in art, exposed by irony. Time has destroyed Ozymandias’s power; the Duke’s is intact and about to claim another wife.",
+    "**Checking Out Me History** (Agard): power silencing other people’s voices and identities. Agard’s speaker fights back; the Duchess never gets to speak.",
+    "**London** (Blake): abuse of power. Blake shows whole systems oppressing many; Browning shows one man’s private power.",
+    "**Tissue** (Dharker): power recorded in paper and pictures. Dharker celebrates what is fragile and human; the Duke wants permanence and control.",
+    "**The Prelude** (Wordsworth): a confident first-person voice. Wordsworth’s pride is humbled by nature; the Duke learns nothing.",
+    "**The Charge of the Light Brigade** (Tennyson): people destroyed by a careless command. Tennyson’s order is a blunder; the Duke’s is deliberate."
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quotes to memorise",
+   "key": false,
+   "columns": [
+    "Quote",
+    "Technique",
+    "What to say about it"
+   ],
+   "rows": [
+    [
+     "“That’s my last Duchess painted on the wall, / Looking as if she were alive.”",
+     "Possessive pronoun, ‘last’, subjunctive",
+     "Ownership; a series of wives; she is dead, and he prefers the picture."
+    ],
+    [
+     "“none puts by / The curtain I have drawn for you, but I”",
+     "Parenthesis, symbolism",
+     "Control of her image after death."
+    ],
+    [
+     "“A heart—how shall I say?—too soon made glad”",
+     "False hesitation, repetition of ‘too’",
+     "Turns her kindness into a crime."
+    ],
+    [
+     "“My gift of a nine-hundred-years-old name”",
+     "Compound adjective, spondees",
+     "Pride of rank; marriage as a gift he gave her."
+    ],
+    [
+     "“and I choose / Never to stoop”",
+     "Enjambment, trochaic inversion, polyptoton",
+     "Pride above the marriage."
+    ],
+    [
+     "“I gave commands; / Then all smiles stopped together.”",
+     "Euphemism, caesura, sibilance, spondee",
+     "Murder as administration, told in a breath."
+    ],
+    [
+     "“his fair daughter’s self … is my object”",
+     "Pun",
+     "The next Duchess is already an object."
+    ],
+    [
+     "“Notice Neptune, though, / Taming a sea-horse … cast in bronze for me!”",
+     "Symbolism, imperative, final ‘me’",
+     "Taming is his idea of marriage; everything exists for him."
+    ]
+   ]
+  }
+ ],
+ "thesis": "Browning presents power as possession: in a dramatic monologue whose hidden, tightly controlled couplets mirror the Duke’s own control, his words (“my last Duchess”, “I gave commands”) expose a man who turns a living woman into an object he can curtain, collect and replace."
+}

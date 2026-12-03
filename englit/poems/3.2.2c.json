@@ -1,0 +1,2057 @@
+{
+ "code": "3.2.2c",
+ "title": "Extract from The Prelude",
+ "poet": "William Wordsworth",
+ "eyebrow": "AQA Power and Conflict · Poem 3 of 15",
+ "context": "the boat-stealing episode from Book 1, written 1798–99, published 1850",
+ "publicDomain": true,
+ "categories": [
+  {
+   "id": "language",
+   "label": "Language & imagery",
+   "hue": "yellow"
+  },
+  {
+   "id": "mind",
+   "label": "Mind, memory & fear",
+   "hue": "pink"
+  },
+  {
+   "id": "nature",
+   "label": "Nature & the sublime",
+   "hue": "green"
+  },
+  {
+   "id": "sound",
+   "label": "Sound & silence",
+   "hue": "blue"
+  },
+  {
+   "id": "self",
+   "label": "Pride, guilt & control",
+   "hue": "orange"
+  },
+  {
+   "id": "syntax",
+   "label": "Syntax & structure",
+   "hue": "purple"
+  },
+  {
+   "id": "meter",
+   "label": "Blank verse & rhythm",
+   "hue": "lilac"
+  }
+ ],
+ "meter": {
+  "name": "Blank verse (unrhymed iambic pentameter)",
+  "explain": "Five **iambs** (da-DUM) per line, with **no rhyme**. It is the metre of Shakespeare and of Milton’s epic *Paradise Lost*, so Wordsworth gives a boy’s boat trip the weight of an epic. It is also close to natural speech, like someone remembering aloud. With no rhyme to close each line, sentences flow on through **enjambment**, like the boat, or like a memory.",
+  "feet": [
+   {
+    "name": "Iamb",
+    "marks": "– /",
+    "say": "da-DUM"
+   },
+   {
+    "name": "Trochee",
+    "marks": "/ –",
+    "say": "DUM-da"
+   },
+   {
+    "name": "Spondee",
+    "marks": "/ /",
+    "say": "DUM-DUM"
+   },
+   {
+    "name": "Pyrrhic",
+    "marks": "– –",
+    "say": "da-da"
+   },
+   {
+    "name": "Anapest",
+    "marks": "– – /",
+    "say": "da-da-DUM"
+   }
+  ],
+  "example": {
+   "stress": "-/|-/|-/|-/|-/",
+   "syl": [
+    "And",
+    "meas",
+    "~ured",
+    "mo",
+    "~tion",
+    "like",
+    "a",
+    "liv",
+    "~ing",
+    "thing"
+   ]
+  }
+ },
+ "stanzas": [
+  {
+   "label": "I",
+   "summary": "Confidence and beauty: the boy takes a boat, rows out across a moonlit lake and fixes his eye on a ridge. (The extract is one unbroken verse paragraph, split here into its three movements.)",
+   "rhythm": "Mostly smooth blank verse, with lines running on (enjambment) like the steady rowing. Line 9 adds light extra syllables (“glittering idly”) that ripple; line 15 stretches to 12 syllables as his eye reaches “The horizon’s utmost boundary”.",
+   "lines": [
+    {
+     "n": 1,
+     "text": "One summer evening (led by her) I found",
+     "scan": {
+      "syl": [
+       "One",
+       "sum",
+       "~mer",
+       "eve",
+       "~ning",
+       "(led",
+       "by",
+       "her)",
+       "I",
+       "found"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 2,
+     "text": "A little boat tied to a willow tree",
+     "scan": {
+      "syl": [
+       "A",
+       "lit",
+       "~tle",
+       "boat",
+       "tied",
+       "to",
+       "a",
+       "wil",
+       "~low",
+       "tree"
+      ],
+      "stress": "-/|-/|/-|-/|-/"
+     }
+    },
+    {
+     "n": 3,
+     "text": "Within a rocky cove, its usual home.",
+     "scan": {
+      "syl": [
+       "With",
+       "~in",
+       "a",
+       "rock",
+       "~y",
+       "cove,",
+       "its",
+       "u",
+       "~sual",
+       "home."
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 4,
+     "text": "Straight I unloosed her chain, and stepping in",
+     "scan": {
+      "syl": [
+       "Straight",
+       "I",
+       "un",
+       "~loosed",
+       "her",
+       "chain,",
+       "and",
+       "step",
+       "~ping",
+       "in"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 5,
+     "text": "Pushed from the shore. It was an act of stealth",
+     "scan": {
+      "syl": [
+       "Pushed",
+       "from",
+       "the",
+       "shore.",
+       "It",
+       "was",
+       "an",
+       "act",
+       "of",
+       "stealth"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 6,
+     "text": "And troubled pleasure, nor without the voice",
+     "scan": {
+      "syl": [
+       "And",
+       "trou",
+       "~bled",
+       "plea",
+       "~sure,",
+       "nor",
+       "with",
+       "~out",
+       "the",
+       "voice"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 7,
+     "text": "Of mountain-echoes did my boat move on;",
+     "scan": {
+      "syl": [
+       "Of",
+       "moun",
+       "~tain-",
+       "~ech",
+       "~oes",
+       "did",
+       "my",
+       "boat",
+       "move",
+       "on;"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 8,
+     "text": "Leaving behind her still, on either side,",
+     "scan": {
+      "syl": [
+       "Leav",
+       "~ing",
+       "be",
+       "~hind",
+       "her",
+       "still,",
+       "on",
+       "ei",
+       "~ther",
+       "side,"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 9,
+     "text": "Small circles glittering idly in the moon,",
+     "scan": {
+      "syl": [
+       "Small",
+       "cir",
+       "~cles",
+       "glit",
+       "~ter",
+       "~ing",
+       "i",
+       "~dly",
+       "in",
+       "the",
+       "moon,"
+      ],
+      "stress": "-/|-/|--/|-/|-/"
+     }
+    },
+    {
+     "n": 10,
+     "text": "Until they melted all into one track",
+     "scan": {
+      "syl": [
+       "Un",
+       "~til",
+       "they",
+       "melt",
+       "~ed",
+       "all",
+       "in",
+       "~to",
+       "one",
+       "track"
+      ],
+      "stress": "-/|-/|-/|/-|-/"
+     }
+    },
+    {
+     "n": 11,
+     "text": "Of sparkling light. But now, like one who rows,",
+     "scan": {
+      "syl": [
+       "Of",
+       "spark",
+       "~ling",
+       "light.",
+       "But",
+       "now,",
+       "like",
+       "one",
+       "who",
+       "rows,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 12,
+     "text": "Proud of his skill, to reach a chosen point",
+     "scan": {
+      "syl": [
+       "Proud",
+       "of",
+       "his",
+       "skill,",
+       "to",
+       "reach",
+       "a",
+       "cho",
+       "~sen",
+       "point"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 13,
+     "text": "With an unswerving line, I fixed my view",
+     "scan": {
+      "syl": [
+       "With",
+       "an",
+       "un",
+       "~swerv",
+       "~ing",
+       "line,",
+       "I",
+       "fixed",
+       "my",
+       "view"
+      ],
+      "stress": "--|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 14,
+     "text": "Upon the summit of a craggy ridge,",
+     "scan": {
+      "syl": [
+       "U",
+       "~pon",
+       "the",
+       "sum",
+       "~mit",
+       "of",
+       "a",
+       "crag",
+       "~gy",
+       "ridge,"
+      ],
+      "stress": "-/|-/|--|-/|-/"
+     }
+    },
+    {
+     "n": 15,
+     "text": "The horizon’s utmost boundary; far above",
+     "scan": {
+      "syl": [
+       "The",
+       "ho",
+       "~ri",
+       "~zon’s",
+       "ut",
+       "~most",
+       "bound",
+       "~a",
+       "~ry;",
+       "far",
+       "a",
+       "~bove"
+      ],
+      "stress": "--/|-/|-/|--/|-/"
+     }
+    },
+    {
+     "n": 16,
+     "text": "Was nothing but the stars and the grey sky.",
+     "scan": {
+      "syl": [
+       "Was",
+       "noth",
+       "~ing",
+       "but",
+       "the",
+       "stars",
+       "and",
+       "the",
+       "grey",
+       "sky."
+      ],
+      "stress": "-/|-/|-/|--|//"
+     }
+    },
+    {
+     "n": 17,
+     "text": "She was an elfin pinnace; lustily",
+     "scan": {
+      "syl": [
+       "She",
+       "was",
+       "an",
+       "el",
+       "~fin",
+       "pin",
+       "~nace;",
+       "lust",
+       "~i",
+       "~ly"
+      ],
+      "stress": "/-|-/|-/|-/|--"
+     }
+    },
+    {
+     "n": 18,
+     "text": "I dipped my oars into the silent lake,",
+     "scan": {
+      "syl": [
+       "I",
+       "dipped",
+       "my",
+       "oars",
+       "in",
+       "~to",
+       "the",
+       "si",
+       "~lent",
+       "lake,"
+      ],
+      "stress": "-/|-/|/-|-/|-/"
+     }
+    },
+    {
+     "n": 19,
+     "text": "And, as I rose upon the stroke, my boat",
+     "scan": {
+      "syl": [
+       "And,",
+       "as",
+       "I",
+       "rose",
+       "u",
+       "~pon",
+       "the",
+       "stroke,",
+       "my",
+       "boat"
+      ],
+      "stress": "--|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 20,
+     "text": "Went heaving through the water like a swan;",
+     "scan": {
+      "syl": [
+       "Went",
+       "heav",
+       "~ing",
+       "through",
+       "the",
+       "wa",
+       "~ter",
+       "like",
+       "a",
+       "swan;"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    }
+   ]
+  },
+  {
+   "label": "II",
+   "summary": "Terror: a huge black peak seems to rise up behind the ridge and stride after him, and he turns back.",
+   "rhythm": "Line 21 starts on a stress (WHEN, from) and line 22 is overloaded: 11 syllables and a spondee, “peak, black”. Then line 24 (“I struck and struck again”) and line 28 (“measured motion”) are perfectly regular: his panicking oar strokes, and the mountain’s steady stride.",
+   "lines": [
+    {
+     "n": 21,
+     "text": "When, from behind that craggy steep till then",
+     "scan": {
+      "syl": [
+       "When,",
+       "from",
+       "be",
+       "~hind",
+       "that",
+       "crag",
+       "~gy",
+       "steep",
+       "till",
+       "then"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 22,
+     "text": "The horizon’s bound, a huge peak, black and huge,",
+     "scan": {
+      "syl": [
+       "The",
+       "ho",
+       "~ri",
+       "~zon’s",
+       "bound,",
+       "a",
+       "huge",
+       "peak,",
+       "black",
+       "and",
+       "huge,"
+      ],
+      "stress": "--/|-/|-/|//|-/"
+     }
+    },
+    {
+     "n": 23,
+     "text": "As if with voluntary power instinct,",
+     "scan": {
+      "syl": [
+       "As",
+       "if",
+       "with",
+       "vol",
+       "~un",
+       "~ta",
+       "~ry",
+       "pow",
+       "~er",
+       "in",
+       "~stinct,"
+      ],
+      "stress": "-/|-/|-/|-/|--/"
+     }
+    },
+    {
+     "n": 24,
+     "text": "Upreared its head. I struck and struck again,",
+     "scan": {
+      "syl": [
+       "Up",
+       "~reared",
+       "its",
+       "head.",
+       "I",
+       "struck",
+       "and",
+       "struck",
+       "a",
+       "~gain,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 25,
+     "text": "And growing still in stature the grim shape",
+     "scan": {
+      "syl": [
+       "And",
+       "grow",
+       "~ing",
+       "still",
+       "in",
+       "stat",
+       "~ure",
+       "the",
+       "grim",
+       "shape"
+      ],
+      "stress": "-/|-/|-/|--|//"
+     }
+    },
+    {
+     "n": 26,
+     "text": "Towered up between me and the stars, and still,",
+     "scan": {
+      "syl": [
+       "Tow",
+       "~ered",
+       "up",
+       "be",
+       "~tween",
+       "me",
+       "and",
+       "the",
+       "stars,",
+       "and",
+       "still,"
+      ],
+      "stress": "/-|--/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 27,
+     "text": "For so it seemed, with purpose of its own",
+     "scan": {
+      "syl": [
+       "For",
+       "so",
+       "it",
+       "seemed,",
+       "with",
+       "pur",
+       "~pose",
+       "of",
+       "its",
+       "own"
+      ],
+      "stress": "-/|-/|-/|--|-/"
+     }
+    },
+    {
+     "n": 28,
+     "text": "And measured motion like a living thing,",
+     "scan": {
+      "syl": [
+       "And",
+       "meas",
+       "~ured",
+       "mo",
+       "~tion",
+       "like",
+       "a",
+       "liv",
+       "~ing",
+       "thing,"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 29,
+     "text": "Strode after me. With trembling oars I turned,",
+     "scan": {
+      "syl": [
+       "Strode",
+       "af",
+       "~ter",
+       "me.",
+       "With",
+       "trem",
+       "~bling",
+       "oars",
+       "I",
+       "turned,"
+      ],
+      "stress": "//|-/|-/|-/|-/"
+     }
+    }
+   ]
+  },
+  {
+   "label": "III",
+   "summary": "Aftermath: he returns the boat in a serious mood, and for days dark, huge “forms” haunt his thoughts and dreams.",
+   "rhythm": "Heavy pauses break the lines (grave / And serious mood; o’er my thoughts / There hung…). Negatives and spondees (“green fields”, “not live”) slow everything down. The last line is calm and perfectly regular: the surface is controlled, but the dreams are not.",
+   "lines": [
+    {
+     "n": 30,
+     "text": "And through the silent water stole my way",
+     "scan": {
+      "syl": [
+       "And",
+       "through",
+       "the",
+       "si",
+       "~lent",
+       "wa",
+       "~ter",
+       "stole",
+       "my",
+       "way"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 31,
+     "text": "Back to the covert of the willow tree;",
+     "scan": {
+      "syl": [
+       "Back",
+       "to",
+       "the",
+       "cov",
+       "~ert",
+       "of",
+       "the",
+       "wil",
+       "~low",
+       "tree;"
+      ],
+      "stress": "/-|-/|--|-/|-/"
+     }
+    },
+    {
+     "n": 32,
+     "text": "There in her mooring-place I left my bark,—",
+     "scan": {
+      "syl": [
+       "There",
+       "in",
+       "her",
+       "moor",
+       "~ing-",
+       "~place",
+       "I",
+       "left",
+       "my",
+       "bark,—"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 33,
+     "text": "And through the meadows homeward went, in grave",
+     "scan": {
+      "syl": [
+       "And",
+       "through",
+       "the",
+       "mea",
+       "~dows",
+       "home",
+       "~ward",
+       "went,",
+       "in",
+       "grave"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 34,
+     "text": "And serious mood; but after I had seen",
+     "scan": {
+      "syl": [
+       "And",
+       "se",
+       "~rious",
+       "mood;",
+       "but",
+       "af",
+       "~ter",
+       "I",
+       "had",
+       "seen"
+      ],
+      "stress": "-/|-/|-/|--|-/"
+     }
+    },
+    {
+     "n": 35,
+     "text": "That spectacle, for many days, my brain",
+     "scan": {
+      "syl": [
+       "That",
+       "spec",
+       "~ta",
+       "~cle,",
+       "for",
+       "man",
+       "~y",
+       "days,",
+       "my",
+       "brain"
+      ],
+      "stress": "-/|--|-/|-/|-/"
+     }
+    },
+    {
+     "n": 36,
+     "text": "Worked with a dim and undetermined sense",
+     "scan": {
+      "syl": [
+       "Worked",
+       "with",
+       "a",
+       "dim",
+       "and",
+       "un",
+       "~de",
+       "~ter",
+       "~mined",
+       "sense"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 37,
+     "text": "Of unknown modes of being; o’er my thoughts",
+     "scan": {
+      "syl": [
+       "Of",
+       "un",
+       "~known",
+       "modes",
+       "of",
+       "be",
+       "~ing;",
+       "o’er",
+       "my",
+       "thoughts"
+      ],
+      "stress": "--|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 38,
+     "text": "There hung a darkness, call it solitude",
+     "scan": {
+      "syl": [
+       "There",
+       "hung",
+       "a",
+       "dark",
+       "~ness,",
+       "call",
+       "it",
+       "sol",
+       "~i",
+       "~tude"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 39,
+     "text": "Or blank desertion. No familiar shapes",
+     "scan": {
+      "syl": [
+       "Or",
+       "blank",
+       "de",
+       "~ser",
+       "~tion.",
+       "No",
+       "fa",
+       "~mil",
+       "~iar",
+       "shapes"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 40,
+     "text": "Remained, no pleasant images of trees,",
+     "scan": {
+      "syl": [
+       "Re",
+       "~mained,",
+       "no",
+       "pleas",
+       "~ant",
+       "im",
+       "~a",
+       "~ges",
+       "of",
+       "trees,"
+      ],
+      "stress": "-/|-/|-/|--|-/"
+     }
+    },
+    {
+     "n": 41,
+     "text": "Of sea or sky, no colours of green fields;",
+     "scan": {
+      "syl": [
+       "Of",
+       "sea",
+       "or",
+       "sky,",
+       "no",
+       "col",
+       "~ours",
+       "of",
+       "green",
+       "fields;"
+      ],
+      "stress": "-/|-/|-/|--|//"
+     }
+    },
+    {
+     "n": 42,
+     "text": "But huge and mighty forms, that do not live",
+     "scan": {
+      "syl": [
+       "But",
+       "huge",
+       "and",
+       "migh",
+       "~ty",
+       "forms,",
+       "that",
+       "do",
+       "not",
+       "live"
+      ],
+      "stress": "-/|-/|-/|--|//"
+     }
+    },
+    {
+     "n": 43,
+     "text": "Like living men, moved slowly through the mind",
+     "scan": {
+      "syl": [
+       "Like",
+       "liv",
+       "~ing",
+       "men,",
+       "moved",
+       "slow",
+       "~ly",
+       "through",
+       "the",
+       "mind"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 44,
+     "text": "By day, and were a trouble to my dreams.",
+     "scan": {
+      "syl": [
+       "By",
+       "day,",
+       "and",
+       "were",
+       "a",
+       "trou",
+       "~ble",
+       "to",
+       "my",
+       "dreams."
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1",
+   "line": 1,
+   "phrase": "One summer evening",
+   "occurrence": 1,
+   "cat": "mind",
+   "second": false,
+   "tech": "Anecdotal opening · retrospective voice",
+   "body": "It begins like a story or a fond memory (“One…”). The adult Wordsworth is looking back at his childhood self. A calm, idyllic, nostalgic start, so the fear later hits harder.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n2",
+   "line": 1,
+   "phrase": "(led by her)",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Parenthesis · personification",
+   "body": "“her” = **Nature** (named in the lines just before the extract). Nature is a mother or guide who leads him to the boat. Is she tempting him, or setting up a lesson? The brackets make it a quiet aside, as if Nature’s hand is hidden.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n3",
+   "line": 2,
+   "phrase": "A little boat tied to a willow tree",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Diminutive adjective · gentle, safe imagery",
+   "body": "“little” = harmless and childlike. A willow, a sheltering cove and a “usual home” make a safe, domestic scene. Nature feels like home, nothing threatening yet.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 3,
+     "phrase": "its usual home."
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "line": 4,
+   "phrase": "unloosed her chain,",
+   "occurrence": 1,
+   "cat": "self",
+   "second": false,
+   "tech": "Verb choice · breaking a bond",
+   "body": "“Straight” = at once, without hesitating. Unlocking the boat (“her”, like Nature) is his first act of taking control. Breaking the chain is also breaking a rule.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n5",
+   "line": 5,
+   "phrase": "act of stealth",
+   "occurrence": 1,
+   "cat": "self",
+   "second": false,
+   "tech": "Confession · guilt",
+   "body": "He admits the boat is stolen: “stealth” = secret, sly. He knows it is wrong from the start, so when the mountain appears it feels like **punishment** from his own conscience.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n6",
+   "line": 6,
+   "phrase": "troubled pleasure,",
+   "occurrence": 1,
+   "cat": "mind",
+   "second": false,
+   "tech": "Oxymoron",
+   "body": "Two clashing feelings at once: the thrill of breaking the rules and the guilt of doing it. “troubled” plants the unease that returns at the very end (“a trouble to my dreams”, line 44): the pleasure will go, the trouble will stay.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n7",
+   "line": 6,
+   "phrase": "nor without the voice",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Personification · auditory imagery · double negative",
+   "body": "“nor without” = with. The mountains have a “voice”: the echoes of his oars sound as if Nature is answering, or watching. A first hint that the landscape is alive.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 7,
+     "phrase": "Of mountain-echoes"
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "line": 9,
+   "phrase": "Small circles glittering idly in the moon,",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Visual imagery · the beautiful",
+   "body": "Gentle, pretty images: ripples sparkling in moonlight. “idly” = lazily, without purpose. Nature at its calmest: what the Romantics called **the beautiful**, before **the sublime** arrives.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n9",
+   "line": 9,
+   "phrase": "glittering idly",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Extra unstressed syllables",
+   "body": "The line has 11 syllables: GLIT-ter-ing I-dly packs in quick, light, unstressed beats, so the rhythm ripples and sparkles like the water.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n10",
+   "line": 10,
+   "phrase": "melted all into one track",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Metaphor · light imagery",
+   "body": "The ripples merge into a single path of light: magical, almost dreamlike. “one track” also suggests his single-minded route across the lake.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 11,
+     "phrase": "Of sparkling light."
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "line": 12,
+   "phrase": "Proud of his skill,",
+   "occurrence": 1,
+   "cat": "self",
+   "second": false,
+   "tech": "Simile · pride (hubris) · trochaic opening",
+   "body": "“But now” he imagines himself from the outside, like an expert rower showing off. PROUD of starts on a stress: a swagger. He thinks he has **mastered nature**, and pride always comes before a fall (as in *Ozymandias*).",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 11,
+     "phrase": "like one who rows,"
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "line": 13,
+   "phrase": "unswerving line,",
+   "occurrence": 1,
+   "cat": "self",
+   "second": false,
+   "tech": "Adjective · control · double meaning",
+   "body": "“unswerving” = perfectly straight, never changing course. He is in total control, eyes “fixed” on his target. The steady line of the boat matches the steady line of verse.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n13",
+   "line": 15,
+   "phrase": "utmost boundary;",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Harsh adjective · limits · foreshadowing",
+   "body": "“craggy” = rough, jagged, with hard “c” and “g” sounds breaking into the soft scene. He thinks the ridge is the furthest limit of the world (“utmost boundary”). It is only the limit of what he can see, and something bigger is hiding behind it.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 14,
+     "phrase": "craggy ridge,"
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "line": 17,
+   "phrase": "elfin pinnace;",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Metaphor · fairy-tale lexis",
+   "body": "“elfin” = magical, small, fairy-like; a “pinnace” = a small boat that serves a larger ship. A child’s imagination turns a rowing boat into an enchanted vessel: playful fantasy and adventure.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n15",
+   "line": 17,
+   "phrase": "lustily",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Adverb · enjambment",
+   "body": "“lustily” = with energy and gusto (with a hint of desire). The line ends on its weak, falling syllables and runs straight on to “I dipped”: the enjambment pushes forward like a strong oar stroke.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n16",
+   "line": 18,
+   "phrase": "silent lake,",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Silence",
+   "body": "The only sounds are his own oars and their echoes. The lake is “silent” here and again on the way back (line 30): calm now, but later it feels like Nature holding its breath and watching.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n17",
+   "line": 19,
+   "phrase": "as I rose upon the stroke,",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Regular iambic rhythm",
+   "body": "i ROSE | u-PON | the STROKE | my BOAT: even da-DUM beats that match the pull and lift of the oars. The verse itself rows. He rises with each stroke, as his confidence rises.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n18",
+   "line": 20,
+   "phrase": "like a swan;",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Simile · natural imagery",
+   "body": "Swans are graceful, elegant and beautiful: he feels in harmony with nature, even part of it. But “heaving” hints at effort and strain beneath the grace.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n19",
+   "line": 21,
+   "phrase": "When,",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Volta · conjunction · caesura",
+   "body": "The turning point. “When,” and its comma stop the smooth rowing dead, and WHEN lands on a stress. The sentence that was about his skill suddenly becomes about the mountain: **confidence turns to fear**. “till then” marks the exact moment his view of the world changed.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n20",
+   "line": 22,
+   "phrase": "a huge peak, black and huge,",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Repetition (epanalepsis) · monosyllables · colour",
+   "body": "“huge” begins and ends the phrase, as if the boy can’t find a bigger word: he is **lost for words**. Blunt single syllables (huge, peak, black) feel heavy and stark. “black” = darkness, the unknown, threat. The peak blocks out the light.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n21",
+   "line": 22,
+   "phrase": "peak, black",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Spondee · overloaded line",
+   "body": "PEAK, BLACK = two stresses together, in an 11-syllable line. The line is too full, as if the mountain won’t fit inside it.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n22",
+   "line": 23,
+   "phrase": "voluntary power instinct,",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Personification · “As if” · Latinate lexis",
+   "body": "“voluntary” = acting by its own will; “instinct” = filled with (stressed in-STINCT). The mountain seems **alive and deliberate**. “As if” shows it is the boy’s perception: the adult knows it was a trick of perspective as the boat moved, but the child felt it as real.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n23",
+   "line": 24,
+   "phrase": "Upreared its head.",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Personification · animal imagery",
+   "body": "Like a beast rearing up to attack (a horse rears, a snake rears its head). The mountain becomes a predator, and the boy its prey.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n24",
+   "line": 24,
+   "phrase": "I struck and struck again,",
+   "occurrence": 1,
+   "cat": "self",
+   "second": false,
+   "tech": "Repetition · caesura · regular beat",
+   "body": "“struck” = he rows harder, frantically. The repetition shows panic. The full stop before it splits the line between the mountain’s action and his reaction, and the perfectly even beats sound like desperate oar strokes.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n25",
+   "line": 25,
+   "phrase": "the grim shape",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Vague noun · spondee",
+   "body": "It is no longer a “peak”, just a “shape”: he can’t say what it is, which makes it more frightening. GRIM SHAPE = two heavy stresses. “growing still in stature” = it keeps getting bigger, and “stature” is a word for a person’s height or importance.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n26",
+   "line": 26,
+   "phrase": "Towered up between me and the stars,",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Verb choice · symbolism",
+   "body": "The stars were his guide (“far above / Was nothing but the stars”, lines 15–16); now the mountain blocks them out. Nature cuts him off from light, heaven and direction. “Towered” = like a castle or fortress, dominating.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n27",
+   "line": 27,
+   "phrase": "For so it seemed,",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Parenthetical aside · retrospective voice",
+   "body": "The adult narrator steps in to admit it was an illusion. What matters is not what the mountain did, but what the boy **felt**: the real power is over the mind.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n28",
+   "line": 28,
+   "phrase": "measured motion like a living thing,",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Regular metre · alliteration · simile",
+   "body": "“measured motion”: slow, steady “m” sounds. And the line is perfectly regular iambic pentameter: the verse itself moves in “measured motion”, like a giant’s steady stride. “with purpose of its own” = it has a mind, and it is coming for him.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 27,
+     "phrase": "with purpose of its own"
+    }
+   ]
+  },
+  {
+   "id": "n29",
+   "line": 29,
+   "phrase": "Strode after me.",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Personification · spondee",
+   "body": "“Strode” = long, purposeful steps, like a giant chasing him. STRODE AF- = two heavy stresses. The mountain has not moved at all; the boy has. Nature’s power lies in how it makes him feel.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n30",
+   "line": 29,
+   "phrase": "With trembling oars I turned,",
+   "occurrence": 1,
+   "cat": "self",
+   "second": false,
+   "tech": "Transferred epithet · caesura · reversal",
+   "body": "Oars can’t tremble; his hands do. His fear is moved onto the object (**transferred epithet**). Compare “lustily / I dipped my oars”: the same oars, the opposite feeling. The full stop mid-line marks the turn back: pride has gone.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n31",
+   "line": 30,
+   "phrase": "stole my way",
+   "occurrence": 1,
+   "cat": "self",
+   "second": false,
+   "tech": "Verb choice · guilt",
+   "body": "“stole” echoes “stealth” (line 5): he stole the boat, now he steals away like a thief. Guilt has replaced pride.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n32",
+   "line": 31,
+   "phrase": "covert of the willow tree;",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Hiding place · cyclical structure",
+   "body": "“covert” = a thicket where hunted animals hide. He returns like a frightened creature to the willow of line 2 and leaves his “bark” (old word for boat). Back in the same place, but changed.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n33",
+   "line": 33,
+   "phrase": "in grave",
+   "occurrence": 1,
+   "cat": "mind",
+   "second": false,
+   "tech": "Enjambment · pun",
+   "body": "“grave” = serious, but also a burial place. The line break leaves the word hanging on its own: something in him (childish confidence, innocence) has died. The tone is now solemn.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 34,
+     "phrase": "And serious mood;"
+    }
+   ]
+  },
+  {
+   "id": "n34",
+   "line": 35,
+   "phrase": "for many days, my brain",
+   "occurrence": 1,
+   "cat": "mind",
+   "second": false,
+   "tech": "Time phrase · verb · lasting effect",
+   "body": "That “spectacle” (a dramatic show) lasts “many days”. “Worked” = his brain is labouring, struggling to process it: the verb runs on to the next line as the thought runs on. Nature’s lesson is in the mind, not the body.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 36,
+     "phrase": "Worked"
+    }
+   ]
+  },
+  {
+   "id": "n35",
+   "line": 36,
+   "phrase": "a dim and undetermined sense",
+   "occurrence": 1,
+   "cat": "mind",
+   "second": false,
+   "tech": "Vague adjectives · abstract nouns · the sublime",
+   "body": "“dim”, “undetermined”, “unknown”: the language goes vague because he can’t explain it. “modes of being” = other ways of existing, forces beyond human understanding. This is **the sublime**: awe mixed with terror. The vagueness is exact.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 37,
+     "phrase": "Of unknown modes of being;"
+    }
+   ]
+  },
+  {
+   "id": "n36",
+   "line": 37,
+   "phrase": "o’er my thoughts",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Metaphor · darkness",
+   "body": "Darkness hangs over his thoughts like a cloud or a shroud. The black peak is now **inside his mind**.",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 38,
+     "phrase": "There hung a darkness,"
+    }
+   ]
+  },
+  {
+   "id": "n37",
+   "line": 38,
+   "phrase": "call it solitude",
+   "occurrence": 1,
+   "cat": "mind",
+   "second": false,
+   "tech": "Self-correction · abstract nouns",
+   "body": "The adult narrator searches for the right word and can’t settle (“call it… Or…”). “blank desertion” = emptiness, abandonment: Nature, his friend and guide, seems to have left him.",
+   "key": false,
+   "side": "left",
+   "also": [
+    {
+     "line": 39,
+     "phrase": "Or blank desertion."
+    }
+   ]
+  },
+  {
+   "id": "n38",
+   "line": 39,
+   "phrase": "No familiar shapes",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Negation · listing · anaphora",
+   "body": "“No… no… no”: the repeated negatives wipe away the friendly, colourful nature he knew (trees, sea, sky, green fields). Beauty is replaced by blankness. “shapes” echoes “the grim shape” (line 25).",
+   "key": false,
+   "side": "right",
+   "also": [
+    {
+     "line": 40,
+     "phrase": "no pleasant images of trees,"
+    },
+    {
+     "line": 41,
+     "phrase": "no colours of green fields;"
+    }
+   ]
+  },
+  {
+   "id": "n39",
+   "line": 42,
+   "phrase": "huge and mighty forms, that do not live",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Paradox · repetition of “huge”",
+   "body": "“huge” returns from line 22: the peak now haunts his mind. The forms “do not live / Like living men”, yet they move: a **paradox**, something beyond the human. Nature has a power that is not human at all, and it has changed him.",
+   "key": true,
+   "side": "left",
+   "also": [
+    {
+     "line": 43,
+     "phrase": "Like living men,"
+    }
+   ]
+  },
+  {
+   "id": "n40",
+   "line": 43,
+   "phrase": "moved slowly through the mind",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Long vowels · slow pace",
+   "body": "Long vowel sounds (moved, slowly, through) drag the line out. The forms drift through his mind as the mountain “strode” after him: the chase on the lake has become a chase inside his head.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n41",
+   "line": 44,
+   "phrase": "a trouble to my dreams.",
+   "occurrence": 1,
+   "cat": "mind",
+   "second": false,
+   "tech": "Cyclical structure · unresolved ending",
+   "body": "“trouble” echoes “troubled pleasure” (line 6): the pleasure has gone, only the trouble is left. The extract ends unresolved, in his dreams, on a calm, regular line. Nature has changed him permanently: the kind of moment Wordsworth called a “spot of time”, one that shaped the poet.",
+   "key": false,
+   "side": "left"
+  }
+ ],
+ "sections": [
+  {
+   "kind": "table",
+   "title": "Before and after the peak",
+   "key": true,
+   "intro": "The tone shift at “When,” (line 21) is the heart of the extract. Tracking how each element changes gives you structure (AO2) marks.",
+   "columns": [
+    "Aspect",
+    "Before (lines 1–20)",
+    "After (lines 21–44)"
+   ],
+   "rows": [
+    [
+     "The boy’s feelings",
+     "“troubled pleasure”, “Proud of his skill”",
+     "“trembling oars”, “grave / And serious mood”"
+    ],
+    [
+     "Nature",
+     "“Small circles glittering”, “like a swan”",
+     "“a huge peak, black and huge”, “huge and mighty forms”"
+    ],
+    [
+     "Light and colour",
+     "moon, “sparkling light”, stars",
+     "black, “darkness”, “no colours of green fields”"
+    ],
+    [
+     "Movement",
+     "“lustily / I dipped my oars”",
+     "“stole my way / Back”"
+    ],
+    [
+     "Who acts (grammar)",
+     "“I found”, “I fixed my view”",
+     "“Upreared its head”, “Strode after me”"
+    ],
+    [
+     "Sound and rhythm",
+     "smooth, regular rowing beat",
+     "pauses, spondees, repetition (“struck and struck”)"
+    ]
+   ]
+  },
+  {
+   "kind": "chips",
+   "title": "Who is in control? (the grammatical subject)",
+   "cat": "syntax",
+   "chips": [
+    {
+     "text": "I found",
+     "sub": "l.1"
+    },
+    {
+     "text": "I unloosed",
+     "sub": "l.4"
+    },
+    {
+     "text": "I fixed my view",
+     "sub": "l.13"
+    },
+    {
+     "text": "a huge peak… Upreared",
+     "sub": "l.22–24"
+    },
+    {
+     "text": "the grim shape / Towered",
+     "sub": "l.25–26"
+    },
+    {
+     "text": "Strode after me",
+     "sub": "l.29"
+    },
+    {
+     "text": "my brain / Worked",
+     "sub": "l.35–36"
+    },
+    {
+     "text": "forms… moved",
+     "sub": "l.42–43"
+    }
+   ],
+   "after": "In the first movement “I” is the subject of almost every verb: the boy acts. From line 21 the mountain becomes the subject and the boy becomes the object (“after me”). By the end even his brain works on its own, and “forms” move through “the mind”: he has lost control to nature."
+  },
+  {
+   "kind": "chips",
+   "title": "From light to darkness",
+   "cat": "language",
+   "chips": [
+    {
+     "text": "glittering",
+     "sub": "l.9"
+    },
+    {
+     "text": "sparkling light",
+     "sub": "l.11"
+    },
+    {
+     "text": "the stars",
+     "sub": "l.16"
+    },
+    {
+     "text": "black",
+     "sub": "l.22"
+    },
+    {
+     "text": "between me and the stars",
+     "sub": "l.26"
+    },
+    {
+     "text": "a darkness",
+     "sub": "l.38"
+    },
+    {
+     "text": "no colours of green fields",
+     "sub": "l.41"
+    }
+   ],
+   "after": "Light and colour drain out of the extract. The moonlit lake and the guiding stars are blocked by a black peak, and by the end the darkness and colourlessness are inside his mind."
+  },
+  {
+   "kind": "techniques",
+   "title": "Every technique in the poem",
+   "rows": [
+    {
+     "group": "Metre & rhythm",
+     "tech": "Blank verse",
+     "what": "Unrhymed iambic pentameter",
+     "example": "Whole extract",
+     "effect": "Epic weight; natural, thinking voice"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Iamb",
+     "what": "A foot of one unstressed + one stressed syllable (– /)",
+     "example": "“I struck and struck again” (24)",
+     "effect": "Steady rowing; desperate strokes"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Trochaic inversion",
+     "what": "A trochee (/ –) in place of an iamb, often at the start of a line",
+     "example": "“Proud” (12), “When” (21)",
+     "effect": "Swagger; a sudden jolt"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Spondee",
+     "what": "Two stresses together (/ /)",
+     "example": "“peak, black” (22), “grim shape” (25)",
+     "effect": "Heavy, threatening weight"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Extra syllables",
+     "what": "More than 10 syllables in a line",
+     "example": "“glittering idly” (9), line 15",
+     "effect": "Rippling light; stretching to the horizon"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Perfectly regular line",
+     "what": "Five even iambs",
+     "example": "“And measured motion like a living thing” (28)",
+     "effect": "The verse moves like the striding mountain"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Enjambment",
+     "what": "A sentence running over a line break",
+     "example": "“lustily / I dipped” (17–18), “in grave / And serious” (33–34)",
+     "effect": "Forward motion; a word left hanging"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Caesura",
+     "what": "A pause mid-line",
+     "example": "“Upreared its head. I struck” (24), “Strode after me. With” (29)",
+     "effect": "Turning points; action and reaction"
+    },
+    {
+     "group": "Sound",
+     "tech": "Alliteration",
+     "what": "Repeated consonant sounds",
+     "example": "“measured motion” (28)",
+     "effect": "A slow, steady, deliberate stride"
+    },
+    {
+     "group": "Sound",
+     "tech": "Auditory imagery",
+     "what": "Description of sound",
+     "example": "“the voice / Of mountain-echoes” (6–7)",
+     "effect": "Nature seems to answer him"
+    },
+    {
+     "group": "Sound",
+     "tech": "Silence",
+     "what": "The absence of sound",
+     "example": "“silent lake” (18), “silent water” (30)",
+     "effect": "Calm, then watchful and eerie"
+    },
+    {
+     "group": "Sound",
+     "tech": "Monosyllables",
+     "what": "One-syllable words",
+     "example": "“a huge peak, black and huge” (22)",
+     "effect": "Blunt, heavy, stunned"
+    },
+    {
+     "group": "Sound",
+     "tech": "Long vowels",
+     "what": "Drawn-out vowel sounds",
+     "example": "“moved slowly through the mind” (43)",
+     "effect": "Slow, haunting drift"
+    },
+    {
+     "group": "Sound",
+     "tech": "Harsh consonants",
+     "what": "Hard c, g, k sounds",
+     "example": "“craggy ridge” (14), “craggy steep” (21)",
+     "effect": "Jagged threat in a soft scene"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Parenthesis",
+     "what": "Words in brackets",
+     "example": "“(led by her)” (1)",
+     "effect": "Nature’s hidden guidance"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Volta",
+     "what": "A turning point",
+     "example": "“When,” (21)",
+     "effect": "Confidence becomes fear"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Repetition",
+     "what": "Words used again",
+     "example": "“struck and struck” (24), “huge” ×3",
+     "effect": "Panic; overwhelming size"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Change of subject",
+     "what": "Who does the verbs",
+     "example": "“I found” (1) → “Strode after me” (29)",
+     "effect": "Control passes to nature"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Parenthetical aside",
+     "what": "A comment added mid-sentence",
+     "example": "“For so it seemed” (27)",
+     "effect": "The adult admits it was an illusion"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Self-correction",
+     "what": "Trying one word, then another",
+     "example": "“call it solitude / Or blank desertion” (38–39)",
+     "effect": "Struggling to name the feeling"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Negation / anaphora",
+     "what": "Repeated negatives at the start of phrases",
+     "example": "“No… no… no” (39–41)",
+     "effect": "Beauty wiped away"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Single verse paragraph",
+     "what": "No stanza breaks",
+     "example": "Whole extract",
+     "effect": "One continuous memory"
+    },
+    {
+     "group": "Syntax & structure",
+     "tech": "Cyclical structure",
+     "what": "Ending echoes the opening",
+     "example": "willow tree (2, 31); “troubled” (6) → “trouble” (44)",
+     "effect": "Same place, changed boy"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Personification",
+     "what": "Giving human or living qualities to a thing",
+     "example": "“Upreared its head”, “Strode after me” (24, 29)",
+     "effect": "The mountain as a pursuing creature"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Simile",
+     "what": "A comparison using “like” or “as”",
+     "example": "“like a swan” (20), “like a living thing” (28)",
+     "effect": "Grace, then menace"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Metaphor",
+     "what": "Saying one thing is another",
+     "example": "“elfin pinnace” (17), “There hung a darkness” (38)",
+     "effect": "Childish fantasy; darkness in the mind"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Oxymoron",
+     "what": "Two opposite ideas together",
+     "example": "“troubled pleasure” (6)",
+     "effect": "Thrill and guilt at once"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Transferred epithet",
+     "what": "A feeling given to an object",
+     "example": "“trembling oars” (29)",
+     "effect": "His fear shown through the oars"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Pun",
+     "what": "A word with two meanings",
+     "example": "“grave” (33)",
+     "effect": "Serious, and a burial: innocence dies"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Paradox",
+     "what": "A statement that seems to contradict itself",
+     "example": "“forms, that do not live / Like living men” (42–43)",
+     "effect": "A power beyond human understanding"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Visual imagery",
+     "what": "Description of what we see",
+     "example": "“Small circles glittering idly in the moon” (9)",
+     "effect": "The beautiful, before the sublime"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Colour imagery",
+     "what": "Words of colour and light",
+     "example": "“sparkling light” (11), “black” (22), “green fields” (41)",
+     "effect": "Light drains into darkness"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Archaic lexis",
+     "what": "Old-fashioned words",
+     "example": "pinnace, bark, o’er, covert",
+     "effect": "Elevated, epic register"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Latinate lexis",
+     "what": "Long words from Latin",
+     "example": "“voluntary power instinct” (23), “undetermined” (36)",
+     "effect": "The adult’s vocabulary for a child’s fear"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Abstract nouns",
+     "what": "Nouns for ideas or feelings",
+     "example": "solitude, desertion, being (37–39)",
+     "effect": "Feelings too big to picture"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Semantic field of size",
+     "what": "Related words",
+     "example": "huge, mighty, stature, Towered",
+     "effect": "Nature dwarfs the boy"
+    },
+    {
+     "group": "Form & voice",
+     "tech": "Extract",
+     "what": "A section of a longer work",
+     "example": "Book 1 of *The Prelude*",
+     "effect": "One memory in a life story"
+    },
+    {
+     "group": "Form & voice",
+     "tech": "Autobiographical poem",
+     "what": "A poem about the poet’s own life",
+     "example": "Whole extract",
+     "effect": "Real experience shaping the poet"
+    },
+    {
+     "group": "Form & voice",
+     "tech": "Retrospective first person",
+     "what": "An adult “I” looking back",
+     "example": "“For so it seemed” (27)",
+     "effect": "The child’s fear, the adult’s understanding"
+    },
+    {
+     "group": "Form & voice",
+     "tech": "Tone shift",
+     "what": "A change of mood",
+     "example": "Lines 1–20 → 21–29 → 30–44",
+     "effect": "Confidence → terror → troubled reflection"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Context (AO3)",
+   "paras": [
+    "**William Wordsworth (1770–1850)** was a leading **Romantic** poet, born in Cockermouth on the edge of the Lake District. His mother died when he was 7 and his father when he was 13. He went to school at Hawkshead, where he spent his free time roaming the fells and lakes.",
+    "***The Prelude*** is a long **autobiographical poem** about “the growth of a poet’s mind”. Begun in 1798–99 and finished in a 13-book version in 1805, it was revised for the rest of his life and published in **1850**, just after his death, in 14 books. This extract is from **Book 1**.",
+    "Earlier versions of the poem place the episode at **Patterdale, on Ullswater**, when Wordsworth was a schoolboy on holiday.",
+    "**Romanticism** reacted against the Industrial Revolution and the Enlightenment’s focus on reason. Romantics valued emotion, imagination, childhood and above all **nature**, as a teacher and a spiritual force. *Lyrical Ballads* (1798), written with Coleridge, launched the movement in England.",
+    "**The sublime:** Edmund Burke (1757) described the sublime as the awe and terror we feel at something vast and powerful, like mountains, storms or the sea. Shortly before this extract Wordsworth says he grew up “Fostered alike by beauty and by fear”: the extract shows both.",
+    "**“Spots of time”:** Wordsworth believed that certain vivid childhood moments stay in the memory and shape us for life. The lines just after this extract thank the “Wisdom and Spirit of the universe” for teaching him through experiences like this one."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Form and structure (AO2)",
+   "paras": [
+    "**An extract** from an epic-length **autobiographical poem**: one memory (the kind Wordsworth called “spots of time”) among many. Say so in your answer.",
+    "**Blank verse** (unrhymed iambic pentameter): the metre of epic (Milton’s *Paradise Lost*) and of serious thought, but also close to natural speech, like someone remembering aloud.",
+    "**One continuous verse paragraph** with no stanza breaks: the experience flows as a single memory. Frequent **enjambment** keeps the sentences moving like the boat.",
+    "**First-person, retrospective narrator:** the adult poet describes his childhood self. Adult vocabulary (“voluntary power instinct”, “undetermined sense”) explains what the boy could only feel.",
+    "**Three-part structure:** confidence and beauty (1–20), terror (21–29), troubled reflection (30–44). The volta is “When,” in line 21.",
+    "**Cyclical structure:** he leaves from and returns to the willow tree, and “troubled pleasure” (6) becomes “a trouble to my dreams” (44). He comes back to the same place, but changed. Caesuras mark the turning points: “Upreared its head. I struck…”, “Strode after me. With trembling oars I turned”."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Lexis: semantic fields",
+   "paras": [
+    "**Pride and skill:** Proud, skill, unswerving, lustily, chosen point.",
+    "**Beauty and light:** glittering, moon, sparkling light, stars, swan, elfin.",
+    "**Size and threat:** huge ×3, black, grim, stature, Towered, mighty.",
+    "**Life and will (personification):** voluntary, purpose of its own, living thing, Upreared its head, Strode.",
+    "**Mind and uncertainty:** dim, undetermined, unknown, darkness, solitude, blank, trouble.",
+    "**Guilt and secrecy:** stealth, troubled, stole, covert. **Register:** elevated and archaic (pinnace, bark, o’er, instinct), but plain monosyllables at the most dramatic moments (“I struck and struck again”)."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Themes",
+   "paras": [
+    "**The power of nature:** “a huge peak, black and huge”.",
+    "**Pride and humility:** “Proud of his skill” → “With trembling oars I turned”.",
+    "**Fear and the sublime:** “unknown modes of being”.",
+    "**Guilt and conscience:** “an act of stealth / And troubled pleasure”.",
+    "**Memory and the mind:** “huge and mighty forms… moved slowly through the mind”.",
+    "**Growing up and loss of innocence:** a child’s fantasy (“elfin pinnace”) gives way to a darker, more adult awareness (“grave / And serious mood”)."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Compare with",
+   "paras": [
+    "**Storm on the Island** (Heaney): nature’s overwhelming power and human fear. Heaney’s islanders are prepared but still afraid of an invisible force (“a huge nothing”); Wordsworth’s boy is unprepared and terrified by something huge and visible.",
+    "**Ozymandias** (Shelley): human pride humbled by nature. Both Romantic poems show something vast and lasting (the mountain, the desert) dwarfing a proud human.",
+    "**Exposure** (Owen): nature as a powerful, hostile force. Owen’s nature kills soldiers; Wordsworth’s teaches a boy a lesson.",
+    "**Kamikaze** (Garland): a journey across water that is turned back. The pilot turns back after seeing nature’s beauty; the boy turns back in fear of nature’s power.",
+    "**Bayonet Charge** (Hughes): a sudden moment that shatters someone’s confidence. Both protagonists are overwhelmed and act in panic, and both poems shift from certainty to terror.",
+    "**Remains** (Armitage) / **The Émigrée** (Rumens): memories that live on in the mind. Like the “forms” that trouble the boy’s dreams, Armitage’s soldier cannot get the memory out of his head."
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quotes to memorise",
+   "key": false,
+   "columns": [
+    "Quote",
+    "Technique",
+    "What to say about it"
+   ],
+   "rows": [
+    [
+     "“(led by her)”",
+     "Personification, parenthesis",
+     "Nature guides and teaches him."
+    ],
+    [
+     "“an act of stealth / And troubled pleasure”",
+     "Oxymoron, enjambment",
+     "Guilt is there from the start."
+    ],
+    [
+     "“Proud of his skill”",
+     "Pride (hubris), simile",
+     "Overconfidence before the fall."
+    ],
+    [
+     "“a huge peak, black and huge”",
+     "Repetition, monosyllables, spondee",
+     "Lost for words; overwhelming size and darkness."
+    ],
+    [
+     "“As if with voluntary power instinct, / Upreared its head”",
+     "Personification, animal imagery",
+     "Nature seems alive, deliberate and threatening."
+    ],
+    [
+     "“Strode after me. With trembling oars I turned”",
+     "Personification, caesura, transferred epithet",
+     "Pride becomes fear; the turning point."
+    ],
+    [
+     "“in grave / And serious mood”",
+     "Enjambment, pun",
+     "Childish confidence has died."
+    ],
+    [
+     "“unknown modes of being”",
+     "Abstract, vague lexis",
+     "The sublime: forces beyond human understanding."
+    ],
+    [
+     "“huge and mighty forms, that do not live / Like living men”",
+     "Paradox, repetition",
+     "Nature’s power now haunts his mind."
+    ]
+   ]
+  }
+ ],
+ "thesis": "Wordsworth presents nature as a power far greater than human pride: the boy who rows “Proud of his skill” is humbled by a peak that seems to have “voluntary power”, and the shift from confident blank verse to the vague, haunted language of “unknown modes of being” shows that nature’s real power is over the mind."
+}

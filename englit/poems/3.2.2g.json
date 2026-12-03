@@ -1,0 +1,834 @@
+{
+ "code": "3.2.2g",
+ "title": "Storm on the Island",
+ "poet": "Seamus Heaney",
+ "eyebrow": "AQA Power and Conflict · Poem 7 of 15",
+ "context": "published 1966 in Death of a Naturalist, his first collection",
+ "publicDomain": false,
+ "categories": [
+  {
+   "id": "language",
+   "label": "Language & imagery",
+   "hue": "yellow"
+  },
+  {
+   "id": "politics",
+   "label": "Conflict & politics (AO3)",
+   "hue": "pink"
+  },
+  {
+   "id": "voice",
+   "label": "Voice & confidence",
+   "hue": "green"
+  },
+  {
+   "id": "nature",
+   "label": "Nature’s power",
+   "hue": "blue"
+  },
+  {
+   "id": "war",
+   "label": "War imagery",
+   "hue": "orange"
+  },
+  {
+   "id": "syntax",
+   "label": "Syntax & structure",
+   "hue": "purple"
+  },
+  {
+   "id": "meter",
+   "label": "Metre, sound & rhythm",
+   "hue": "lilac"
+  }
+ ],
+ "meter": {
+  "name": "Blank verse (unrhymed iambic pentameter)",
+  "explain": "About ten syllables and five **iambs** a line (da-DUM ×5), with **no rhyme**: the natural rhythm of English speech, so the poem sounds like someone talking. Line 1 is perfectly regular, like the speaker’s confidence; from line 14 short sentences and **caesuras** break the pattern as the storm hits.",
+  "feet": [
+   {
+    "name": "Iamb",
+    "marks": "– /",
+    "say": "da-DUM"
+   },
+   {
+    "name": "Spondee",
+    "marks": "/ /",
+    "say": "DUM-DUM"
+   },
+   {
+    "name": "Trochee",
+    "marks": "/ –",
+    "say": "DUM-da"
+   }
+  ],
+  "example": {
+   "stress": "-/|-/",
+   "syl": [
+    "We",
+    "are",
+    "pre",
+    "~pared"
+   ]
+  }
+ },
+ "stanzas": [
+  {
+   "label": "I",
+   "summary": "An islander calmly explains how his community is ready for storms; when the storm hits, the confidence gives way and he admits they fear something invisible.",
+   "rhythm": "One unbroken block of blank verse. Lines 1–13 unwind in long, easy sentences that run across the line ends, like relaxed talk. From the volta (14) the sentences shorten and are cut off mid-line (14, 16, 17, 19): the storm breaks the speaking voice apart.",
+   "lines": [
+    {
+     "n": 1
+    },
+    {
+     "n": 2
+    },
+    {
+     "n": 3
+    },
+    {
+     "n": 4
+    },
+    {
+     "n": 5
+    },
+    {
+     "n": 6
+    },
+    {
+     "n": 7
+    },
+    {
+     "n": 8
+    },
+    {
+     "n": 9
+    },
+    {
+     "n": 10
+    },
+    {
+     "n": 11
+    },
+    {
+     "n": 12
+    },
+    {
+     "n": 13
+    },
+    {
+     "n": 14
+    },
+    {
+     "n": 15
+    },
+    {
+     "n": 16
+    },
+    {
+     "n": 17
+    },
+    {
+     "n": 18
+    },
+    {
+     "n": 19
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1",
+   "line": 1,
+   "phrase": "We are prepared",
+   "occurrence": 1,
+   "cat": "voice",
+   "second": false,
+   "tech": "Collective pronoun · declarative · colon",
+   "body": "A short, confident statement in the present tense. “We” speaks for the **whole community**, and the colon introduces the evidence like the start of an argument. The poem will end by admitting fear: this certainty is set up to be broken.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n2",
+   "line": 1,
+   "phrase": "We are prepared",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Blank verse · regular iambic pentameter",
+   "body": "Line 1 is a **perfectly regular** pentameter (we ARE pre-PARED …): steady and measured, like the speaker’s confidence. The metre even stresses “are”, as if insisting. Later lines are broken up by caesuras as the storm arrives.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n3",
+   "line": 1,
+   "phrase": "squat",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Adjective · monosyllable · plosive",
+   "body": "Low, heavy, solid: houses built to **hug the ground**. Not beautiful, but practical. The blunt sound makes them seem immovable.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n4",
+   "line": 3,
+   "phrase": "wizened earth",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Personification · adjective",
+   "body": "wizened = shrivelled and wrinkled with age, like an old face. The land is **barren**: it grows no hay, so there is no harvest for a storm to ruin. Their poverty is their protection.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n5",
+   "line": 3,
+   "phrase": "troubled",
+   "occurrence": 1,
+   "cat": "politics",
+   "second": false,
+   "tech": "Possible pun · the Troubles",
+   "body": "On the surface: the poor soil never gave them the worry of a crop. But in Ireland **the Troubles** already named the violence of 1919–23, and became the name of the conflict that broke out in 1968–69. Readers now hear a political storm underneath.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n6",
+   "line": 7,
+   "phrase": "Blast",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Enjambment · plosive · caesura",
+   "body": "Line 6 runs on, so the reader is pushed over the line break into this **plosive** word, which hits like a gust. The colon straight after stops it dead.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n7",
+   "line": 7,
+   "phrase": "you know",
+   "occurrence": 1,
+   "cat": "voice",
+   "second": false,
+   "tech": "Colloquial aside · direct address",
+   "body": "The speaker **chats to a “you”**, like a local reassuring a visitor (there is another aside in line 4). The casual, spoken register makes us trust him, so we feel his confidence crack from the inside later.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n8",
+   "line": 8,
+   "phrase": "tragic chorus",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Metaphor · allusion to Greek tragedy · personification",
+   "body": "In Greek tragedy the **chorus** comments on the disaster as it unfolds. Trees in a storm would wail like one, giving you something to listen to instead of your fear. The storm becomes a tragedy, with the islanders as its audience.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n9",
+   "line": 10,
+   "phrase": "pummels",
+   "occurrence": 1,
+   "cat": "war",
+   "second": false,
+   "tech": "Violent verb · boxing imagery",
+   "body": "To pummel = to **punch again and again**. The storm is a fighter landing repeated blows on the house. The thudding “p” and “m” sounds hit too. It is the first of many attack verbs.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n10",
+   "line": 12,
+   "phrase": "company",
+   "occurrence": 1,
+   "cat": "nature",
+   "second": false,
+   "tech": "Repetition · personification · irony",
+   "body": "The same word was used for the trees in line 6, and line 11 has just admitted the island has no shelter at all. Now the sea seems a **friendly companion**. Heaney sets the idea up only so that it can be reversed two lines later.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n11",
+   "line": 13,
+   "phrase": "Exploding comfortably",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Oxymoron",
+   "body": "Explosions are violent; “comfortably” is cosy. Watched from a safe distance, waves bursting against the shore are a **spectacle**. The contradiction warns that the comfort will not last: the turn of the poem in two words.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n12",
+   "line": 13,
+   "phrase": "Exploding comfortably",
+   "occurrence": 1,
+   "cat": "war",
+   "second": true,
+   "tech": "Military lexis · start of the extended metaphor",
+   "body": "“Exploding” is the first **bomb-word** in the poem. From here on the storm is described as an air raid: the sea and wind become weapons.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n13",
+   "line": 14,
+   "phrase": "But no",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Volta · conjunction · negative · colon",
+   "body": "The **turning point**. “But no” flatly contradicts the comfortable idea just offered to the reader. The colon pauses before the attack begins, and confidence starts to fall apart.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n14",
+   "line": 14,
+   "phrase": "But no",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Enjambment · broken rhythm",
+   "body": "From here the sentences get **shorter and choppier**: full stops land mid-line (16, 17) while enjambment (14 into 15, 15 into 16, 16 into 17) hurls each clause into the next line like spray. The calm pentameter of line 1 breaks up as the storm breaks through.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n15",
+   "line": 15,
+   "phrase": "tame cat",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Simile · domestic imagery",
+   "body": "The sea spits at the windows like a **pet cat**: familiar, even friendly. A tame animal turning on you is more shocking than a wild one, because you trusted it.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n16",
+   "line": 16,
+   "phrase": "Turned savage",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Enjambment · verb of transformation",
+   "body": "The line break holds us on “tame cat”, then the next line **flips it**. The enjambment acts out the sudden change: nature cannot be tamed. (Compare the Duke’s bronze of Neptune taming a sea-horse in *My Last Duchess*.)",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n17",
+   "line": 16,
+   "phrase": "sit tight",
+   "occurrence": 1,
+   "cat": "voice",
+   "second": false,
+   "tech": "Colloquial idiom · monosyllables · passivity",
+   "body": "The islanders’ only defence is to **wait**. Like troops under bombardment they cannot fire back. The casual phrase hides how helpless they are.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n18",
+   "line": 17,
+   "phrase": "strafes",
+   "occurrence": 1,
+   "cat": "war",
+   "second": false,
+   "tech": "Military verb · invisible attacker",
+   "body": "To strafe = to attack with **machine-gun fire from low-flying aircraft** (soldiers’ slang from the First World War, from German *strafen*, to punish). The wind is an air force. The adverb that follows makes the attacker invisible: you cannot shoot back at what you cannot see.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n19",
+   "line": 17,
+   "phrase": "salvo",
+   "occurrence": 1,
+   "cat": "war",
+   "second": false,
+   "tech": "Metaphor · military lexis",
+   "body": "A salvo is **many guns fired at once**. Empty space itself becomes the weapon: the attack comes from everywhere and from nothing.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n20",
+   "line": 17,
+   "phrase": "salvo",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Sibilance · caesura · short sentence",
+   "body": "A full stop mid-line leaves a blunt **four-word sentence**. Its “s” sounds hiss like the wind, and the short sentences crack like gunfire.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n21",
+   "line": 18,
+   "phrase": "bombarded",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Passive voice · military verb",
+   "body": "The islanders are the **objects** of the verb: helpless targets. The line opens with the same two words as line 1, but now the confident “prepared” has become “bombarded”.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n22",
+   "line": 18,
+   "phrase": "empty air",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Paradox · anticlimax",
+   "body": "Bombarded by… **nothing**. The enemy is air: invisible, impossible to fight or defeat. The line ends in emptiness.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n23",
+   "line": 19,
+   "phrase": "Strange",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Fronted adjective · caesura · change of tone",
+   "body": "One word, then a comma: the chatty confidence has gone. The speaker sounds **bewildered**, thinking aloud.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n24",
+   "line": 19,
+   "phrase": "huge nothing",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Oxymoron · paradox · abstract noun",
+   "body": "“huge” gives size to “nothing”. What they fear is not wind or sea but **emptiness**, the unknown, their own powerlessness. Fear grows when you cannot see the enemy.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n25",
+   "line": 19,
+   "phrase": "huge nothing",
+   "occurrence": 1,
+   "cat": "politics",
+   "second": true,
+   "tech": "Political reading (Stormont)",
+   "body": "The title’s first words sound like **Stormont**, the Northern Ireland Parliament. Read politically, a community under siege from “nothing” fears a threat it cannot name or see: the tension before the Troubles. Offer this as an extra reading, not the only one.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n26",
+   "line": 19,
+   "phrase": "fear",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Final word · cyclical contrast",
+   "body": "The poem ends on “fear”, answering “We are prepared”. Fear was mentioned once before (line 9), as something trees would distract you from; now it is the **last word**. Preparation has turned into dread.",
+   "key": false,
+   "side": "left"
+  }
+ ],
+ "sections": [
+  {
+   "kind": "table",
+   "title": "The three movements",
+   "key": false,
+   "intro": "One stanza, but the poem turns twice. Track the tone.",
+   "columns": [
+    "Lines",
+    "What happens",
+    "Tone"
+   ],
+   "rows": [
+    [
+     "1–10",
+     "The speaker explains how the islanders prepare: low houses on rock, and no crops or trees to lose.",
+     "Confident, practical, chatty"
+    ],
+    [
+     "11–13",
+     "No trees means no shelter; the sea might seem good company.",
+     "Uncertain: the reassurance starts to slip"
+    ],
+    [
+     "14–19",
+     "“But no”: the storm attacks like an air raid, and the islanders “sit tight”.",
+     "Besieged, then bewildered fear"
+    ]
+   ]
+  },
+  {
+   "kind": "chips",
+   "title": "The voice: confidence to fear",
+   "cat": "voice",
+   "key": true,
+   "chips": [
+    {
+     "text": "We are prepared",
+     "sub": "l.1"
+    },
+    {
+     "text": "you know",
+     "sub": "l.7"
+    },
+    {
+     "text": "But no",
+     "sub": "l.14"
+    },
+    {
+     "text": "sit tight",
+     "sub": "l.16"
+    },
+    {
+     "text": "Strange",
+     "sub": "l.19"
+    },
+    {
+     "text": "fear",
+     "sub": "l.19"
+    }
+   ],
+   "after": "The poem starts as a **reassurance** and ends as a **confession**. The collective “We” never disappears: this is a community’s fear, not one person’s. The final word answers the first line."
+  },
+  {
+   "kind": "chips",
+   "title": "War vocabulary (semantic field)",
+   "cat": "war",
+   "chips": [
+    {
+     "text": "pummels",
+     "sub": "l.10"
+    },
+    {
+     "text": "Exploding",
+     "sub": "l.13"
+    },
+    {
+     "text": "savage",
+     "sub": "l.16"
+    },
+    {
+     "text": "strafes",
+     "sub": "l.17"
+    },
+    {
+     "text": "salvo",
+     "sub": "l.17"
+    },
+    {
+     "text": "bombarded",
+     "sub": "l.18"
+    },
+    {
+     "text": "huge nothing",
+     "sub": "l.19"
+    }
+   ],
+   "after": "The verbs **escalate** from a boxer’s punches to an air raid, and then the attacker turns out to be “nothing”. Heaney builds a war and then **removes the enemy**, so the fear is of powerlessness, not destruction."
+  },
+  {
+   "kind": "techniques",
+   "title": "Every technique in the poem",
+   "rows": [
+    {
+     "group": "Form & structure",
+     "tech": "Dramatic monologue",
+     "what": "A poem spoken by a character",
+     "example": "Whole poem",
+     "effect": "A local talking to a visitor"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Single stanza",
+     "what": "One unbroken block of verse",
+     "example": "Lines 1–19",
+     "effect": "Solid like the houses; no pause in the storm"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Volta",
+     "what": "A turning point",
+     "example": "“But no” (14)",
+     "effect": "Confidence collapses"
+    },
+    {
+     "group": "Form & structure",
+     "tech": "Cyclical contrast",
+     "what": "The ending answers the opening",
+     "example": "“We are prepared” (1) → “fear” (19)",
+     "effect": "Preparation turns to dread"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Blank verse",
+     "what": "Unrhymed iambic pentameter",
+     "example": "“We are prepared” (1)",
+     "effect": "A natural speaking voice"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Enjambment",
+     "what": "A sentence running over a line break",
+     "example": "“tame cat / Turned savage” (15–16)",
+     "effect": "Acts out the sudden change"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Caesura",
+     "what": "A pause in the middle of a line",
+     "example": "“Strange” (19)",
+     "effect": "Hesitation; the voice falters"
+    },
+    {
+     "group": "Metre & rhythm",
+     "tech": "Short sentences",
+     "what": "Very brief sentences mid-line",
+     "example": "line 17 (“salvo”)",
+     "effect": "Cracks like gunfire"
+    },
+    {
+     "group": "Sound",
+     "tech": "Plosives",
+     "what": "Hard b, p, t, d sounds",
+     "example": "“Blast” (7), “pummels” (10)",
+     "effect": "Blows and gusts"
+    },
+    {
+     "group": "Sound",
+     "tech": "Sibilance",
+     "what": "Repeated “s” sounds",
+     "example": "“strafes”, “salvo” (17)",
+     "effect": "Hissing wind"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Collective pronoun",
+     "what": "“We” for a whole group",
+     "example": "“We are prepared” (1)",
+     "effect": "A community’s voice and fear"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Direct address",
+     "what": "Speaking to “you”",
+     "example": "“you know” (7)",
+     "effect": "Draws the reader in as a visitor"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Passive voice",
+     "what": "The subject has the action done to it",
+     "example": "“bombarded” (18)",
+     "effect": "Helpless targets"
+    },
+    {
+     "group": "Syntax & grammar",
+     "tech": "Colloquial language",
+     "what": "Everyday, spoken phrases",
+     "example": "“you know” (7), “sit tight” (16)",
+     "effect": "Trust, then exposed helplessness"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Extended metaphor",
+     "what": "A metaphor developed through the poem",
+     "example": "“strafes”, “salvo”, “bombarded” (17–18)",
+     "effect": "The storm as an air raid"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Oxymoron",
+     "what": "Two contradictory words together",
+     "example": "“Exploding comfortably” (13), “huge nothing” (19)",
+     "effect": "The turn; fear of emptiness"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Paradox",
+     "what": "A statement that seems to contradict itself",
+     "example": "“bombarded” by “empty air” (18)",
+     "effect": "An enemy you cannot fight"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Simile",
+     "what": "A comparison using like or as",
+     "example": "“tame cat” (15)",
+     "effect": "The familiar turns hostile"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Personification",
+     "what": "Giving human qualities to a thing",
+     "example": "“wizened earth” (3), “company” (12)",
+     "effect": "A landscape that is old, then falsely friendly"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Allusion",
+     "what": "A reference to another text or tradition",
+     "example": "“tragic chorus” (8)",
+     "effect": "The storm as Greek tragedy"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Pun",
+     "what": "A word with two meanings",
+     "example": "“troubled” (3); title → Stormont",
+     "effect": "A political storm underneath"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Adjective",
+     "what": "A describing word",
+     "example": "“squat” (1)",
+     "effect": "Low, solid, defensive"
+    },
+    {
+     "group": "Language & imagery",
+     "tech": "Repetition",
+     "what": "A word used again",
+     "example": "“company” (6, 12)",
+     "effect": "Sets up the reversal"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Context (AO3)",
+   "paras": [
+    "**Seamus Heaney (1939–2013)** grew up on a farm at Mossbawn, County Derry, Northern Ireland, the eldest of nine children in a Catholic family. He won the **Nobel Prize in Literature** in 1995.",
+    "The poem is from his first collection, ***Death of a Naturalist*** (1966), full of rural childhood and the violence inside nature.",
+    "Readers often picture the bare, treeless islands off Ireland’s west coast, such as the Aran Islands, where people built low stone cottages against Atlantic gales.",
+    "**Political reading:** the title’s first words sound like **Stormont**, the Northern Ireland Parliament, which from 1921 to 1972 was dominated by Unionists; many Catholics felt shut out. Tension was rising in 1966, and the violence known as **the Troubles** broke out in 1968–69. Read this way, the fear of the “huge nothing” is a community’s fear of a threat it cannot see.",
+    "The war words (strafes, salvo, bombarded) recall the air raids of the **Second World War** in Heaney’s childhood; Belfast was bombed in the Blitz of 1941."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Form and structure (AO2)",
+   "paras": [
+    "**A single stanza of 19 lines:** a solid block, like the squat houses it describes, with no break because the storm does not pause.",
+    "**Blank verse:** unrhymed iambic pentameter, the rhythm of speech. Line 1 is perfectly regular; later lines are broken by caesuras and enjambment as the storm hits.",
+    "**Dramatic monologue:** an islander speaks to a “you”, like a local explaining things to a visitor. We hear his confidence slip from the inside.",
+    "**Structure:** confidence (1–10) → doubt (11–13) → attack (14–18) → admission of fear (19). The **volta** is “But no” (14).",
+    "**Cyclical contrast:** the poem opens with “We are prepared” and ends on “fear”."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Lexis: semantic fields",
+   "paras": [
+    "**War:** pummels, Exploding, strafes, salvo, bombarded: an escalating air raid.",
+    "**Building and land:** squat houses of stone and slate on a wizened earth: practical, defensive, poor.",
+    "**Nature:** wizened earth, sea and wind, and no trees: a bare, exposed landscape.",
+    "**Speech:** We, you know, sit tight: everyday, collective, conversational.",
+    "**Emptiness:** empty air, huge nothing: the attacker is absence itself."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Themes",
+   "paras": [
+    "**The power of nature:** the storm overwhelms human preparation.",
+    "**Fear and vulnerability:** “huge nothing”, “sit tight”.",
+    "**Conflict:** weather described as war, and a possible political conflict (Stormont).",
+    "**Community and isolation:** the collective “We” on an island with no shelter.",
+    "**The illusion of control:** “We are prepared” is not the same as being safe."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Compare with",
+   "paras": [
+    "**Exposure** (Owen): weather as the enemy, described in military language, and a fear of nothing (Owen’s refrain insists that nothing happens). Owen’s soldiers die in the open; Heaney’s islanders endure at home.",
+    "**The Prelude** (Wordsworth): nature’s power overwhelms a confident first-person speaker, also in blank verse. Wordsworth’s fear is one boy’s moral awakening; Heaney’s is a community’s siege.",
+    "**Ozymandias** (Shelley): nature and time outlasting human power. Shelley’s ruin takes centuries; Heaney’s siege lasts one night.",
+    "**Bayonet Charge** (Hughes): war and nature tangled together. In Hughes nature is a victim of war (the yellow hare); in Heaney nature is the attacker.",
+    "**War Photographer** (Duffy): names Belfast among its war zones; links to the political reading of the Troubles."
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quotes to memorise",
+   "key": false,
+   "columns": [
+    "Quote",
+    "Technique",
+    "What to say about it"
+   ],
+   "rows": [
+    [
+     "“We are prepared”",
+     "Collective pronoun, declarative, regular pentameter",
+     "Confidence set up to fail."
+    ],
+    [
+     "“wizened earth”",
+     "Personification",
+     "A barren, ancient land: nothing to lose."
+    ],
+    [
+     "“tragic chorus”",
+     "Metaphor, allusion to Greek tragedy",
+     "The storm as a tragedy with an audience."
+    ],
+    [
+     "“Exploding comfortably”",
+     "Oxymoron",
+     "The turn in two words: spectacle becomes threat."
+    ],
+    [
+     "“But no”",
+     "Volta",
+     "Confidence contradicted."
+    ],
+    [
+     "“tame cat / Turned savage”",
+     "Simile, enjambment",
+     "The familiar turns hostile; nature cannot be tamed."
+    ],
+    [
+     "“strafes” … “salvo” … “bombarded”",
+     "Extended military metaphor",
+     "The storm as an air raid; the islanders as targets."
+    ],
+    [
+     "“empty air”",
+     "Paradox",
+     "An enemy you cannot see or fight."
+    ],
+    [
+     "“huge nothing”",
+     "Oxymoron, paradox",
+     "Fear of the invisible; the Stormont reading."
+    ]
+   ]
+  }
+ ],
+ "thesis": "Heaney presents the power of nature as a war the islanders cannot fight: the calm, collective confidence of “We are prepared” breaks at the volta “But no”, and an escalating military metaphor (“strafes”, “salvo”, “bombarded”) collapses into the paradox of the “huge nothing”, a fear of a force, natural or political, that cannot be seen."
+}

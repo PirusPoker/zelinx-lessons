@@ -1,0 +1,321 @@
+{
+  "code": "3.2.2m",
+  "title": "The Émigrée",
+  "poet": "Carol Rumens",
+  "eyebrow": "AQA Power and Conflict · Poem 13 of 15",
+  "context": "published 1993 in Thinking of Skins",
+  "publicDomain": false,
+  "categories": [
+    {"id": "light", "label": "Light & memory", "hue": "yellow"},
+    {"id": "tyranny", "label": "War, tyranny & threat", "hue": "pink"},
+    {"id": "city", "label": "The city as a person", "hue": "green"},
+    {"id": "identity", "label": "Exile & identity", "hue": "orange"},
+    {"id": "imagery", "label": "Imagery & metaphor", "hue": "lilac"},
+    {"id": "structure", "label": "Form & structure", "hue": "blue"},
+    {"id": "syntax", "label": "Syntax & voice", "hue": "purple"}
+  ],
+  "meter": {
+    "name": "Free verse (long lines)",
+    "explain": "**No fixed metre and no rhyme scheme.** The lines are long (often 10–13 syllables, five or six stresses) and loosely iambic, like someone talking at length about a memory. The one regular sound is the word that closes every stanza: a **trochee** (DUM-da), so each stanza ends on a soft, **falling** beat that lingers.",
+    "feet": [
+      {"name": "Trochee", "marks": "/ –", "say": "DUM-da"},
+      {"name": "Iamb", "marks": "– /", "say": "da-DUM"}
+    ],
+    "example": {"stress": "/-|/-", "syl": ["tastes", "of", "sun", "~light"]}
+  },
+  "stanzas": [
+    {"label": "I", "summary": "The speaker left her country as a child; whatever bad news she hears of it now, her memory of it stays bright and sunlit.",
+     "rhythm": "Long, flowing lines that run on: the memory unrolls like a story. The stanza ends on the soft, falling word that closes every stanza.",
+     "lines": [{"n": 1}, {"n": 2}, {"n": 3}, {"n": 4}, {"n": 5}, {"n": 6}, {"n": 7}, {"n": 8}]},
+    {"label": "II", "summary": "Even as war and new borders cut her off, the city glows more clearly; she still carries its language, which may now be banned.",
+     "rhythm": "Enjambment carries the memories forward; line 16 breaks into two short sentences, slowing down to savour the final word.",
+     "lines": [{"n": 9}, {"n": 10}, {"n": 11}, {"n": 12}, {"n": 13}, {"n": 14}, {"n": 15}, {"n": 16}]},
+    {"label": "III", "summary": "Unable to go back, she imagines the city coming to her like a loved child; in her new city, unnamed people accuse and threaten her, but she remains proof of the sunlight.",
+     "rhythm": "The longest stanza (9 lines). Short, blunt sentences about the accusers break into the flowing lines, until the last line returns to calm.",
+     "lines": [{"n": 17}, {"n": 18}, {"n": 19}, {"n": 20}, {"n": 21}, {"n": 22}, {"n": 23}, {"n": 24}, {"n": 25}]}
+  ],
+  "notes": [
+    {"id": "n1", "line": 1, "phrase": "There once was", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Fairy-tale opening · past tense",
+     "body": "Like *once upon a time*: the country now belongs to **story**, almost to make-believe. The past tense suggests it **no longer exists** as it was, or never existed quite as she remembers. She left as a child, so her memory is a child’s: innocent, idealised, perhaps unreliable.",
+     "key": true, "side": "left"},
+
+    {"id": "n2", "line": 1, "phrase": "There once was", "occurrence": 1, "cat": "syntax", "second": true,
+     "tech": "Ellipsis · caesura",
+     "body": "The ellipsis after the country is a pause full of **things unsaid**: loss, longing, or what happened next. It splits the line between the dreamy fairy-tale opening and the plain fact of leaving.",
+     "key": false, "side": "right"},
+
+    {"id": "n3", "line": 2, "phrase": "sunlight-clear", "occurrence": 1, "cat": "light", "second": false,
+     "tech": "Compound adjective · motif of light",
+     "body": "Her memory is as **bright and sharp** as sunshine. This starts the semantic field of light that runs through the poem and ends every stanza. The light is her childhood happiness and the city’s goodness, as she sees it. Notice the line begins with *but*: memory immediately answers loss.",
+     "key": false, "side": "left"},
+
+    {"id": "n4", "line": 3, "phrase": "November", "occurrence": 1, "cat": "light", "second": false,
+     "tech": "Symbolism · seasons",
+     "body": "November is cold, dark and dying: the city’s **decline** into war and tyranny. She seems never to have seen it in that season, so her city is frozen in **permanent summer**. The hedging here and the second-hand report in line 4 show she knows the darker city only by hearsay, and that even the mildest place can change.",
+     "key": false, "side": "right"},
+
+    {"id": "n5", "line": 5, "phrase": "cannot break", "occurrence": 1, "cat": "identity", "second": false,
+     "tech": "Modal verb · defiance",
+     "body": "No news, however terrible, can shatter the picture she has kept since childhood: her memory is **stronger than fact**. Break also prepares the next image: something made of glass that could shatter, but has not.",
+     "key": false, "side": "left"},
+
+    {"id": "n6", "line": 6, "phrase": "paperweight", "occurrence": 1, "cat": "imagery", "second": false,
+     "tech": "Metaphor · snow-globe image",
+     "body": "Her memory is a bright glass paperweight, like a **snow globe**: a perfect, sealed, unchanging scene she can hold in her hand. It is precious and solid, but glass can still break, and a paperweight’s job is to **hold things down**: the memory may also weigh her down.",
+     "key": true, "side": "right"},
+
+    {"id": "n7", "line": 7, "phrase": "sick with tyrants", "occurrence": 1, "cat": "tyranny", "second": false,
+     "tech": "Personification · disease metaphor",
+     "body": "The city is a **body infected** by tyrants, as if dictators were an illness. This is the closest she comes to naming the political horror, and it is still vague: we never learn which tyrants, or which war. Like a sick relative, the city is still **loved**.",
+     "key": true, "side": "left"},
+
+    {"id": "n8", "line": 7, "phrase": "sick with tyrants", "occurrence": 1, "cat": "syntax", "second": true,
+     "tech": "Anaphora · modal verbs · concession",
+     "body": "The same modal opening is repeated in this line, so the terrible possibilities sound like a list she is forced to admit, without being sure. Then line 8 begins with *but*: she **concedes the facts, then overrules them** with memory.",
+     "key": false, "side": "right"},
+
+    {"id": "n9", "line": 8, "phrase": "branded", "occurrence": 1, "cat": "identity", "second": false,
+     "tech": "Metaphor · violent verb",
+     "body": "To be branded is to be **burned with a permanent mark**, like cattle: painful, permanent, a sign of who you belong to. Her identity is marked by the city forever. Oddly, the brand is made of light: even this violent image turns bright.",
+     "key": true, "side": "left"},
+
+    {"id": "n10", "line": 8, "phrase": "branded", "occurrence": 1, "cat": "light", "second": true,
+     "tech": "Double meaning · refrain",
+     "body": "The impression on her is both a **vague feeling** and a **physical print**, like the mark of a brand. Her memory may be only an impression, yet it is stamped on her for good. The stanza ends on sunlight, as all three stanzas do.",
+     "key": false, "side": "right"},
+
+    {"id": "n11", "line": 9, "phrase": "white", "occurrence": 1, "cat": "light", "second": false,
+     "tech": "Colour imagery",
+     "body": "White streets and elegant hills: clean, pure and beautiful, like a postcard. White suggests **innocence and peace**, but also **blankness**: perhaps the memory has been bleached of anything bad.",
+     "key": false, "side": "left"},
+
+    {"id": "n12", "line": 10, "phrase": "rolls its tanks", "occurrence": 1, "cat": "tyranny", "second": false,
+     "tech": "Metaphor · personification of time · military imagery",
+     "body": "Time is an **invading army** rolling tanks over the city: war and occupation arrive with the years. Tanks suggest invasions like **Hungary (1956)** or **Prague (1968)**. Yet, in a **paradox**, her memory glows even clearer as the real city is crushed.",
+     "key": true, "side": "right"},
+
+    {"id": "n13", "line": 11, "phrase": "waves", "occurrence": 1, "cat": "imagery", "second": false,
+     "tech": "Simile · borders",
+     "body": "New frontiers rise between her and the city, closing like waves over something sinking. It suggests **drowning** and the sea that separates exiles from home. Borders are shown as man-made and shifting, never fixed.",
+     "key": false, "side": "left"},
+
+    {"id": "n14", "line": 12, "phrase": "vocabulary", "occurrence": 1, "cat": "identity", "second": false,
+     "tech": "Language as identity",
+     "body": "Her **mother tongue**, learned as a child. Language carries identity: she kept it when she left, even though she has only a child’s grasp of it. Carrying it suggests something she has guarded all the way into exile.",
+     "key": false, "side": "right"},
+
+    {"id": "n15", "line": 13, "phrase": "hollow doll", "occurrence": 1, "cat": "imagery", "second": false,
+     "tech": "Simile · Russian doll",
+     "body": "Like a **matryoshka** (Russian nesting doll), the language opens to reveal more inside: a whole grammar pours out. It is a child’s toy, precious and playful. But hollow also suggests **emptiness**: the memory may have little real content left.",
+     "key": true, "side": "left"},
+
+    {"id": "n16", "line": 13, "phrase": "hollow doll", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Enjambment · delayed simile",
+     "body": "The sentence runs from line 12 into 13, so the comparison is held back, then **opens out like the doll itself**. The verbs that follow are active and generous: the language is still alive inside her.",
+     "key": false, "side": "right"},
+
+    {"id": "n17", "line": 14, "phrase": "coloured molecule", "occurrence": 1, "cat": "identity", "second": false,
+     "tech": "Scientific lexis · hyperbole · future tense",
+     "body": "She is determined to possess **every tiniest part** of the city, down to its molecules, and each one coloured and bright. The future tense is confident, as if memory can be made complete even while the real city is lost.",
+     "key": false, "side": "left"},
+
+    {"id": "n18", "line": 15, "phrase": "banned", "occurrence": 1, "cat": "tyranny", "second": false,
+     "tech": "Political lexis · censorship",
+     "body": "Her language may now be banned by the state: the tyranny reaches even the **words she speaks**. She also admits that the language, or her memory of it, might now be untrue. She knows the risk, and keeps it anyway.",
+     "key": false, "side": "right"},
+
+    {"id": "n19", "line": 16, "phrase": "tastes of sunlight", "occurrence": 1, "cat": "light", "second": false,
+     "tech": "Synaesthesia · metaphor",
+     "body": "**Mixing the senses**: words that taste of light. Her memory is physical, on her tongue, impossible to get rid of. Language, taste and sunshine merge into one feeling of **home**.",
+     "key": true, "side": "left"},
+
+    {"id": "n20", "line": 16, "phrase": "tastes of sunlight", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Short sentences · falling rhythm · refrain",
+     "body": "After a long, run-on stanza, line 16 breaks into short sentences, slowing down to **savour** the word. The final trochee (SUN-light) gives a soft, falling close, like a sigh. Stanza II ends on sunlight, just like stanza I.",
+     "key": false, "side": "right"},
+
+    {"id": "n21", "line": 17, "phrase": "no passport", "occurrence": 1, "cat": "identity", "second": false,
+     "tech": "Negation · exile · bureaucracy",
+     "body": "Without a passport she cannot return: she has no official identity there and **no way back**. The repeated negatives make the exile absolute. Power here is **paperwork**: the state controls who can come home.",
+     "key": false, "side": "left"},
+
+    {"id": "n22", "line": 18, "phrase": "white plane", "occurrence": 1, "cat": "city", "second": false,
+     "tech": "Personification · reversal",
+     "body": "She cannot go to the city, so **the city comes to her**, flying in on its own white plane. White again suggests peace and purity. From here on the city is a person, more alive than anyone else in the poem.",
+     "key": false, "side": "right"},
+
+    {"id": "n23", "line": 19, "phrase": "docile as paper", "occurrence": 1, "cat": "city", "second": false,
+     "tech": "Simile · personification",
+     "body": "The city lies down in front of her, **docile**: tame, gentle, obedient, like a child or a pet. Paper suggests something blank she can write on: she **shapes the city** as she wishes. The power is reversed: the city that cast her out is now in her care.",
+     "key": true, "side": "left"},
+
+    {"id": "n24", "line": 20, "phrase": "comb", "occurrence": 1, "cat": "city", "second": false,
+     "tech": "Personification · intimacy",
+     "body": "She combs the city’s hair and loves its bright eyes, as a **mother** would with a child, or a child with a doll. The tenderness makes the city a loved one, so the threat to it hurts more.",
+     "key": false, "side": "right"},
+
+    {"id": "n25", "line": 21, "phrase": "dancing", "occurrence": 1, "cat": "city", "second": false,
+     "tech": "Personification · enjambment · contrast",
+     "body": "The city takes her dancing, full of **joy and freedom**, through the place she lives now, a city of walls. The line break makes the walls arrive as a **shock**. Walls may recall the **Berlin Wall (1961–89)**: barriers, division and surveillance.",
+     "key": false, "side": "left"},
+
+    {"id": "n26", "line": 22, "phrase": "absence", "occurrence": 1, "cat": "tyranny", "second": false,
+     "tech": "Unnamed pronoun · legal lexis",
+     "body": "The unnamed *they* **accuse** her, like prosecutors in a court, and circle her like predators. Her crime is absence: not being fully present or loyal anywhere. They are never identified: the state, the people of her new country, or anyone who **distrusts outsiders**.",
+     "key": true, "side": "right"},
+
+    {"id": "n27", "line": 22, "phrase": "absence", "occurrence": 1, "cat": "syntax", "second": true,
+     "tech": "Anaphora · short sentences",
+     "body": "The accusing verb is repeated at the start of two sentences, and the sentences turn **short and blunt**. The dreamy flow of the poem is broken by hostile voices, just as her memory is interrupted by the present.",
+     "key": false, "side": "left"},
+
+    {"id": "n28", "line": 23, "phrase": "dark", "occurrence": 1, "cat": "identity", "second": false,
+     "tech": "Ambiguity · contrast with light",
+     "body": "Dark could mean **foreign-looking**, a racist accusation against an outsider; or **secretive and suspicious**; or simply the opposite of her sunlight. The new country sees darkness where she carries light.",
+     "key": false, "side": "right"},
+
+    {"id": "n29", "line": 23, "phrase": "free city", "occurrence": 1, "cat": "tyranny", "second": false,
+     "tech": "Irony · possessive pronoun",
+     "body": "The city they live in is supposedly free, unlike her tyrant-ruled home, yet they accuse and threaten her. **Freedom is theirs, not hers**: the possessive pronoun shows she does not belong.",
+     "key": false, "side": "left"},
+
+    {"id": "n30", "line": 24, "phrase": "hides", "occurrence": 1, "cat": "city", "second": false,
+     "tech": "Personification · protection",
+     "body": "The city hides behind her like a **frightened child** behind its parent. She is now its **protector**, keeping it safe in memory from those who would destroy it.",
+     "key": false, "side": "right"},
+
+    {"id": "n31", "line": 24, "phrase": "mutter death", "occurrence": 1, "cat": "tyranny", "second": false,
+     "tech": "Verb choice · threat",
+     "body": "Muttering is low, menacing and half-heard: **threats spoken under the breath**. Death is the most extreme threat in the poem, and it is still unexplained: whose death, and why?",
+     "key": false, "side": "left"},
+
+    {"id": "n32", "line": 25, "phrase": "evidence of sunlight", "occurrence": 1, "cat": "light", "second": false,
+     "tech": "Paradox · legal lexis · metaphor",
+     "body": "A shadow can only exist if there is light: her shadow **proves the sun is real**. Her very existence is evidence that the city she remembers exists. Evidence answers the accusations: she replies to their court with **proof**. The darkness they accuse her of becomes proof of light.",
+     "key": true, "side": "right"},
+
+    {"id": "n33", "line": 25, "phrase": "evidence of sunlight", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Refrain · cyclical ending",
+     "body": "Every stanza ends on sunlight: lines 8, 16 and 25. Like a refrain, it returns whatever happens, so **memory always has the last word**. The poem ends calmly, on a long, balanced line, after the short threatening sentences.",
+     "key": false, "side": "left"}
+  ],
+  "sections": [
+    {"kind": "chips", "title": "The sunlight refrain", "cat": "light", "key": true,
+     "chips": [
+       {"text": "sunlight-clear", "sub": "l.2 a description"},
+       {"text": "sunlight", "sub": "l.8 end of I: a brand"},
+       {"text": "tastes of sunlight", "sub": "l.16 end of II: a taste"},
+       {"text": "evidence of sunlight", "sub": "l.25 end of III: proof"}
+     ],
+     "after": "Sunlight opens the memory and closes every stanza. It moves from **a description**, to **a mark on her**, to **a taste inside her**, to **proof**: the memory becomes part of her body and her identity."},
+    {"kind": "chips", "title": "Pronoun journey (syntax)", "cat": "syntax",
+     "chips": [
+       {"text": "I (the speaker)", "sub": "l.1"},
+       {"text": "it (the country)", "sub": "l.1–16"},
+       {"text": "my city, a person", "sub": "l.18–24"},
+       {"text": "they (the accusers)", "sub": "l.22–24"},
+       {"text": "her shadow", "sub": "l.25"}
+     ],
+     "after": "The country starts as an *it*, seen from a distance. In stanza III it becomes a person she cares for, while the threatening *they* are **never named**. The speaker is caught between the city she owns in memory and the city that now owns her."},
+    {"kind": "table", "title": "Memory vs reality", "key": true,
+     "intro": "The poem is built on the gap between the city she remembers and the city as it now is, if it exists at all. Rumens never closes the gap.",
+     "columns": ["Her memory", "The reality she hears of"],
+     "rows": [
+       ["Permanent summer and sunshine", "November: the city in decline"],
+       ["A bright, sealed paperweight", "War, tyrants, tanks"],
+       ["A child’s language, alive on her tongue", "A language that may be banned, or a lie"],
+       ["A gentle, loving city that visits her", "No passport, no way back"],
+       ["Her shadow as evidence of light", "Accusations and threats of death"]
+     ]},
+    {"kind": "techniques", "title": "Every technique in the poem",
+     "rows": [
+       {"group": "Form & rhythm", "tech": "Free verse", "what": "No regular rhyme or metre", "example": "Whole poem", "effect": "A natural, conversational voice"},
+       {"group": "Form & rhythm", "tech": "Dramatic monologue", "what": "One speaker talking, as if to a listener", "example": "Whole poem", "effect": "Intimate, yet she could be any exile"},
+       {"group": "Form & rhythm", "tech": "Long lines", "what": "Lines of 10–13 syllables", "example": "Most lines", "effect": "Memories that flow and spread out"},
+       {"group": "Form & rhythm", "tech": "Uneven stanzas", "what": "Stanzas of 8, 8 and 9 lines", "example": "Stanza III", "effect": "The last stanza grows as the threat grows"},
+       {"group": "Form & rhythm", "tech": "Refrain (epistrophe)", "what": "The same word ending each stanza", "example": "“tastes of sunlight” (16)", "effect": "Memory always has the last word"},
+       {"group": "Form & rhythm", "tech": "Trochaic close", "what": "Ending on a falling foot (/ –)", "example": "“evidence of sunlight” (25)", "effect": "A soft, lingering end to each stanza"},
+       {"group": "Form & rhythm", "tech": "Enjambment", "what": "A sentence running over a line break", "example": "Lines 21–22; 12–13", "effect": "Walls arrive as a shock; the doll opens"},
+       {"group": "Form & rhythm", "tech": "Caesura", "what": "A pause in the middle of a line", "example": "Lines 1, 16, 22, 24", "effect": "Pauses for loss, savouring, or threat"},
+       {"group": "Syntax & voice", "tech": "Fairy-tale opening", "what": "A storytelling formula", "example": "“There once was” (1)", "effect": "The country becomes a story"},
+       {"group": "Syntax & voice", "tech": "Ellipsis", "what": "Three dots: words left unsaid", "example": "Line 1", "effect": "Unspoken loss"},
+       {"group": "Syntax & voice", "tech": "Modal verbs", "what": "Verbs of possibility (may, might)", "example": "Lines 7 and 15", "effect": "Uncertainty; facts she half-knows"},
+       {"group": "Syntax & voice", "tech": "Contrasting conjunction", "what": "Lines that begin with *but*", "example": "Lines 2, 8, 16, 18", "effect": "Every loss answered by memory"},
+       {"group": "Syntax & voice", "tech": "Anaphora", "what": "Repetition at the start of sentences", "example": "Lines 22–23", "effect": "Repeated accusations, like a trial"},
+       {"group": "Syntax & voice", "tech": "Unnamed pronoun", "what": "A pronoun with no clear referent", "example": "*they* (22–24)", "effect": "Faceless, menacing power"},
+       {"group": "Syntax & voice", "tech": "Short sentences", "what": "Brief, blunt statements", "example": "Lines 22–24", "effect": "Hostile voices interrupt the memory"},
+       {"group": "Syntax & voice", "tech": "Future tense", "what": "Looking ahead", "example": "“coloured molecule” (14)", "effect": "Determination to keep the memory"},
+       {"group": "Syntax & voice", "tech": "Negation", "what": "Negative words", "example": "“no passport” (17)", "effect": "Exile is total"},
+       {"group": "Syntax & voice", "tech": "Possessive pronouns", "what": "Words showing ownership", "example": "My city (18–24) vs “free city” (23)", "effect": "Who owns the city, and who belongs"},
+       {"group": "Imagery & lexis", "tech": "Semantic field of light", "what": "A group of related words", "example": "“sunlight-clear” (2), “white” (9)", "effect": "Hope, happiness, childhood"},
+       {"group": "Imagery & lexis", "tech": "Metaphor", "what": "Saying one thing is another", "example": "“paperweight” (6)", "effect": "Memory sealed and perfect"},
+       {"group": "Imagery & lexis", "tech": "Personification (disease)", "what": "The city as a sick body", "example": "“sick with tyrants” (7)", "effect": "Tyranny as an infection"},
+       {"group": "Imagery & lexis", "tech": "Military metaphor", "what": "War imagery for something else", "example": "“rolls its tanks” (10)", "effect": "Time and war crushing the city"},
+       {"group": "Imagery & lexis", "tech": "Simile", "what": "A comparison using like or as", "example": "“hollow doll” (13), “waves” (11)", "effect": "Precious but empty; drowning borders"},
+       {"group": "Imagery & lexis", "tech": "Synaesthesia", "what": "Mixing the senses", "example": "“tastes of sunlight” (16)", "effect": "Memory is physical and inescapable"},
+       {"group": "Imagery & lexis", "tech": "Personification of the city", "what": "The city as a person", "example": "“docile as paper” (19), “comb” (20)", "effect": "The city as a loved child"},
+       {"group": "Imagery & lexis", "tech": "Violent verb", "what": "A verb of pain or force", "example": "“branded” (8)", "effect": "Identity marked for ever"},
+       {"group": "Imagery & lexis", "tech": "Symbolism", "what": "An object standing for an idea", "example": "“November” (3)", "effect": "Decline; the winter she never saw"},
+       {"group": "Imagery & lexis", "tech": "Colour imagery", "what": "Colours used for meaning", "example": "“white” (9), “dark” (23)", "effect": "Purity against suspicion"},
+       {"group": "Imagery & lexis", "tech": "Irony", "what": "Meaning that clashes with the surface", "example": "“free city” (23)", "effect": "Freedom for them, not for her"},
+       {"group": "Imagery & lexis", "tech": "Legal lexis", "what": "Words from law courts", "example": "“absence” (22), “evidence of sunlight” (25)", "effect": "Her life as a trial"},
+       {"group": "Imagery & lexis", "tech": "Paradox", "what": "A statement that seems to contradict itself", "example": "“evidence of sunlight” (25)", "effect": "Her shadow proves the light"},
+       {"group": "Imagery & lexis", "tech": "Ambiguity", "what": "More than one possible meaning", "example": "“dark” (23)", "effect": "Foreign, suspicious, or simply unlit"},
+       {"group": "Structure", "tech": "Movement in time", "what": "Past, then the city under threat, then the present", "example": "Stanzas I → II → III", "effect": "Memory pressed on by the present"},
+       {"group": "Structure", "tech": "Reversal", "what": "Roles swap", "example": "“white plane” (18)", "effect": "She cannot go, so the city comes"},
+       {"group": "Structure", "tech": "Cyclical refrain", "what": "Each stanza returns to the same word", "example": "Lines 8, 16, 25", "effect": "Memory defeats every threat"}
+     ]},
+    {"kind": "text", "title": "Context (AO3)",
+     "paras": [
+       "**Carol Rumens** (born London, 1944) is a poet, novelist, translator and teacher, with a long interest in **Eastern Europe and Russia**; she has translated Russian poetry.",
+       "The poem was published in **1993** in her collection **Thinking of Skins**. An **émigrée** is a woman who has left her own country, usually for political reasons (from the French émigré, first used for people fleeing the French Revolution).",
+       "**The country is never named.** The late 1980s and early 1990s saw the fall of the Berlin Wall (1989), the collapse of the Soviet Union (1991) and the wars in the former Yugoslavia (from 1991), which drove many people into exile. Tanks, walls and a nesting doll hint at Eastern Europe, but the poem fits any exile, from Iran, Iraq, Afghanistan, Syria or elsewhere.",
+       "Rumens is not writing about her own life: the speaker is a **persona**, a voice for displaced people in general.",
+       "**Being an outsider:** refugees and immigrants often face suspicion in their new countries, even in so-called free societies, where they may be accused of not belonging.",
+       "**Censorship:** tyrannical states have often banned minority languages and controlled what people may say, which is why her language may now be forbidden."
+     ]},
+    {"kind": "text", "title": "Form and structure (AO2)",
+     "paras": [
+       "**Dramatic monologue in the first person:** an intimate, confessional voice. The speaker is unnamed, like the country, so she can stand for **any exile**.",
+       "**Free verse in three stanzas of 8, 8 and 9 lines:** no rhyme scheme or fixed metre, but long, flowing, loosely iambic lines, like someone reminiscing. The last stanza is one line longer, as the threat closes in.",
+       "**Each stanza ends on sunlight:** a refrain-like epistrophe that gives the memory the last word every time.",
+       "**Movement in time:** stanza I, the past and her memory; stanza II, the city under threat and the language she carries; stanza III, the present, where the city visits her and the people of her new city threaten her.",
+       "**Turns on *but*** (lines 2, 8, 16, 18): every admission of loss is answered by memory.",
+       "**Sentence length:** long, enjambed sentences of memory are broken in stanza III by short, blunt sentences about the accusers, before the calm final line."
+     ]},
+    {"kind": "text", "title": "Themes",
+     "paras": [
+       "**Memory against reality:** a child’s bright memory that no news can break (“paperweight”).",
+       "**Identity and exile:** her identity is made of a place she cannot return to (“branded”, “no passport”).",
+       "**The power of tyrants and states:** war, censorship and borders (“sick with tyrants”, “banned”).",
+       "**Belonging and outsiders:** suspicion in her new home (“dark”, “free city”).",
+       "**Love of place:** the city as a beloved child she protects (“docile as paper”).",
+       "**Defiance:** she survives as proof of what she remembers (“evidence of sunlight”)."
+     ]},
+    {"kind": "text", "title": "Compare with",
+     "paras": [
+       "**Kamikaze** (Garland): both explore memory, identity and being cut off from home. The pilot turns back because of childhood memories, then is shunned by his own family; the émigrée is shunned by her new city.",
+       "**Tissue** (Dharker): both see borders and states as man-made and fragile, and both use light as a symbol of truth and hope.",
+       "**Checking Out Me History** (Agard): identity, culture and language under the power of others; both speakers defiantly assert who they are.",
+       "**London** (Blake): both describe cities under oppressive power. Blake sees his city’s suffering in every face; Rumens’ speaker refuses to see hers as anything but bright.",
+       "**Ozymandias** (Shelley): tyrants and time. Shelley shows a tyrant’s power crumbling; Rumens shows that tyranny cannot conquer memory.",
+       "**Poppies** (Weir): a treasured, childlike memory held against loss."
+     ]},
+    {"kind": "table", "title": "Quotes to memorise", "key": false,
+     "columns": ["Quote", "Technique", "What to say about it"],
+     "rows": [
+       ["“There once was”", "Fairy-tale opening, past tense", "The country now belongs to story and memory."],
+       ["“paperweight”", "Metaphor", "A perfect, sealed, unchanging memory."],
+       ["“sick with tyrants”", "Personification, disease metaphor", "The city infected by dictators."],
+       ["“branded”", "Violent metaphor", "Identity marked for ever."],
+       ["“rolls its tanks”", "Military metaphor, personified time", "Time and war crushing the city."],
+       ["“hollow doll”", "Simile", "Language as a precious, perhaps empty toy."],
+       ["“tastes of sunlight”", "Synaesthesia", "Memory is physical and inescapable."],
+       ["“docile as paper”", "Simile, personification", "Now she holds power over the city."],
+       ["“free city”", "Irony", "Freedom for them, not for her."],
+       ["“evidence of sunlight”", "Paradox, legal lexis", "Her life is proof of the city she remembers."]
+     ]}
+  ],
+  "thesis": "Rumens presents the speaker’s memory as stronger than the conflict and tyranny that have taken her city: the refrain of sunlight defies war, censorship and accusation, so that by the end her very existence becomes “evidence of sunlight”."
+}

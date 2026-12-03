@@ -1,0 +1,341 @@
+{
+  "code": "3.2.2k",
+  "title": "War Photographer",
+  "poet": "Carol Ann Duffy",
+  "eyebrow": "AQA Power and Conflict · Poem 11 of 15",
+  "context": "published 1985 in Standing Female Nude",
+  "publicDomain": false,
+  "categories": [
+    {"id": "language", "label": "Language & imagery", "hue": "yellow"},
+    {"id": "religion", "label": "Religion & death", "hue": "pink"},
+    {"id": "place", "label": "Home vs war zone", "hue": "green"},
+    {"id": "trauma", "label": "Memory & guilt", "hue": "purple"},
+    {"id": "media", "label": "Media & indifference", "hue": "orange"},
+    {"id": "structure", "label": "Form & structure", "hue": "blue"},
+    {"id": "sound", "label": "Sound, syntax & rhythm", "hue": "lilac"}
+  ],
+  "meter": {
+    "name": "Loose iambic pentameter",
+    "explain": "Most lines have about **five stresses** spread over 10–12 syllables, so the iambic beat (da-DUM) shows through but is often roughened by extra syllables. With the fixed **ABBCDD** rhyme scheme it gives a steady, controlled voice, like the photographer’s professional calm. Where the beat breaks (one-word sentences, mid-line full stops) is where his control slips.",
+    "feet": [
+      {"name": "Iamb", "marks": "– /", "say": "da-DUM"}
+    ],
+    "example": {"stress": "-/|-/", "syl": ["All", "flesh", "is", "grass"]}
+  },
+  "stanzas": [
+    {
+      "label": "I",
+      "summary": "Alone in his darkroom, the photographer lays out his films and prepares to develop them like a priest preparing a Mass for the dead.",
+      "rhythm": "Calm, mostly end-stopped lines in loose pentameter; line 5 is a perfect pentameter. Line 6 breaks into sentences that are only place names, then settles on two clean iambs.",
+      "lines": [{"n": 1}, {"n": 2}, {"n": 3}, {"n": 4}, {"n": 5}, {"n": 6}]
+    },
+    {
+      "label": "II",
+      "summary": "His hands shake now, though they were steady in the war; safe, rural England is set against fields where children run from fire.",
+      "rhythm": "Mid-line full stops chop up lines 7 and 9, and the line break between 8 and 9 splits then from now: the control of stanza I is slipping.",
+      "lines": [{"n": 7}, {"n": 8}, {"n": 9}, {"n": 10}, {"n": 11}, {"n": 12}]
+    },
+    {
+      "label": "III",
+      "summary": "A dead man’s face appears in the developing tray and brings back his wife’s cries and the photographer’s silent request to take the picture.",
+      "rhythm": "Opens on a short, eerie sentence; then long run-on lines let the memory spill over the line breaks before the closing couplet locks it in.",
+      "lines": [{"n": 13}, {"n": 14}, {"n": 15}, {"n": 16}, {"n": 17}, {"n": 18}]
+    },
+    {
+      "label": "IV",
+      "summary": "The editor will print only a handful of the pictures; readers are briefly moved on a Sunday morning, and the photographer flies back out to work.",
+      "rhythm": "Numbers and comfortable details pile up in a flat, matter-of-fact tone. The last line is almost all monosyllables and ends on a hard full rhyme.",
+      "lines": [{"n": 19}, {"n": 20}, {"n": 21}, {"n": 22}, {"n": 23}, {"n": 24}]
+    }
+  ],
+  "notes": [
+    {"id": "n1", "line": 1, "phrase": "darkroom", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Setting · symbolism · compound noun",
+     "body": "The poem opens in private: he is alone at last, away from the noise of war. A darkroom shuts out light so film can be developed, but it also suggests **secrecy, isolation** and the moral darkness of what the pictures show. It is where images develop, just as his memories and feelings will.",
+     "key": false, "side": "left"},
+
+    {"id": "n2", "line": 2, "phrase": "spools of suffering", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Sibilant alliteration · metaphor",
+     "body": "The rolls of film are made of pain: real people’s suffering has become an **object** that can be wound up, stored and handled. The soft ‘s’ sounds suit the hushed darkroom, but they also hiss, hinting at something sinister. The neat alliteration makes horror sound tidy, which is exactly what troubles Duffy.",
+     "key": true, "side": "right"},
+
+    {"id": "n3", "line": 2, "phrase": "ordered rows", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Imagery · symbolism of control",
+     "body": "He imposes **order on chaos**: the films are laid out neatly, as his job demands. But rows also call up **graves in a war cemetery**, or soldiers lined up on parade, so even his tidy workspace is shadowed by the dead.",
+     "key": false, "side": "left"},
+
+    {"id": "n4", "line": 2, "phrase": "ordered rows", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Form mirrors content",
+     "body": "The poem itself is set out in ordered rows: four six-line stanzas with the same ABBCDD rhyme scheme. The regular form is his **professional composure**, holding the disorder of war in place. Where the form strains, the composure is cracking.",
+     "key": false, "side": "right"},
+
+    {"id": "n5", "line": 4, "phrase": "church", "occurrence": 1, "cat": "religion", "second": false,
+     "tech": "Simile · semantic field of religion",
+     "body": "The only light is the red safelight, glowing softly like candles, so the darkroom feels like a church. Developing photographs becomes a **sacred ritual** and his work a duty to the dead. Red also suggests **blood and danger**: the war has followed him into the quiet room. The simile is hesitant, so this is only like worship, without its comfort.",
+     "key": true, "side": "left"},
+
+    {"id": "n6", "line": 5, "phrase": "priest", "occurrence": 1, "cat": "religion", "second": false,
+     "tech": "Extended simile · enjambment",
+     "body": "The line break leaves him hanging at the end of line 4 before revealing his role. Like a priest he gives the dead **dignity** and performs a ritual for them; the Mass he is about to begin remembers a body broken and blood spilt, which is what his photographs show. He is a witness and a mourner, not just a technician.",
+     "key": false, "side": "right"},
+
+    {"id": "n7", "line": 5, "phrase": "priest", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Regular iambic pentameter",
+     "body": "Line 5 is the most regular line in the stanza: ten syllables, **five clean iambs** (da-DUM ×5). The steady beat sounds like a prayer being chanted: solemn, controlled and calm.",
+     "key": false, "side": "left"},
+
+    {"id": "n8", "line": 6, "phrase": "Belfast. Beirut. Phnom Penh", "occurrence": 1, "cat": "place", "second": false,
+     "tech": "Asyndetic list · caesurae · minor sentences",
+     "body": "Three conflicts of the time: Northern Ireland during **the Troubles**, the **Lebanese civil war** and Cambodia under the **Khmer Rouge**. Each city is a sentence on its own, and the full stops are heavy pauses, like names read out at a funeral or a roll-call of the dead. Belfast is in the UK: war is not only something that happens far away.",
+     "key": true, "side": "right"},
+
+    {"id": "n9", "line": 6, "phrase": "Belfast. Beirut. Phnom Penh", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Plosive alliteration",
+     "body": "Hard ‘b’ and ‘p’ sounds burst like **explosions or gunfire**. The places sound interchangeable, as if the list could go on forever: war is everywhere, and to the reader at home the names blur together.",
+     "key": false, "side": "left"},
+
+    {"id": "n10", "line": 6, "phrase": "All flesh is grass", "occurrence": 1, "cat": "religion", "second": false,
+     "tech": "Biblical allusion · metaphor",
+     "body": "From **Isaiah 40**, and heard at funerals: human life is as short as grass, which withers and dies. The priest-like photographer seems to recite it over the dead. It is a reminder of **mortality**, but it also suggests the dead are as many, and as easily overlooked, as blades of grass.",
+     "key": false, "side": "right"},
+
+    {"id": "n11", "line": 6, "phrase": "All flesh is grass", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Iambic rhythm · end-stopped line",
+     "body": "Two clean iambs (all FLESH is GRASS) close the stanza with a full stop, like a final amen. After the broken list, the rhythm settles into **calm certainty**: the control returns, almost too easily.",
+     "key": false, "side": "left"},
+
+    {"id": "n12", "line": 7, "phrase": "job", "occurrence": 1, "cat": "sound", "second": false,
+     "tech": "Short declarative sentence · monosyllables",
+     "body": "Six one-syllable words and a full stop: flat, matter-of-fact, almost **defensive**. It sounds like something he repeats to himself to keep going. Calling it a job stresses the **professional detachment** he needs, but it also reminds us he is paid to record other people’s pain.",
+     "key": false, "side": "right"},
+
+    {"id": "n13", "line": 7, "phrase": "job", "occurrence": 1, "cat": "media", "second": true,
+     "tech": "Moral ambiguity · duty",
+     "body": "Is the job a **duty** (making the world see the truth) or a way to avoid feeling? The poem never settles it. The tension between necessary witness and making a living from suffering runs through all four stanzas and returns in the final line.",
+     "key": false, "side": "left"},
+
+    {"id": "n14", "line": 7, "phrase": "Solutions", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Pun (polysemy) · onomatopoeia",
+     "body": "Literally the developing chemicals, sloshing in their trays. But solutions are also **answers**, and there are no answers to the wars he photographs. The onomatopoeic verb that follows is messy and careless, a contrast with the “ordered rows” of stanza I: his **control is slipping**.",
+     "key": true, "side": "right"},
+
+    {"id": "n15", "line": 8, "phrase": "tremble", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Juxtaposition of time · enjambment",
+     "body": "His hands were steady in the war zone but seem to shake now, at home. The line break falls **between then and now**, splitting the two times as the poem splits the two places. His detachment was not an absence of feeling but a **delay**: the trauma catches up with him once he is safe.",
+     "key": true, "side": "left"},
+
+    {"id": "n16", "line": 8, "phrase": "tremble", "occurrence": 1, "cat": "trauma", "second": true,
+     "tech": "Hesitant verb · ambiguity",
+     "body": "The hands only seem to shake: the hedging verb at the start of line 9 suggests he will not fully admit he is affected. Trembling could be fear, guilt, grief or anger: the **body shows what he does not say**.",
+     "key": false, "side": "right"},
+
+    {"id": "n17", "line": 9, "phrase": "Rural England", "occurrence": 1, "cat": "place", "second": false,
+     "tech": "Minor sentences · juxtaposition",
+     "body": "Two short verbless sentences cut suddenly from the war zone to home, like a **film edit**. Rural England sounds green, peaceful and safe: here, line 10 says, pain is everyday, the kind a change in the weather can lift. Duffy sets real suffering against the **small worries** of a comfortable country.",
+     "key": false, "side": "left"},
+
+    {"id": "n18", "line": 9, "phrase": "Rural England", "occurrence": 1, "cat": "place", "second": true,
+     "tech": "Irony · the idea of home",
+     "body": "Home should mean comfort, but here it also means **distance and indifference**: England’s peace depends on not looking too closely at the places he has been. The pain at home can be lifted; the pain abroad cannot.",
+     "key": false, "side": "right"},
+
+    {"id": "n19", "line": 12, "phrase": "children", "occurrence": 1, "cat": "place", "second": false,
+     "tech": "Negative construction · allusion · imagery",
+     "body": "Line 11 says English fields do **not** explode, yet the negative still makes us picture a landmine going off under a child: the image is planted in our minds anyway. The running children recall **Nick Ut’s 1972 photograph** of a girl fleeing a napalm attack in Vietnam. The nightmare heat suggests burning napalm and a bad dream he cannot wake from.",
+     "key": true, "side": "left"},
+
+    {"id": "n20", "line": 12, "phrase": "children", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Enjambment · closing couplet",
+     "body": "The sentence runs from line 11 into 12, so the children keep running across the line break. Then the **full rhyme of the couplet** snaps the stanza shut on the horror. Every stanza ends on a rhyming couplet, giving a firm, final close.",
+     "key": false, "side": "right"},
+
+    {"id": "n21", "line": 14, "phrase": "twist", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Verb choice · ambiguity · present tense",
+     "body": "The stanza opens with a short, eerie sentence in the present tense: something is happening, now. As the image develops, a stranger’s face seems to twist: this is the chemicals at work, but also a **face twisting in pain**. The agony is happening again before his eyes. The man is a stranger: nameless, like the numbers in stanza IV.",
+     "key": false, "side": "left"},
+
+    {"id": "n22", "line": 15, "phrase": "half-formed ghost", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Metaphor · supernatural imagery",
+     "body": "The photo is only half developed, and so is the **memory** coming back to him. A ghost is the dead returning to **haunt**: the man is dead, but the developing tray raises him again, and the photographer is the one who is haunted. The image will never be finished in his mind.",
+     "key": true, "side": "right"},
+
+    {"id": "n23", "line": 15, "phrase": "half-formed ghost", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Caesura · enjambment",
+     "body": "The full stop after “ghost” halts the line; then the memory floods in across the line breaks, as the wife’s cries spill from line 15 into 16. **Sound** is the one thing a photograph cannot capture, and it is what he cannot forget.",
+     "key": false, "side": "left"},
+
+    {"id": "n24", "line": 17, "phrase": "someone must", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Indefinite pronoun · modal verb · ellipsis",
+     "body": "He had asked the family, silently, for permission to photograph the dying man. This is his **justification**: the world needs to see. But the indefinite pronoun pushes the act away from himself, the modal “must” sounds like duty used to quiet **guilt**, and the missing verb (must do what?) leaves the act too painful to name.",
+     "key": true, "side": "right"},
+
+    {"id": "n25", "line": 18, "phrase": "foreign dust", "occurrence": 1, "cat": "place", "second": false,
+     "tech": "Imagery · distance · verb choice",
+     "body": "The blood stains ground that is not his, or ours. “foreign” explains why readers at home can look away: it happened **somewhere else**. Stained means permanent: the death marks the earth and the photographer. Dust echoes the funeral service (dust to dust), linking back to the Isaiah allusion.",
+     "key": false, "side": "left"},
+
+    {"id": "n26", "line": 19, "phrase": "agonies", "occurrence": 1, "cat": "media", "second": false,
+     "tech": "Metonymy · numbers",
+     "body": "Each photograph is called an agony: the picture **is** the pain. They are monochrome, which suggests old newsprint and a moral simplicity, as if suffering were clear-cut and easy to read. A hundred sounds like a lot, until the next line cuts it down.",
+     "key": false, "side": "right"},
+
+    {"id": "n27", "line": 20, "phrase": "five or six", "occurrence": 1, "cat": "media", "second": false,
+     "tech": "Juxtaposition of numbers · casual tone",
+     "body": "From a hundred, the editor picks only a handful. The vague, offhand numbers show it hardly matters which: suffering is **selected for page layout**. The editor holds the **real power** over what the public sees, and the pictures end up in a Sunday colour supplement, next to adverts and lifestyle features.",
+     "key": true, "side": "left"},
+
+    {"id": "n28", "line": 21, "phrase": "eyeballs", "occurrence": 1, "cat": "media", "second": false,
+     "tech": "Synecdoche · physical verb · enjambment",
+     "body": "Not the reader’s heart but their eyeballs: a purely **physical reflex**. The verb that follows is a tiny, sharp sensation, and the line break makes us wait for tears that barely arrive. The reader is singular and nameless: it could be any of us.",
+     "key": false, "side": "right"},
+
+    {"id": "n29", "line": 22, "phrase": "beers", "occurrence": 1, "cat": "media", "second": false,
+     "tech": "Bathos · alliteration",
+     "body": "The tears last only from a bath to drinks before Sunday lunch. The easy ‘b’ alliteration makes it sound cosy and trivial: sympathy is **squeezed between two pleasures**. The sudden drop from war to comfort is **bathos**.",
+     "key": false, "side": "left"},
+
+    {"id": "n30", "line": 23, "phrase": "impassively", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Adverb · ambiguity · perspective",
+     "body": "He flies back out, showing no emotion. Is he **hardened**, or **hiding** the trauma we saw in the darkroom? From the aeroplane he looks down on the place where he works: physically above it and emotionally sealed off, a little like the readers at home.",
+     "key": false, "side": "right"},
+
+    {"id": "n31", "line": 24, "phrase": "they do not care", "occurrence": 1, "cat": "media", "second": false,
+     "tech": "Ambiguous pronoun · final rhyme · end-stopping",
+     "body": "Who are “they”? The readers, the editor, the British public, perhaps even the people of the war zone, past caring about him. The flat monosyllables and the full rhyme with the line before close the poem on a **bitter verdict**. The accusation turns outwards, **onto us**, the people reading the poem.",
+     "key": true, "side": "left"},
+
+    {"id": "n32", "line": 24, "phrase": "they do not care", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Cyclical structure",
+     "body": "He began alone in the darkroom and ends alone in a plane, heading back to another war. Nothing has changed: the **cycle** of war, photograph, brief sympathy and forgetting will simply repeat.",
+     "key": false, "side": "right"}
+  ],
+  "sections": [
+    {"kind": "table", "title": "Two worlds (juxtaposition)", "key": true,
+     "intro": "Duffy builds the whole poem on juxtaposition. The contrast is geographical and moral: safety at home depends on not looking.",
+     "columns": ["", "The war zones", "Rural England"],
+     "rows": [
+       ["Places", "Belfast, Beirut, Phnom Penh: real conflicts", "A quiet, unnamed countryside"],
+       ["Fields", "Landmines; children running from fire", "Fields that do not explode"],
+       ["Pain", "Agony, death, blood in the dust", "Everyday, lifted by a change in the weather"],
+       ["People", "A dying man, his wife, running children", "An editor; a reader between a bath and a beer"],
+       ["His hands", "Steady", "Trembling"]
+     ]},
+    {"kind": "chips", "title": "The shrinking numbers", "cat": "media", "key": true,
+     "chips": [
+       {"text": "100 photographs", "sub": "l.19"},
+       {"text": "five or six", "sub": "l.20"},
+       {"text": "one reader’s tears", "sub": "l.21–22"},
+       {"text": "they do not care", "sub": "l.24"}
+     ],
+     "after": "Suffering is counted down: a hundred photographs, a handful printed, one reader’s brief tears, then indifference. Quoting the numbers is the quickest way to show Duffy’s point about **the media and its readers**."},
+    {"kind": "chips", "title": "Time shifts (memory)", "cat": "trauma",
+     "chips": [
+       {"text": "darkroom, now", "sub": "st. I"},
+       {"text": "steady hands, then", "sub": "l.8"},
+       {"text": "shaking hands, now", "sub": "l.9"},
+       {"text": "the dying man, then", "sub": "l.15–18"},
+       {"text": "Sunday’s paper, soon", "sub": "l.19–22"},
+       {"text": "flying out again", "sub": "l.23–24"}
+     ],
+     "after": "The poem moves between the quiet present of the darkroom and the war he carries in memory. The past keeps **breaking into the present**: that is what trauma does. The future (the Sunday paper) is already predictable, and so is his return to war."},
+    {"kind": "techniques", "title": "Every technique in the poem",
+     "rows": [
+       {"group": "Form & rhythm", "tech": "Sestets", "what": "Six-line stanzas", "example": "All four stanzas", "effect": "Regular and ordered, like rows of film"},
+       {"group": "Form & rhythm", "tech": "Regular rhyme scheme", "what": "The same pattern (ABBCDD) in every stanza", "example": "Every stanza", "effect": "Control and composure over chaotic content"},
+       {"group": "Form & rhythm", "tech": "Rhyming couplet", "what": "Two rhyming lines that end a stanza", "example": "Lines 5–6, 11–12, 17–18, 23–24", "effect": "Each stanza closes firmly, often on death"},
+       {"group": "Form & rhythm", "tech": "Iambic pentameter (loose)", "what": "About five da-DUM beats per line", "example": "Line 5 (a perfect pentameter)", "effect": "A steady, professional, ritual voice"},
+       {"group": "Form & rhythm", "tech": "Caesura", "what": "A pause in the middle of a line", "example": "“Belfast. Beirut. Phnom Penh” (6)", "effect": "Heavy pauses; a roll-call of the dead"},
+       {"group": "Form & rhythm", "tech": "Enjambment", "what": "A sentence running over a line break", "example": "Lines 8–9; 15–16", "effect": "Splits then from now; memory spills over"},
+       {"group": "Form & rhythm", "tech": "End-stopping", "what": "A line ending with punctuation", "example": "“they do not care” (24)", "effect": "A flat, final verdict"},
+       {"group": "Sound", "tech": "Sibilance", "what": "Repeated ‘s’ sounds", "example": "“spools of suffering” (2)", "effect": "Hushed darkroom; a sinister hiss"},
+       {"group": "Sound", "tech": "Plosive alliteration", "what": "Repeated hard b, p, t, d sounds", "example": "“Belfast. Beirut. Phnom Penh” (6)", "effect": "Explosive sounds of war"},
+       {"group": "Sound", "tech": "Onomatopoeia", "what": "A word that sounds like its meaning", "example": "“Solutions” (7)", "effect": "Messy; control slipping"},
+       {"group": "Sound", "tech": "Alliteration (bathos)", "what": "Repeated first sounds in a trivial phrase", "example": "“beers” (22)", "effect": "Cosy, comfortable, careless"},
+       {"group": "Sound", "tech": "Full rhyme", "what": "Words whose end sounds match exactly", "example": "Lines 23–24", "effect": "Shuts the poem like a verdict"},
+       {"group": "Syntax & grammar", "tech": "Short declarative sentence", "what": "A brief statement", "example": "“job” (7)", "effect": "Flat, defensive detachment"},
+       {"group": "Syntax & grammar", "tech": "Minor sentences", "what": "Sentences with no main verb", "example": "“Rural England” (9)", "effect": "A sudden cut from war to home"},
+       {"group": "Syntax & grammar", "tech": "Asyndetic list", "what": "A list without *and*", "example": "“Belfast. Beirut. Phnom Penh” (6)", "effect": "War is everywhere; the names blur"},
+       {"group": "Syntax & grammar", "tech": "Negative construction", "what": "Saying what something is not", "example": "Line 11 (fields that do not explode)", "effect": "Plants the very image it denies"},
+       {"group": "Syntax & grammar", "tech": "Indefinite pronoun", "what": "A pronoun that names no one", "example": "“someone must” (17)", "effect": "Distances him from the act"},
+       {"group": "Syntax & grammar", "tech": "Ellipsis", "what": "Words left out", "example": "“someone must” [do] (17)", "effect": "The act is too painful to name"},
+       {"group": "Syntax & grammar", "tech": "Ambiguous pronoun", "what": "A pronoun with no clear referent", "example": "“they do not care” (24)", "effect": "Implicates every reader"},
+       {"group": "Syntax & grammar", "tech": "Tense shifts", "what": "Moving between present, past and future", "example": "St. I present, III past, IV future", "effect": "The past keeps breaking into the present"},
+       {"group": "Syntax & grammar", "tech": "Third-person narrator", "what": "A voice outside the character", "example": "Whole poem", "effect": "Close to his thoughts, but able to judge"},
+       {"group": "Imagery & lexis", "tech": "Simile", "what": "A comparison using like or as", "example": "“church” (4)", "effect": "The darkroom as a sacred space"},
+       {"group": "Imagery & lexis", "tech": "Extended religious imagery", "what": "A comparison developed over several lines", "example": "“priest” (5)", "effect": "His work as a ritual for the dead"},
+       {"group": "Imagery & lexis", "tech": "Biblical allusion", "what": "A reference to the Bible", "example": "“All flesh is grass” (6)", "effect": "Life is short; the dead are many"},
+       {"group": "Imagery & lexis", "tech": "Metaphor", "what": "Saying one thing is another", "example": "“spools of suffering” (2)", "effect": "Pain turned into a product"},
+       {"group": "Imagery & lexis", "tech": "Supernatural imagery", "what": "Ghosts and haunting", "example": "“half-formed ghost” (15)", "effect": "The dead return to haunt him"},
+       {"group": "Imagery & lexis", "tech": "Pun", "what": "A word with two meanings at once", "example": "“Solutions” (7)", "effect": "No answers to war"},
+       {"group": "Imagery & lexis", "tech": "Colour imagery", "what": "Colours used for meaning", "example": "The red light (3)", "effect": "Blood, danger, church candles"},
+       {"group": "Imagery & lexis", "tech": "Juxtaposition", "what": "Contrasting ideas placed side by side", "example": "“Rural England” (9) vs line 6", "effect": "Safety against suffering"},
+       {"group": "Imagery & lexis", "tech": "Allusion (photograph)", "what": "A reference to a real image", "example": "“children” (12)", "effect": "Vietnam, 1972: a famous atrocity"},
+       {"group": "Imagery & lexis", "tech": "Metonymy", "what": "A related thing stands for the whole", "example": "“agonies” (19)", "effect": "The photos become pain itself"},
+       {"group": "Imagery & lexis", "tech": "Synecdoche", "what": "A part stands for the whole", "example": "“eyeballs” (21)", "effect": "A physical reflex, not real feeling"},
+       {"group": "Imagery & lexis", "tech": "Bathos", "what": "A sudden drop from serious to trivial", "example": "“beers” (22)", "effect": "Sympathy reduced to a Sunday pause"},
+       {"group": "Imagery & lexis", "tech": "Ambiguity", "what": "More than one possible meaning", "example": "“twist” (14), “impassively” (23)", "effect": "Chemicals or agony; hardened or hiding"},
+       {"group": "Imagery & lexis", "tech": "Semantic field", "what": "A group of related words", "example": "Religion: “church”, “priest”, “All flesh is grass”", "effect": "His work as a sacred duty"},
+       {"group": "Structure", "tech": "Juxtaposed settings", "what": "Two places set against each other", "example": "Stanza II", "effect": "Two worlds side by side"},
+       {"group": "Structure", "tech": "Shift in focus", "what": "A change in who the poem is about", "example": "Stanza IV", "effect": "From photographer to editor and reader"},
+       {"group": "Structure", "tech": "Cyclical structure", "what": "The ending echoes the beginning", "example": "Alone (1) → alone in the plane (23)", "effect": "The cycle of war and forgetting repeats"}
+     ]},
+    {"kind": "text", "title": "Context (AO3)",
+     "paras": [
+       "**Carol Ann Duffy** (born Glasgow, 1955) was **UK Poet Laureate from 2009 to 2019**, the first woman to hold the post. The poem was published in her first full collection, **Standing Female Nude (1985)**.",
+       "Duffy wrote it after friendships with people who worked in war zones. It is often linked to the British photographers **Don McCullin** and **Philip Jones Griffiths**, whose pictures from Vietnam, Northern Ireland and elsewhere filled British newspapers. Say the speaker is a typical war photographer, not one named man.",
+       "**The places:** Belfast (the Troubles in Northern Ireland, late 1960s to 1998), Beirut (the Lebanese civil war, 1975–90) and Phnom Penh (the capital of Cambodia, emptied by the Khmer Rouge regime, 1975–79, when up to two million people died).",
+       "Line 12 recalls **Nick Ut’s Pulitzer Prize-winning 1972 photograph** of nine-year-old Phan Thi Kim Phuc running from a napalm attack in Vietnam, one of the most famous war photographs ever taken.",
+       "**Sunday supplements:** from the 1960s, British Sunday papers came with glossy colour magazines, where war photographs sat beside adverts for cars and holidays. Readers could look at atrocities over breakfast.",
+       "**How a darkroom works:** film is developed in trays of chemical solutions under a red safelight, which does not spoil photographic paper. The image appears slowly, which Duffy turns into the ghostly return of the dead.",
+       "**Isaiah 40:6**, the source of “All flesh is grass”, is a well-known Bible verse about how short human life is."
+     ]},
+    {"kind": "text", "title": "Form and structure (AO2)",
+     "paras": [
+       "**Four six-line stanzas (sestets)**, each rhyming **ABBCDD** and ending in a rhyming couplet. The tight, regular form mirrors the “ordered rows” of film and his professional control over chaotic material.",
+       "**Loose iambic pentameter:** lines of about five beats give a steady, measured voice. The rhythm breaks at **caesurae** (lines 6, 7, 9, 13, 15, 21) where emotion or the war breaks through.",
+       "**Third-person narrator** who stays close to the photographer’s thoughts and memories, but who can step back to judge the editor and the readers.",
+       "**Structure follows the developing process and his mind:** I, the darkroom ritual (present) → II, then and now, home and war → III, a photograph develops and memory returns (past) → IV, the pictures go to print and he flies back out (future). The focus widens from one man to the whole newspaper-reading public.",
+       "**Juxtaposition** shapes every stanza: order and chaos, England and the war zones, then and now, a hundred pictures and a handful, agony and a drink before lunch.",
+       "**Cyclical ending:** he begins alone and ends alone, heading back to war. The final full rhyme shuts the poem on indifference."
+     ]},
+    {"kind": "text", "title": "Lexis: semantic fields",
+     "paras": [
+       "**Religion and death:** “church”, “priest”, the Mass, “All flesh is grass”, “ghost”, “dust”. The darkroom becomes a chapel and the photographs a service for the dead.",
+       "**Photography:** “darkroom”, “spools of suffering”, the safelight, the chemical “Solutions”, the editor and the Sunday magazine. The technical words keep the horror at arm’s length.",
+       "**War and suffering:** the three cities, landmines, fleeing “children”, blood, “agonies”. Short, concrete nouns that refuse to look away.",
+       "**Comfort at home:** “Rural England”, everyday pain, mild weather, a bath, “beers” before lunch. Soft, domestic words that make the reader’s world feel small.",
+       "**Register:** plain, controlled, often monosyllabic, like a report. The calm tone makes the horror more disturbing."
+     ]},
+    {"kind": "text", "title": "Themes",
+     "paras": [
+       "**The effects of conflict on those who witness it:** trauma delayed until he is home (“tremble”), and haunting (“half-formed ghost”).",
+       "**Power of the media:** the editor decides which suffering the public sees (“five or six”).",
+       "**Public indifference and guilt:** sympathy that lasts a morning (“eyeballs”), and the final accusation.",
+       "**Duty and morality:** is recording suffering a duty or a kind of exploitation? (“someone must”).",
+       "**Death and religion:** the photographer as a priest of the dead (“All flesh is grass”)."
+     ]},
+    {"kind": "text", "title": "Compare with",
+     "paras": [
+       "**Remains** (Armitage): both show a witness haunted by the image of a dead man after returning home, with trauma that surfaces later. Armitage uses a soldier’s own colloquial voice; Duffy uses a controlled third person and strict form.",
+       "**Poppies** (Weir): the effect of conflict on people at home. Weir’s mother feels loss intensely and privately; Duffy’s readers barely feel at all.",
+       "**The Charge of the Light Brigade** (Tennyson): both depend on newspapers. Tennyson wrote from a press report and orders the public to honour the dead; Duffy accuses the public of forgetting them.",
+       "**Exposure** (Owen): the gap between those suffering in war and those safe at home. Owen’s soldiers feel forgotten by home; Duffy shows home forgetting.",
+       "**The Émigrée** (Rumens): a war-damaged place seen from safety and distance; one keeps a bright memory, the other carries images nobody wants to keep."
+     ]},
+    {"kind": "table", "title": "Quotes to memorise", "key": false,
+     "columns": ["Quote", "Technique", "What to say about it"],
+     "rows": [
+       ["“spools of suffering”", "Sibilance, metaphor", "Pain turned into a product; hushed and sinister."],
+       ["“church” · “priest”", "Extended simile, religious imagery", "His work is a sacred duty to the dead."],
+       ["“Belfast. Beirut. Phnom Penh”", "Asyndetic list, caesurae, plosives", "War is everywhere; a roll-call of the dead."],
+       ["“All flesh is grass”", "Biblical allusion", "Mortality; the dead as countless as grass."],
+       ["“Solutions”", "Pun, onomatopoeic verb", "No answers to war; his control slipping."],
+       ["“tremble”", "Juxtaposition of then and now, enjambment", "Trauma delayed until he is safe."],
+       ["“half-formed ghost”", "Metaphor, supernatural imagery", "The dead return to haunt him."],
+       ["“someone must”", "Indefinite pronoun, modal verb", "Justification and guilt in two words."],
+       ["“five or six”", "Numbers, casual tone", "The editor’s power; suffering edited down."],
+       ["“they do not care”", "Ambiguous pronoun, final rhyme", "The accusation turns on the reader."]
+     ]}
+  ],
+  "thesis": "Duffy presents the effects of conflict as reaching far beyond the battlefield: the photographer’s priest-like control cannot stop the trauma returning in his trembling hands, while the shrinking numbers of the final stanza expose how quickly a comfortable public turns other people’s suffering into a Sunday-morning glance."
+}

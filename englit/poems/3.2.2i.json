@@ -1,0 +1,417 @@
+{
+  "code": "3.2.2i",
+  "title": "Remains",
+  "poet": "Simon Armitage",
+  "eyebrow": "AQA Power and Conflict · Poem 9 of 15",
+  "context": "published 2008 in The Not Dead, from a British soldier’s account of Iraq",
+  "publicDomain": false,
+  "categories": [
+    {"id": "language", "label": "Language & imagery", "hue": "yellow"},
+    {"id": "guilt", "label": "Guilt & responsibility", "hue": "pink"},
+    {"id": "war", "label": "War & dehumanisation", "hue": "green"},
+    {"id": "structure", "label": "Form & structure", "hue": "blue"},
+    {"id": "voice", "label": "Colloquial voice", "hue": "orange"},
+    {"id": "trauma", "label": "Memory & trauma", "hue": "purple"},
+    {"id": "sound", "label": "Sound, syntax & rhythm", "hue": "lilac"}
+  ],
+  "meter": {
+    "name": "Free verse (speech rhythm)",
+    "explain": "There is **no regular metre or rhyme**. Lines swing from about six to fourteen syllables and the stresses fall where they would in speech, because the poem was built from a real soldier’s spoken testimony. Listen for the moments that suddenly **do** fall into a pattern: the refrain splits into two matching halves (DUM-da-da DUM, DUM-da-da DUM), as neat as a chant, though its meaning can never be balanced. Near the end, rhyme creeps in (lines 27–28) as he imagines the dead man neatly buried.",
+    "feet": [
+      {"name": "Dactyl", "marks": "/ – –", "say": "DUM-da-da"}
+    ],
+    "example": {"stress": "/--|/|/--|/", "syl": ["prob", "~a", "~bly", "armed,", "poss", "~i", "~bly", "not"]}
+  },
+  "stanzas": [
+    {
+      "label": "I",
+      "summary": "Mid-anecdote, the speaker describes his patrol being sent to deal with looters at a bank; one runs off, maybe armed, maybe not.",
+      "rhythm": "Uneven, chatty lines of nine to eleven syllables. Line 4 is the shortest and splits at its comma into two matching halves: the doubt laid out like a riddle. The stanza ends on a full stop.",
+      "lines": [{"n": 1}, {"n": 2}, {"n": 3}, {"n": 4}]
+    },
+    {
+      "label": "II",
+      "summary": "He and two other soldiers, all thinking alike, open fire together.",
+      "rhythm": "Line 5 sprawls (thirteen syllables of hesitant speech); line 6 is suddenly short (six). The stanza does not end: the oath at the end of line 8 runs over the gap into stanza III.",
+      "lines": [{"n": 5}, {"n": 6}, {"n": 7}, {"n": 8}]
+    },
+    {
+      "label": "III",
+      "summary": "He sees every bullet pass through the man, who is hit many times and left broken on the ground.",
+      "rhythm": "Lines 9 and 10 begin the same way, an obsessive drumbeat. Clause piles on clause and the sentence spills over the stanza break into line 13.",
+      "lines": [{"n": 9}, {"n": 10}, {"n": 11}, {"n": 12}]
+    },
+    {
+      "label": "IV",
+      "summary": "The dying man becomes an image of pain; another soldier pushes his insides back in, and the body is driven away in a lorry.",
+      "rhythm": "Short, flat statements in the present tense; line 14 is only six syllables. The end-stopped line 16 sounds like the end of a report.",
+      "lines": [{"n": 13}, {"n": 14}, {"n": 15}, {"n": 16}]
+    },
+    {
+      "label": "V",
+      "summary": "The story should end here but does not: the bloodstain stays on the street, and even at home on leave the memory returns in a blink.",
+      "rhythm": "The volta: line 17 breaks at its comma between closing the story and reopening it. Line 20 has a full stop in the middle, then ends mid-sentence and runs on into stanza VI.",
+      "lines": [{"n": 17}, {"n": 18}, {"n": 19}, {"n": 20}]
+    },
+    {
+      "label": "VI",
+      "summary": "At home the shooting replays in flashbacks, sleep and dreams, and alcohol and drugs cannot get rid of the dead man.",
+      "rhythm": "Lines 22 and 23 share one pattern: a single word, a comma, then the same clause shape. The dash at the end of line 24 drops straight into the next stanza.",
+      "lines": [{"n": 21}, {"n": 22}, {"n": 23}, {"n": 24}]
+    },
+    {
+      "label": "VII",
+      "summary": "The man is not buried in a far-off desert but entrenched in the speaker’s head.",
+      "rhythm": "The lines lengthen to the longest in the poem (line 27, fourteen syllables), crowded with s sounds. A half-rhyme and then a full rhyme tighten the end of the stanza.",
+      "lines": [{"n": 25}, {"n": 26}, {"n": 27}, {"n": 28}]
+    },
+    {
+      "label": "VIII",
+      "summary": "The final couplet: the dead man is here and now, his life in the speaker’s blood-stained hands.",
+      "rhythm": "Only two lines. Line 30 has four strong beats, two of them on the repeated swear word, and ends on a full stop with nothing resolved.",
+      "lines": [{"n": 29}, {"n": 30}]
+    }
+  ],
+  "notes": [
+    {"id": "n1", "line": 1, "phrase": "occasion", "occurrence": 1, "cat": "voice", "second": false,
+     "tech": "Colloquial opening · in medias res",
+     "body": "The poem begins as if we have walked in halfway through a conversation: this is **one story among many**, told to a mate or an interviewer. The offhand opening makes a killing sound like **routine**, one more incident on a tour of duty, and hints that he has seen other deaths too. The casual tone is a mask; the rest of the poem shows what it hides.",
+     "key": true, "side": "left"},
+
+    {"id": "n2", "line": 1, "phrase": "occasion", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Present tense · spoken anecdote",
+     "body": "The story is told in the present tense, the way people tell anecdotes aloud. Armitage built the poem from a real soldier’s spoken testimony, so its form is **talk, not polished verse**. The present tense matters later: by the end the past really is the present, and the event has never stopped happening.",
+     "key": false, "side": "right"},
+
+    {"id": "n3", "line": 2, "phrase": "looters", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Label · dehumanisation",
+     "body": "The man is defined by his crime, not his name: one of a group raiding a bank. The label turns him into a **target** and makes shooting him seem justified, even routine. He is never named anywhere in the poem, yet he becomes the one person the speaker **can never forget**.",
+     "key": false, "side": "left"},
+
+    {"id": "n4", "line": 3, "phrase": "legs it", "occurrence": 1, "cat": "voice", "second": false,
+     "tech": "Slang · colloquial register",
+     "body": "British slang for running away: how a soldier talks to his mates, not how a poet writes. The phrase makes the voice **authentic** and almost jaunty, as if this were a chase in a comedy. The light tone clashes horribly with what happens next, and that clash is the point.",
+     "key": false, "side": "right"},
+
+    {"id": "n5", "line": 4, "phrase": "probably armed, possibly not", "occurrence": 1, "cat": "guilt", "second": false,
+     "tech": "Ambiguity · balanced phrase · caesura",
+     "body": "The moral centre of the poem. Both adverbs are guesses. If the looter was armed, the shooting was legitimate; if not, three soldiers killed a man for stealing. The comma splits the line into two halves that **cancel each other out**, like scales that never settle. He fired without knowing, and he will never know: **the doubt itself is the wound**.",
+     "key": true, "side": "left"},
+
+    {"id": "n6", "line": 4, "phrase": "probably armed, possibly not", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Dactylic rhythm · short line",
+     "body": "The shortest line so far falls into two matching halves with the same beat (DUM-da-da DUM, DUM-da-da DUM), as catchy as a chant. The sound is perfectly balanced while the meaning **can never be balanced**. Its neat shape is why it can come back word for word in line 22, like a thought stuck on repeat.",
+     "key": false, "side": "right"},
+
+    {"id": "n7", "line": 5, "phrase": "somebody else", "occurrence": 1, "cat": "guilt", "second": false,
+     "tech": "Repetition · vague pronouns · shared blame",
+     "body": "He spreads the responsibility: himself, then two others who are not even named. The repeated vague pronoun makes the other soldiers **anonymous** and shares out the guilt, as if it hardly matters who did what. But the insistence sounds defensive: the harder he stresses that it was a group, the more he sounds like **someone justifying himself**.",
+     "key": true, "side": "left"},
+
+    {"id": "n8", "line": 5, "phrase": "somebody else", "occurrence": 2, "cat": "sound", "second": false,
+     "tech": "Polysyndeton · long line · filler word",
+     "body": "The line opens with a spoken filler and repeats its joining word, so it stretches out like real, hesitant speech; line 6 is then very short. The sprawling list makes the three men feel like **a single body acting together**, which is how the speaker needs to remember it.",
+     "key": false, "side": "right"},
+
+    {"id": "n9", "line": 6, "phrase": "mind", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Idiom · dramatic irony",
+     "body": "The idiom means they all agreed: a unit thinking as one, trained to react instantly. It is ironic. At this moment they share one mind, but afterwards the dead man lives in **one mind only**, the speaker’s. The word looks ahead to stanza VII, where his own head becomes the battlefield.",
+     "key": false, "side": "left"},
+
+    {"id": "n10", "line": 7, "phrase": "three", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Collective action · firing squad",
+     "body": "All three fire at once. Shooting as a group works like a **firing squad**: no one can be sure whose bullet killed, so no one has to carry it alone. The full stop at the end of the line makes the decision sound simple and final. The rest of the poem proves it was neither.",
+     "key": false, "side": "right"},
+
+    {"id": "n11", "line": 8, "phrase": "Three", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Card-game idiom · dehumanisation",
+     "body": "The phrase is a poker hand: three matching cards. Comparing the soldiers to a winning hand turns killing into a **game of chance** and makes the men interchangeable, like cards. The idiom that follows for firing freely catches the **adrenaline** of the moment, almost excited, before the guilt arrives.",
+     "key": false, "side": "left"},
+
+    {"id": "n12", "line": 8, "phrase": "swear", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Enjambment across a stanza break · oath",
+     "body": "The stanza ends mid-sentence, leaving the oath hanging over the gap between stanzas II and III. He swears like someone desperate to be believed, as if giving **evidence in court**. The sentence will not stay inside its stanza: the memory spills over, as it will **spill into the rest of his life**.",
+     "key": false, "side": "right"},
+
+    {"id": "n13", "line": 9, "phrase": "rips", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Present tense · violent verb · anaphora",
+     "body": "He claims to see every single bullet, which is impossible in real time: this is memory **replayed in slow motion**, like a film. The violent verb tears through the man’s life, not just his body. Lines 9 and 10 begin with the same two words, an obsessive repetition (**anaphora**) of what he saw.",
+     "key": false, "side": "left"},
+
+    {"id": "n14", "line": 10, "phrase": "daylight", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Graphic imagery · hyperbole",
+     "body": "The man is so full of holes that light shows through him. The shocking image forces the reader to see what the speaker saw. Broad daylight also means **in plain sight**: nothing about the killing was hidden, yet afterwards it lives in darkness, in sleep and dreams.",
+     "key": false, "side": "right"},
+
+    {"id": "n15", "line": 11, "phrase": "dozen", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Casual number · overkill",
+     "body": "A rounded-off, everyday number: he does not know exactly how many times they hit him, and the vagueness sounds careless. It also shows **overkill**, huge force used on one man who may have been unarmed. The line opens like a story told in a pub, with a casual connective and a pointing word before the noun.",
+     "key": false, "side": "left"},
+
+    {"id": "n16", "line": 12, "phrase": "inside out", "occurrence": 1, "cat": "voice", "second": false,
+     "tech": "Colloquial hedge · understatement",
+     "body": "A body torn open is described with a vague filler and an everyday phrase. The speaker has **no proper language** for what he saw, so he reaches for something casual. The gap between the offhand words and the horror they describe is what makes the line so disturbing. It is also an image of the speaker himself, whose hidden pain will soon be **exposed**.",
+     "key": true, "side": "right"},
+
+    {"id": "n17", "line": 13, "phrase": "image", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Abstract nouns · enjambment · picture metaphor",
+     "body": "The sentence runs over the stanza break and the man stops being a person: he becomes pain itself, an image of agony. Image suggests a photograph, **fixed and replayable**, exactly what the memory becomes. The abstract nouns also hint that the speaker can only bear to see him as a symbol, not a human being.",
+     "key": false, "side": "left"},
+
+    {"id": "n18", "line": 15, "phrase": "tosses", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Verb choice · black humour · dehumanisation",
+     "body": "A fellow soldier throws the dead man’s insides back into his body, as casually as tidying rubbish. The careless verb treats a human body as **waste**. Told as an aside, almost a joke, it shows how soldiers cope with horror through **dark humour** and routine, and how hardened they have become.",
+     "key": false, "side": "right"},
+
+    {"id": "n19", "line": 16, "phrase": "carted", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Verb choice · end-stopped line",
+     "body": "The body is taken away like goods in the back of a lorry, with no ceremony and no name. The everyday verb makes the death feel **disposable**. The full stop closes stanza IV, and the incident seems neatly finished: only stanzas I and IV end on a full stop before the final line. It is not finished.",
+     "key": false, "side": "left"},
+
+    {"id": "n20", "line": 17, "phrase": "End of story", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Volta · cliché",
+     "body": "A cliché that means there is nothing more to say. Placed at the centre of the poem, it should close the anecdote: a tidy war story, told and finished. Instead it is the **turning point (volta)**. Lines 1–16 told the killing, which took seconds; lines 17–30 tell **living with it**, which has no end.",
+     "key": true, "side": "right"},
+
+    {"id": "n21", "line": 17, "phrase": "except", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Caesura · conjunction · self-correction",
+     "body": "After the comma, one small word reverses everything, and the rest of the line admits the truth. This is where the soldier’s **control cracks**: the confident storyteller corrects himself mid-sentence. Everything after this is the part of the story that is **not over**.",
+     "key": false, "side": "left"},
+
+    {"id": "n22", "line": 18, "phrase": "blood-shadow", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Compound noun · neologism · symbolism",
+     "body": "A word Armitage invents: the bloodstain on the street becomes the dead man’s shadow, a **ghostly outline** that stays when the body has gone. It may recall the human shadows burned onto walls at Hiroshima. Like a shadow it follows him; like blood it will not wash away: the first sign of **guilt that stains**.",
+     "key": true, "side": "right"},
+
+    {"id": "n23", "line": 19, "phrase": "week", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Repetition · routine",
+     "body": "On patrol he walks over the stain again and again; the repeated word turns the reminder into **routine**. The memory is reinforced, not faded. Treading over the place where the man died adds to his guilt, as though he is still trampling him.",
+     "key": false, "side": "left"},
+
+    {"id": "n24", "line": 20, "phrase": "home", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Shift of setting · caesura",
+     "body": "The full stop in mid-line marks a jump in place and time, from Iraq to home. Home should mean safety and rest, but the contrasting conjunction straight after the full stop warns that the war has **come home with him**. From here on, the battlefield is inside him.",
+     "key": false, "side": "right"},
+
+    {"id": "n25", "line": 20, "phrase": "blink", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Flashback · enjambment across stanzas",
+     "body": "Something as small and involuntary as a blink is enough. The line ends on it, the stanza breaks, and the man bursts into the next line: the layout **acts out a flashback**, a memory that arrives without warning. Intrusive flashbacks like this are a classic symptom of **PTSD**.",
+     "key": false, "side": "left"},
+
+    {"id": "n26", "line": 21, "phrase": "bursts", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Violent verb · the scene replays",
+     "body": "The looter bursts out of the bank again, exactly as in stanza I, but now in the present of the speaker’s mind. The memory **rewinds and replays** from the beginning, with the same violence. The bank from line 2 returns, so the poem itself starts to circle back.",
+     "key": false, "side": "right"},
+
+    {"id": "n27", "line": 22, "phrase": "Sleep", "occurrence": 1, "cat": "sound", "second": false,
+     "tech": "One-word clauses · parallel syntax",
+     "body": "Lines 22 and 23 each begin with a single word and a comma, then repeat the same clause shape. The parallel syntax shows the memory pursuing him from one state into the next: awake, asleep, dreaming, there is **no escape**. The clipped openings sound exhausted.",
+     "key": false, "side": "left"},
+
+    {"id": "n28", "line": 22, "phrase": "probably armed, possibly not", "occurrence": 1, "cat": "guilt", "second": false,
+     "tech": "Refrain · unresolved doubt",
+     "body": "The phrase from line 4 returns word for word. In stanza I it was a quick judgement made in the moment; now it is a question he asks in his sleep and can **never answer**. The repetition makes the guilt **cyclical**: he replays the doubt as he replays the shooting, and the poem refuses to settle it for him.",
+     "key": true, "side": "right"},
+
+    {"id": "n29", "line": 23, "phrase": "dozen", "occurrence": 1, "cat": "war", "second": false,
+     "tech": "Echo of line 11 · nightmare",
+     "body": "In dreams the man is torn apart again, by the same casual number of bullets as in line 11. The nightmare is **an exact rerun**, not a distortion: his mind keeps counting the shots. Violence that was over in seconds now happens **every night**.",
+     "key": false, "side": "left"},
+
+    {"id": "n30", "line": 24, "phrase": "flush", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Military metaphor · alliteration · self-medication",
+     "body": "To flush out is what soldiers do to force an enemy out of hiding. He turns alcohol and drugs on his own mind like weapons, and they **fail**. Flush also means to wash away, as if he is trying to rinse the blood out, which links forward to the final line. The dull d alliteration of the line’s nouns sounds heavy and trapped; **self-medication** is a common, dangerous response to PTSD.",
+     "key": true, "side": "right"},
+
+    {"id": "n31", "line": 25, "phrase": "head", "occurrence": 1, "cat": "trauma", "second": false,
+     "tech": "Present tense · the enemy within",
+     "body": "The dash at the end of line 24 drops straight into his head: the dead man is here, now, whenever he closes his eyes. The present tense shows the trauma is **ongoing**. The battlefield has moved from a street in Basra to **the inside of the speaker’s skull**.",
+     "key": false, "side": "left"},
+
+    {"id": "n32", "line": 26, "phrase": "dug in", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Extended military metaphor",
+     "body": "The dead man is entrenched like a soldier in a trench, holding a position that cannot be taken. The speaker’s mind has become **enemy territory**, and he is losing the battle. The war is not over in Iraq: it is still being fought, **inside him**.",
+     "key": true, "side": "right"},
+
+    {"id": "n33", "line": 26, "phrase": "enemy lines", "occurrence": 1, "cat": "guilt", "second": false,
+     "tech": "Role reversal · ambiguity",
+     "body": "Who is the enemy now? The looter was the enemy in Iraq; now the speaker’s own mind is occupied territory, held by the man he killed. From the dead man’s side, the speaker is the enemy. The phrase suggests he is **at war with himself**: aggressor and victim at once.",
+     "key": false, "side": "left"},
+
+    {"id": "n34", "line": 27, "phrase": "sand-smothered", "occurrence": 1, "cat": "sound", "second": false,
+     "tech": "Sibilance · alliteration · compound adjectives",
+     "body": "The longest line in the poem is packed with s sounds and hyphenated adjectives, a hissing pile-up of heat, sun and sand. It opens by saying what has **not** happened: the man has not been left behind in a distant desert. Smothered suggests suffocating and burying, which is what the speaker wishes he could do to the memory. The vague, clichéd desert shows how far away he wants Iraq to be.",
+     "key": false, "side": "right"},
+
+    {"id": "n35", "line": 28, "phrase": "six-feet-under", "occurrence": 1, "cat": "voice", "second": false,
+     "tech": "Idiom · euphemism · full rhyme",
+     "body": "An everyday idiom for being dead and buried: even at his most troubled he speaks in **ordinary phrases**. The line rhymes fully with the one before, the poem’s only full rhyme between neighbouring lines, so the burial sounds neat and final. That is the ending he wants, and the next line **denies it**.",
+     "key": false, "side": "left"},
+
+    {"id": "n36", "line": 29, "phrase": "here and now", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "Idiom · present tense · final couplet",
+     "body": "Not distant but near; not there but here. A bodily idiom for something uncomfortably close, then this one pinning the dead man to the present moment. The final stanza is only two lines, shorter than all the others: it is what is left over, the **remains**, and it does not fit the pattern.",
+     "key": false, "side": "right"},
+
+    {"id": "n37", "line": 30, "phrase": "bloody hands", "occurrence": 1, "cat": "guilt", "second": false,
+     "tech": "Allusion to Macbeth · symbolism of guilt",
+     "body": "Blood on your hands means guilt for a death. It echoes **Macbeth**, where the murderers cannot wash the blood from their hands. Here the man’s life is literally in the speaker’s hands: he took it, and now he has to **carry it for ever**. The poem ends holding the body it could not bury.",
+     "key": true, "side": "left"},
+
+    {"id": "n38", "line": 30, "phrase": "bloody", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Pun · swearing · parallel pronouns",
+     "body": "Bloody is both the soldier’s everyday swear word and literal blood: **the colloquial and the graphic in one word**. The line balances the dead man’s life against the speaker’s hands, binding the two of them together in one sentence. Said twice, the swear word hammers out the stresses: the anger and despair of a man who **cannot put it down**.",
+     "key": false, "side": "right"}
+  ],
+  "sections": [
+    {"kind": "table", "title": "Two halves (structure)", "key": true,
+     "intro": "The poem splits at line 17. Armitage gives the killing and its aftermath roughly equal space, but the first half covers a few seconds and the second covers a lifetime: **the shooting is over; the war is not**.",
+     "columns": ["", "The event (lines 1–16)", "The aftermath (lines 17–30)"],
+     "rows": [
+       ["Time covered", "A few seconds", "Weeks, months, the rest of his life"],
+       ["Place", "A street in Iraq, outside a bank", "On patrol, at home on leave, then inside his head"],
+       ["Pronouns", "We and us: the three soldiers act as a group", "I and my only: he is alone with it"],
+       ["The looter", "Running, shot, taken away in a lorry", "Bursting back, entrenched in his mind, held in his hands"],
+       ["Tone", "Casual, matter-of-fact, almost joking", "Haunted, desperate, confessional"],
+       ["Ending", "Stanza IV closes on a full stop: it seems settled", "No resolution: the poem stops on his hands"]
+     ]},
+    {"kind": "chips", "title": "Pronoun journey (syntax)", "cat": "guilt", "key": true,
+     "chips": [
+       {"text": "we", "sub": "l.1"},
+       {"text": "me + two others", "sub": "l.5"},
+       {"text": "all three", "sub": "l.7"},
+       {"text": "I", "sub": "l.8–10"},
+       {"text": "we", "sub": "l.11"},
+       {"text": "I, alone", "sub": "l.19–20"},
+       {"text": "my head", "sub": "l.25"},
+       {"text": "his life, my hands", "sub": "l.30"}
+     ],
+     "after": "In the event, the speaker hides in the group; in the aftermath there is no more we, only I and my. Guilt moves from **shared to private**: the bullets may have been anyone’s, but the memory is his alone. The last line ties his and my together for good."},
+    {"kind": "chips", "title": "Where the dead man is", "cat": "trauma",
+     "chips": [
+       {"text": "running up the road", "sub": "l.3"},
+       {"text": "on the ground", "sub": "l.12"},
+       {"text": "in a lorry", "sub": "l.16"},
+       {"text": "a stain on the street", "sub": "l.18"},
+       {"text": "back at the bank", "sub": "l.21"},
+       {"text": "in his head", "sub": "l.25"},
+       {"text": "not buried far away", "sub": "l.27–28"},
+       {"text": "in his hands", "sub": "l.30"}
+     ],
+     "after": "The looter moves **closer and closer**: from a figure running away down a street to something the speaker holds in his own hands. The body was removed in stanza IV, but the man keeps coming back nearer each time. That is what the title means."},
+    {"kind": "table", "title": "Signs of trauma (PTSD in the poem)", "key": false,
+     "intro": "Armitage never names PTSD, but the second half reads like a list of its symptoms. Use this for AO3: the poem was written to raise awareness of it.",
+     "columns": ["Symptom", "Where", "How Armitage shows it"],
+     "rows": [
+       ["Intrusive memories", "Lines 9–10", "He sees every bullet, replayed in slow motion"],
+       ["Flashbacks", "Lines 20–21", "One blink and the looter bursts out of the bank again"],
+       ["Nightmares", "Lines 22–23", "Sleep and dreams replay the doubt and the shooting"],
+       ["Self-medication", "Line 24", "Alcohol and drugs fail to drive the memory out"],
+       ["Guilt", "Lines 22 and 30", "The unanswered question; blood on his hands"],
+       ["Numbness", "Stanzas I–IV", "A flat, joking voice that keeps the killing at a distance"]
+     ]},
+    {"kind": "techniques", "title": "Every technique in the poem",
+     "rows": [
+       {"group": "Voice & register", "tech": "Dramatic monologue", "what": "One speaker telling his own story", "example": "Whole poem", "effect": "We hear a real soldier’s mind directly"},
+       {"group": "Voice & register", "tech": "Colloquial language / slang", "what": "Informal, everyday speech", "example": "“legs it” (3)", "effect": "Authentic voice; horror made ordinary"},
+       {"group": "Voice & register", "tech": "In medias res", "what": "Starting in the middle of a story", "example": "“occasion” (1)", "effect": "Killing as routine, one story of many"},
+       {"group": "Voice & register", "tech": "Understatement", "what": "Vague words for something terrible", "example": "“inside out” (12)", "effect": "No language for what he saw"},
+       {"group": "Voice & register", "tech": "Idiom / cliché", "what": "Fixed everyday phrases", "example": "“End of story” (17), “six-feet-under” (28)", "effect": "Ordinary phrases straining to hold trauma"},
+       {"group": "Voice & register", "tech": "Black humour", "what": "Dark comedy about death", "example": "“tosses” (15)", "effect": "How soldiers cope; hardened to death"},
+       {"group": "Voice & register", "tech": "Swearing", "what": "A mild expletive", "example": "“bloody” (30)", "effect": "The soldier’s register, and real blood"},
+       {"group": "Language & imagery", "tech": "Ambiguity", "what": "More than one possible meaning", "example": "“probably armed, possibly not” (4)", "effect": "War or murder? The doubt is the wound"},
+       {"group": "Language & imagery", "tech": "Dehumanising label", "what": "Naming a person by a crime", "example": "“looters” (2)", "effect": "A target, never a person"},
+       {"group": "Language & imagery", "tech": "Card-game idiom", "what": "A poker hand", "example": "“Three” (8)", "effect": "Killing as a game of chance"},
+       {"group": "Language & imagery", "tech": "Violent verbs", "what": "Verbs of sudden force", "example": "“rips” (9), “bursts” (21)", "effect": "The violence replayed at full force"},
+       {"group": "Language & imagery", "tech": "Graphic imagery", "what": "Shocking physical detail", "example": "“daylight” (10)", "effect": "The reader cannot look away either"},
+       {"group": "Language & imagery", "tech": "Abstract nouns", "what": "Ideas instead of a person", "example": "“image” (13)", "effect": "He becomes pain itself, a fixed picture"},
+       {"group": "Language & imagery", "tech": "Neologism", "what": "A newly invented compound word", "example": "“blood-shadow” (18)", "effect": "A stain that stays, like guilt"},
+       {"group": "Language & imagery", "tech": "Extended military metaphor", "what": "War language used for the mind", "example": "“flush” (24), “dug in” (26)", "effect": "The war continues inside him"},
+       {"group": "Language & imagery", "tech": "Allusion", "what": "A reference to another text", "example": "“bloody hands” (30): Macbeth", "effect": "Guilt that cannot be washed off"},
+       {"group": "Language & imagery", "tech": "Pun", "what": "One word with two meanings", "example": "“bloody” (30)", "effect": "Casual swearing and literal blood"},
+       {"group": "Language & imagery", "tech": "Dramatic irony", "what": "Words that mean more than the speaker knows", "example": "“mind” (6)", "effect": "One shared mind now; one haunted mind later"},
+       {"group": "Sound & rhythm", "tech": "Free verse", "what": "No regular metre or rhyme", "example": "Whole poem", "effect": "Natural, unpolished speech"},
+       {"group": "Sound & rhythm", "tech": "Dactylic rhythm", "what": "DUM-da-da beats", "example": "“probably armed, possibly not” (4)", "effect": "A chant he cannot stop repeating"},
+       {"group": "Sound & rhythm", "tech": "Sibilance", "what": "Repeated s sounds", "example": "“sand-smothered” (27)", "effect": "Hissing heat; burying the memory"},
+       {"group": "Sound & rhythm", "tech": "Alliteration", "what": "Repeated first sounds", "example": "Line 24 (the two nouns)", "effect": "Dull, heavy, trapped"},
+       {"group": "Sound & rhythm", "tech": "Full rhyme", "what": "Matching end sounds", "example": "Lines 27–28", "effect": "The neat burial he wishes for"},
+       {"group": "Syntax & grammar", "tech": "Repetition", "what": "Words used again", "example": "“somebody else” (5), “week” (19)", "effect": "Shared blame; a routine reminder"},
+       {"group": "Syntax & grammar", "tech": "Refrain", "what": "A phrase repeated later", "example": "Lines 4 and 22", "effect": "The doubt loops"},
+       {"group": "Syntax & grammar", "tech": "Anaphora", "what": "Lines starting the same way", "example": "Lines 9–10", "effect": "Obsessive replay"},
+       {"group": "Syntax & grammar", "tech": "Polysyndeton", "what": "A repeated joining word", "example": "Line 5", "effect": "Hesitant speech; men acting as one"},
+       {"group": "Syntax & grammar", "tech": "Parallel syntax", "what": "The same sentence pattern twice", "example": "“Sleep” (22), line 23", "effect": "No escape awake or asleep"},
+       {"group": "Syntax & grammar", "tech": "Caesura", "what": "A pause in the middle of a line", "example": "“except” (17); line 20", "effect": "The story cracks; the shift to home"},
+       {"group": "Syntax & grammar", "tech": "Present tense", "what": "Telling events as happening now", "example": "“rips” (9), “here and now” (29)", "effect": "The past is never over"},
+       {"group": "Syntax & grammar", "tech": "Pronoun shift", "what": "From we to I", "example": "Line 1 → lines 19–30", "effect": "Shared blame becomes private guilt"},
+       {"group": "Form & structure", "tech": "Quatrains + final couplet", "what": "Seven four-line stanzas, then two lines", "example": "Stanza VIII", "effect": "The leftover: the remains"},
+       {"group": "Form & structure", "tech": "Volta", "what": "A turning point", "example": "“End of story” (17)", "effect": "The event becomes the aftermath"},
+       {"group": "Form & structure", "tech": "Enjambment across stanzas", "what": "A sentence running over a stanza break", "example": "“swear” (8), “blink” (20)", "effect": "Memory refuses to stay contained"},
+       {"group": "Form & structure", "tech": "Shift of setting", "what": "A change of place", "example": "“home” (20)", "effect": "The war comes home with him"},
+       {"group": "Form & structure", "tech": "Circular structure", "what": "The opening scene returns", "example": "“bursts” (21)", "effect": "The memory rewinds and replays"},
+       {"group": "Form & structure", "tech": "End-stopping", "what": "A line ending with a full stop", "example": "“carted” (16)", "effect": "A false sense that it is finished"}
+     ]},
+    {"kind": "text", "title": "Context (AO3)",
+     "paras": [
+       "**Simon Armitage** (born 1963) grew up in Marsden, West Yorkshire, and worked as a **probation officer** in Greater Manchester before writing full time, which helps explain his ear for ordinary people’s voices. He was Oxford Professor of Poetry (2015–19) and became **Poet Laureate in 2019**.",
+       "**The Not Dead:** Remains was written for a **Channel 4 documentary (2007)** about ex-servicemen living with the mental scars of war, made to raise awareness of post-traumatic stress. Armitage turned interviews with veterans of Malaya, Bosnia and Iraq into poems, published as the collection **The Not Dead (2008)**. The title says these men survived, but are not fully alive.",
+       "**The real soldier:** the poem is based on the testimony of **Guardsman Tromans**, who served in **Basra, Iraq, in 2003**. Armitage kept his words, rhythms and slang, which is why it sounds like speech. In the exam, say the speaker is based on a real soldier; you do not need his name.",
+       "**The Iraq War (2003):** British and American forces invaded Iraq in March 2003. When Saddam Hussein’s government collapsed there was widespread **looting** in cities such as Basra, and British soldiers on patrol had to deal with it. Soldiers are only allowed to open fire on someone who is a **threat to life**, which is why whether the man was armed matters so much.",
+       "**PTSD (post-traumatic stress disorder):** a mental illness caused by trauma, officially recognised in **1980**; in the First World War a similar condition was called **shell shock**. Symptoms include **flashbacks, nightmares, guilt** and turning to alcohol or drugs, and every one of them appears in the poem’s second half. Many veterans struggled for years without help.",
+       "**The title:** remains are a dead body; remains also means what is left over; and to remain is to stay. The dead man’s remains were taken away in a lorry, but **he remains** in the speaker’s mind.",
+       "**Macbeth** (Shakespeare): after murdering King Duncan, Macbeth fears that not even the ocean could wash the blood from his hand, and Lady Macbeth later sleepwalks, trying to scrub out an imaginary spot of blood. The final line of Remains draws on this image of **guilt as blood that will not wash off**."
+     ]},
+    {"kind": "text", "title": "Form and structure (AO2)",
+     "paras": [
+       "**Dramatic monologue** in the first person: one soldier talking, in **free verse** with no regular metre or rhyme scheme. The loose, uneven lines (about six to fourteen syllables) follow the rhythm of speech, because the poem began as spoken testimony.",
+       "**Seven quatrains and a final couplet** (30 lines). The four-line stanzas suggest a soldier’s sense of order and routine, but the last stanza is only two lines: the leftover, the part that does not fit, **the remains**.",
+       "**Two halves, split by a volta at line 17:** lines 1–16 tell the shooting (a few seconds); lines 17–30 tell the aftermath (weeks, months, the rest of his life). The cliché that opens line 17 should end the story; the word after the comma reopens it.",
+       "**Enjambment across stanza breaks** (after lines 8, 12, 20, 24 and 28): sentences refuse to stay inside their stanzas, as the memory refuses to stay in the past. Only stanzas I and IV end on a full stop before the last line, both at moments when the speaker thinks the matter is settled.",
+       "**Tense and setting:** the whole poem is in the present tense. At first it is the storyteller’s present, used for an anecdote; by the end it is the real present (“here and now”). The setting moves from a street in Iraq to home on leave to the inside of his head.",
+       "**Repetition and circularity:** the refrain of line 4 returns in line 22, the bank returns in line 21, the number of bullets returns in line 23. The poem loops back on itself like an intrusive memory, and ends **without resolution**.",
+       "**Pronouns:** the first half hides in the group (we, us, all three soldiers); the second half has only I, my and me. Shared action becomes **private guilt**."
+     ]},
+    {"kind": "text", "title": "Lexis: semantic fields",
+     "paras": [
+       "**Military:** patrols, rounds, opening fire, and the soldiers’ terms for holding and clearing a position (“dug in”, “flush”). War language invades his description of his own mind.",
+       "**Colloquial and slang:** “legs it”, fillers and hedges, mates, clichés such as “End of story”. An authentic voice, and a man without words for what he did.",
+       "**The body and violence:** blood, guts, a body “inside out”, a man torn apart. Graphic, physical and impossible to ignore.",
+       "**Memory and the mind:** blinking, sleep, dreams, his head, closing his eyes. The second half moves inside him.",
+       "**Uncertainty:** probably, possibly, vague pronouns and hedges. Nothing in the poem can be pinned down except the guilt."
+     ]},
+    {"kind": "text", "title": "Themes",
+     "paras": [
+       "**The effects of conflict on the individual:** the killing takes seconds, the trauma lasts a lifetime (“End of story”, “here and now”).",
+       "**Guilt and responsibility:** shared in the act (“somebody else”), carried alone afterwards (“bloody hands”).",
+       "**Memory and PTSD:** flashbacks, nightmares and self-medication (“blink”, “Sleep”, “flush”).",
+       "**Dehumanisation:** the looter is labelled, counted and carted away (“looters”, “dozen”, “tosses”); the soldiers are interchangeable, like cards.",
+       "**Power:** a soldier holds the power of life and death for a split second; afterwards the dead man holds power over the soldier’s mind (“dug in”).",
+       "**Moral uncertainty in war:** “probably armed, possibly not”. War gives no clear answers, only doubt."
+     ]},
+    {"kind": "text", "title": "Compare with",
+     "paras": [
+       "**War Photographer** (Duffy): both men are haunted by the image of a dead man after returning home, and both feel guilt about their part in it. Duffy uses a controlled third-person voice and a strict rhyme scheme; Armitage gives the soldier’s own voice in loose free verse.",
+       "**Bayonet Charge** (Hughes): both show a soldier acting in a split second with no time to think. Hughes stays inside the moment of terror; Armitage spends half his poem on the aftermath. Both strip away the idea of glorious, patriotic war.",
+       "**Exposure** (Owen): soldiers damaged mentally as much as physically, told in the present tense in a soldier’s voice. Owen’s men suffer while waiting for battle; Armitage’s soldier suffers long after it.",
+       "**Poppies** (Weir): conflict’s effect on someone at home, and memories that will not let go. Weir’s mother grieves for a son who has left; Armitage’s soldier is guilty about a man he killed.",
+       "**Kamikaze** (Garland): one decision made in a moment of war has lifelong consequences. Garland’s pilot chooses not to kill and is shunned; Armitage’s soldier kills and is haunted.",
+       "**The Charge of the Light Brigade** (Tennyson): a powerful contrast. Tennyson celebrates soldiers’ glory for a public audience; Armitage shows the private, unglamorous damage war does to one man’s mind."
+     ]},
+    {"kind": "table", "title": "Quotes to memorise", "key": false,
+     "intro": "Short, embedded quotations score best: examiners reward precise references, not long ones.",
+     "columns": ["Quote", "Technique", "What to say about it"],
+     "rows": [
+       ["“probably armed, possibly not”", "Ambiguity, refrain (lines 4 and 22)", "War or murder? The doubt is the wound, so it repeats."],
+       ["“legs it”", "Slang", "An authentic soldier’s voice; horror told casually."],
+       ["“somebody else”", "Repetition, vague pronoun", "Sharing out the blame; sounds defensive."],
+       ["“inside out”", "Colloquial understatement", "No language for what he saw."],
+       ["“tosses”", "Verb choice, black humour", "A body treated as rubbish."],
+       ["“End of story”", "Volta, cliché", "The story should end here; it does not."],
+       ["“blood-shadow”", "Neologism", "A stain that stays, like guilt."],
+       ["“flush”", "Military metaphor", "Drink and drugs cannot clear the enemy from his mind."],
+       ["“dug in” · “enemy lines”", "Extended military metaphor", "The war continues inside him."],
+       ["“here and now”", "Idiom, present tense", "The trauma is current, not past."],
+       ["“bloody hands”", "Pun, allusion to Macbeth", "Guilt he will carry for ever."]
+     ]}
+  ],
+  "thesis": "Armitage presents conflict as something that does not end when the shooting stops: the soldier’s casual anecdote collapses at its centre with “End of story”, and the unanswerable doubt of “probably armed, possibly not” leaves the dead man “dug in” inside his mind, so that the real cost of war is the guilt he carries home in his “bloody hands”."
+}

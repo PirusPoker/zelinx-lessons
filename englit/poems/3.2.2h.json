@@ -1,0 +1,353 @@
+{
+  "code": "3.2.2h",
+  "title": "Bayonet Charge",
+  "poet": "Ted Hughes",
+  "eyebrow": "AQA Power and Conflict · Poem 8 of 15",
+  "context": "published 1957 in The Hawk in the Rain",
+  "publicDomain": false,
+  "categories": [
+    {"id": "language", "label": "Language & imagery", "hue": "yellow"},
+    {"id": "instinct", "label": "Body, fear & instinct", "hue": "pink"},
+    {"id": "nature", "label": "Nature & the hare", "hue": "green"},
+    {"id": "patriotism", "label": "Patriotism & ideals", "hue": "blue"},
+    {"id": "machine", "label": "Time & the war machine", "hue": "purple"},
+    {"id": "sound", "label": "Sound & silence", "hue": "orange"},
+    {"id": "structure", "label": "Form, syntax & pace", "hue": "lilac"}
+  ],
+  "meter": {
+    "name": "Free verse",
+    "explain": "**No regular metre and no rhyme scheme.** The lines are long and uneven and crowded with heavy stresses and hard consonants, so there is no steady beat to settle into: the rhythm lurches like a man running over ploughed ground. Even the first word is a **dactyl** (SUD-den-ly) that lunges forward on a stress, and heavy **spondees** (two stresses side by side) slow the first stanza down like mud. The poem ends on a **trochee and a dactyl** (TOUCH-y DY-na-mite): two bursts of stress that explode and fall away.",
+    "feet": [
+      {"name": "Trochee", "marks": "/ –", "say": "DUM-da"},
+      {"name": "Dactyl", "marks": "/ – –", "say": "DUM-da-da"},
+      {"name": "Spondee", "marks": "/ /", "say": "DUM-DUM"}
+    ],
+    "example": {"stress": "/-|/--", "syl": ["touch", "~y", "dy", "~na", "~mite"]}
+  },
+  "stanzas": [
+    {
+      "label": "I",
+      "summary": "Waking as if from sleep into a charge already under way, the soldier stumbles across a ploughed field towards a hedge full of rifle fire, and the patriotism he once felt sweats out of him.",
+      "rhythm": "Long, heavy lines with no regular beat. No full stop in all eight lines: dashes, commas, a semicolon and enjambment keep it running, and it ends on a comma and a dash, out of breath.",
+      "lines": [{"n": 1}, {"n": 2}, {"n": 3}, {"n": 4}, {"n": 5}, {"n": 6}, {"n": 7}, {"n": 8}]
+    },
+    {
+      "label": "II",
+      "summary": "He almost stops in confusion and wonders what huge, cold mechanism has put him here; he runs on like a sleepwalker looking for a reason, then freezes mid-stride like a statue.",
+      "rhythm": "The pace drops: a dash, long looping clauses and the poem’s only question. The line break in the middle of the statue simile suspends the reader; the first full stop of the poem comes in line 15, and the next word restarts the run.",
+      "lines": [{"n": 9}, {"n": 10}, {"n": 11}, {"n": 12}, {"n": 13}, {"n": 14}, {"n": 15}]
+    },
+    {
+      "label": "III",
+      "summary": "Bullets tear up the furrows and flush out a hare that writhes in silent agony; the soldier charges past it with his bayonet, dropping every ideal he was taught as pure terror drives him on.",
+      "rhythm": "The sentence runs over the stanza break and speed returns. The hare’s three lines end on a full stop; then one long, breathless sentence carries the charge to a short final line with no main verb.",
+      "lines": [{"n": 16}, {"n": 17}, {"n": 18}, {"n": 19}, {"n": 20}, {"n": 21}, {"n": 22}, {"n": 23}]
+    }
+  ],
+  "notes": [
+    {"id": "n1", "line": 1, "phrase": "Suddenly", "occurrence": 1, "cat": "structure", "second": false,
+     "tech": "In medias res · adverb as the first word",
+     "body": "The poem starts **in the middle of the action**. There is no build-up, no orders and no explanation: the first word throws the reader into the charge as abruptly as the soldier is thrown into it. We share his **disorientation** from the start, and we never learn where he is, which war it is or what happens to him.",
+     "key": true, "side": "left"},
+
+    {"id": "n2", "line": 1, "phrase": "awoke", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Verb choice · imagery of sleep and nightmare",
+     "body": "He **wakes into** the charge rather than out of a nightmare: the reality is worse than a bad dream. It suggests he had been in a kind of **trance** until now, perhaps sleepwalking into war on the strength of other people’s speeches and posters. Only under fire does he become fully aware of where he is.",
+     "key": false, "side": "right"},
+
+    {"id": "n3", "line": 1, "phrase": "raw", "occurrence": 1, "cat": "instinct", "second": false,
+     "tech": "Repetition across the line break · double meaning",
+     "body": "The word ends line 1 and is repeated straight away in line 2, so the line break cannot stop the sentence. Raw has two meanings: his skin is **chafed and sore**, and he is a **raw recruit**, young and untested. The dash before it is like a gasp for breath.",
+     "key": false, "side": "left"},
+
+    {"id": "n4", "line": 2, "phrase": "raw", "occurrence": 1, "cat": "instinct", "second": false,
+     "tech": "Compound adjective · physical discomfort",
+     "body": "Now the word is part of a compound adjective for his uniform: its rough seams rub him raw, the cloth is hot and he is soaked in sweat. The uniform, the **symbol of the army and the nation**, is not glorious; it hurts him. Hughes keeps us inside the soldier’s **body**, not his thoughts.",
+     "key": false, "side": "right"},
+
+    {"id": "n5", "line": 3, "phrase": "green hedge", "occurrence": 1, "cat": "nature", "second": false,
+     "tech": "Colour imagery · setting",
+     "body": "His target is an ordinary field and hedge: green suggests **life, nature and peace**. But the next line reveals that the hedge is flashing with enemy rifle fire. Nature has been **turned into a weapon**, and the countryside is now a killing ground. Stumbling over the clods of a ploughed field, he is fighting the land itself.",
+     "key": false, "side": "left"},
+
+    {"id": "n6", "line": 5, "phrase": "smacking", "occurrence": 1, "cat": "sound", "second": false,
+     "tech": "Onomatopoeia · harsh consonants",
+     "body": "The bullets make a sharp, slapping noise as they pass him, so the **onomatopoeia** puts the reader within earshot of the gunfire. The hard ck sound cracks like a shot. It is an almost everyday, playground verb for something deadly, which makes it more shocking.",
+     "key": false, "side": "right"},
+
+    {"id": "n7", "line": 5, "phrase": "belly", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Personification · violent metaphor",
+     "body": "The air is given a body, and the bullets rip its belly out. The violence is so intense that **even the air is wounded**. The belly is the softest, most vulnerable part of a body, and just where a bayonet would strike: the image **foreshadows** what the soldier is about to do, and what could be done to him.",
+     "key": true, "side": "left"},
+
+    {"id": "n8", "line": 6, "phrase": "lugged", "occurrence": 1, "cat": "instinct", "second": false,
+     "tech": "Verb choice",
+     "body": "To lug something is to drag it with effort, like a heavy bag. He does not brandish his rifle like a hero on a recruiting poster; he **hauls it clumsily** as a burden. The weapon that should make him powerful is weighing him down.",
+     "key": false, "side": "right"},
+
+    {"id": "n9", "line": 6, "phrase": "numb", "occurrence": 1, "cat": "machine", "second": false,
+     "tech": "Simile · man and weapon merge",
+     "body": "The rifle is compared to a smashed arm: numb, useless, dead weight. The weapon has become a **broken part of his own body**, which suggests he is turning into an instrument of war. Numb also means he can no longer feel: **shock** has shut down his senses, and perhaps his conscience too.",
+     "key": false, "side": "left"},
+
+    {"id": "n10", "line": 7, "phrase": "patriotic tear", "occurrence": 1, "cat": "patriotism", "second": false,
+     "tech": "Past perfect tense · patriotism",
+     "body": "The tear of pride he once shed (at a recruiting rally, perhaps, or saying goodbye) had filled his eye **in the past**: the past perfect tense places his patriotism **before** the charge, as something already over. Patriotism belongs to speeches and parades at home; it has no place here. In the next line the tear is transformed.",
+     "key": true, "side": "right"},
+
+    {"id": "n11", "line": 8, "phrase": "molten iron", "occurrence": 1, "cat": "patriotism", "second": false,
+     "tech": "Simile · heat imagery · transformation",
+     "body": "The tear has become sweat pouring from the centre of his chest, where the heart is and where patriotism should live. Molten iron is **unbearably hot and heavy**, and it is what weapons are forged from: his idealism is being **melted down** and re-made into something hard and deadly. Patriotic feeling has turned into pure physical pain.",
+     "key": false, "side": "left"},
+
+    {"id": "n12", "line": 8, "phrase": "molten iron", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Punctuation · a stanza with no full stop",
+     "body": "Stanza I is one breathless sentence of eight lines held together by dashes, commas and enjambment, and it ends on a comma and a dash rather than a full stop. The thought is **cut off mid-flow**, as if the soldier’s breath, or his mind, has given out.",
+     "key": false, "side": "right"},
+
+    {"id": "n13", "line": 9, "phrase": "bewilderment", "occurrence": 1, "cat": "instinct", "second": false,
+     "tech": "Abstract noun · from body to mind",
+     "body": "For the first time the soldier stops being only a body and starts to **think**, and his first thought is total confusion. He almost stops running: thinking is dangerous in a charge. The long, abstract word slows the pace after the short, physical verbs of stanza I.",
+     "key": false, "side": "left"},
+
+    {"id": "n14", "line": 9, "phrase": "bewilderment", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Turning point · dash",
+     "body": "This is the poem’s **turning point**: the action freezes so the mind can catch up. The line ends on a dash, like a held breath, and the shorter middle stanza becomes a **slow-motion moment** inside the charge, the way people in extreme danger say time seems to stretch.",
+     "key": false, "side": "right"},
+
+    {"id": "n15", "line": 10, "phrase": "cold clockwork", "occurrence": 1, "cat": "machine", "second": false,
+     "tech": "Metaphor · the war machine",
+     "body": "He wonders what vast **mechanism** has put him here: a clockwork run by fate (the stars) and by governments (the nations). War is a **cold, impersonal machine** that turns men like cogs, and cold shows it has no feeling for him at all. The individual is powerless against forces far bigger than himself, which challenges the idea that soldiers freely choose to fight.",
+     "key": true, "side": "left"},
+
+    {"id": "n16", "line": 10, "phrase": "cold clockwork", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Plosive alliteration",
+     "body": "The repeated hard c and k sounds click like the **ticking of a clock**. The precise, mechanical sound contrasts with the messy, panicking man: the machine keeps perfect time while he stands still.",
+     "key": false, "side": "right"},
+
+    {"id": "n17", "line": 11, "phrase": "hand pointing", "occurrence": 1, "cat": "machine", "second": false,
+     "tech": "Metaphor · pun",
+     "body": "He pictures himself as the **hand of a clock** pointing at one second in history: a tiny moving part of the war machine, with no say in where it points. Hand also means a worker, as in a farmhand: he is a **labourer** doing the nation’s work, not a hero. Second is a pun too: a moment in time, and the second hand of a clock.",
+     "key": false, "side": "left"},
+
+    {"id": "n18", "line": 11, "phrase": "hand pointing", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Rhetorical question · the only question",
+     "body": "The question runs over the line break from line 10 and is the only question in the poem. It **gets no answer**: straight after the question mark he is running again. Hughes suggests that in battle there is no time to understand, and that the soldier will never know why he is there.",
+     "key": false, "side": "right"},
+
+    {"id": "n19", "line": 11, "phrase": "running", "occurrence": 1, "cat": "instinct", "second": false,
+     "tech": "Repetition · instinct over thought",
+     "body": "The verb returns from line 1, and again in line 14, like a pulse. As soon as thought fails, **instinct takes over** and his legs carry on without him. He was moving before the poem began and is moving when it ends; the repetition makes the running feel endless, mechanical and pointless.",
+     "key": false, "side": "left"},
+
+    {"id": "n20", "line": 12, "phrase": "dark", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Simile · confusion",
+     "body": "He runs like a man who has leapt out of bed in the dark, half-awake and **panicking**, not knowing what woke him. The simile links back to “awoke” in line 1: the charge is a **nightmare**. In the next line he listens between his own footsteps for a reason to keep going, and hears none.",
+     "key": false, "side": "right"},
+
+    {"id": "n21", "line": 14, "phrase": "still running", "occurrence": 1, "cat": "language", "second": false,
+     "tech": "Pun · paradox",
+     "body": "Still has two meanings at once: he is **continuing** to run, yet he is also **motionless**, because in the same line his foot freezes in the air. The paradox captures the strange moment when time has stopped but the body carries on.",
+     "key": false, "side": "left"},
+
+    {"id": "n22", "line": 15, "phrase": "Statuary", "occurrence": 1, "cat": "machine", "second": false,
+     "tech": "Simile · enjambment · symbolism",
+     "body": "His foot hangs in mid-stride like a **statue**, and the line break in the middle of the simile leaves the reader hanging too. The pause **freezes time**. Statues also suggest **war memorials**: he is already being turned to stone, which hints at his likely death and at how the nation will later remember him as a hero, not as the terrified man we see.",
+     "key": true, "side": "right"},
+
+    {"id": "n23", "line": 15, "phrase": "Statuary", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Caesura · enjambment over the stanza break",
+     "body": "After the first full stop in the poem, halfway through line 15, the word Then restarts the action, and the sentence runs **straight over the stanza break** into stanza III. Bullets ripping into the furrows smash the frozen moment, and the poem is running again.",
+     "key": false, "side": "left"},
+
+    {"id": "n24", "line": 16, "phrase": "yellow hare", "occurrence": 1, "cat": "nature", "second": false,
+     "tech": "Symbolism · colour · simile",
+     "body": "The bullets throw up a hare from the furrows, rolling like a flame. It is an **innocent victim**: nature, which has no side in the war, is destroyed by it. It also **mirrors the soldier**: both are driven into the open by gunfire, and both panic. Yellow is the colour of fire, but it is also linked to **cowardice**, perhaps hinting at the fear the soldier feels but cannot admit.",
+     "key": true, "side": "right"},
+
+    {"id": "n25", "line": 16, "phrase": "yellow hare", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Shift of focus",
+     "body": "The poem cuts suddenly from the man to an animal, like a camera swinging away. For three lines the hare takes over and the soldier disappears. Hughes, famous for poems about animals and the **violence of nature**, puts the true horror of the war into a creature that does not know what a nation is.",
+     "key": false, "side": "left"},
+
+    {"id": "n26", "line": 17, "phrase": "threshing circle", "occurrence": 1, "cat": "nature", "second": false,
+     "tech": "Agricultural imagery · symbolism",
+     "body": "The hare thrashes round and round in agony. Threshing is a **farming** word for beating grain from straw: the farmland that should feed people has become a place of slaughter. The circle suggests **going nowhere**, like the soldier who has run all this way and is still heading for the same hedge.",
+     "key": false, "side": "right"},
+
+    {"id": "n27", "line": 18, "phrase": "Open silent", "occurrence": 1, "cat": "nature", "second": false,
+     "tech": "Enjambment · silent scream",
+     "body": "Its mouth is wide open, held across the line break, but **no sound comes out**: a silent scream, while its eyes bulge with terror. The suffering is **beyond words**. The hare cannot speak for itself, just as the soldier never speaks in the poem; the voiceless victims are the ones who pay for war.",
+     "key": true, "side": "left"},
+
+    {"id": "n28", "line": 18, "phrase": "Open silent", "occurrence": 1, "cat": "sound", "second": true,
+     "tech": "Contrast of noise and silence",
+     "body": "Everywhere else the poem is loud: slapping bullets, rifle fire, a yelling alarm, crackling air. This sudden silence makes the hare’s agony stand out, and the **full stop** at the end of the line gives it a moment of stillness before the charge resumes.",
+     "key": false, "side": "right"},
+
+    {"id": "n29", "line": 19, "phrase": "green hedge", "occurrence": 1, "cat": "instinct", "second": false,
+     "tech": "Repetition · instinct over compassion",
+     "body": "The hedge from line 3 returns: his target has not changed and he has hardly moved. He plunges past the dying hare with his bayonet **without stopping to pity it**: survival leaves no room for feeling. The repetition also shows how short the charge really is. The whole poem lasts only seconds.",
+     "key": false, "side": "left"},
+
+    {"id": "n30", "line": 20, "phrase": "King, honour, human dignity, etcetera", "occurrence": 1, "cat": "patriotism", "second": false,
+     "tech": "Asyndetic list · abstract nouns",
+     "body": "The great ideals that sent him to war (loyalty to the monarch, personal honour, the worth of a human being) are listed and then thrown away. Hughes **undercuts** the grand abstract nouns: they mean nothing to a man running towards bullets. The list slides from **King** down to a shrug, a fall from the grand to the empty.",
+     "key": true, "side": "right"},
+
+    {"id": "n31", "line": 20, "phrase": "etcetera", "occurrence": 1, "cat": "language", "second": true,
+     "tech": "Dismissive word choice · tone",
+     "body": "The word means and so on. Ending the list like this is **contemptuous**: the ideals are interchangeable slogans, not even worth finishing. Even human dignity is lost in the charge, because the soldier has been reduced to an animal running for its life, like the hare.",
+     "key": false, "side": "left"},
+
+    {"id": "n32", "line": 21, "phrase": "luxuries", "occurrence": 1, "cat": "patriotism", "second": false,
+     "tech": "Simile · ideals as possessions",
+     "body": "The ideals are dropped like luxuries: things you can only afford in peace and safety. In a crisis you throw away anything you do not need to survive, as a running soldier might throw off heavy kit. Patriotism is shown to be a **comfort for those at home**, not something that helps a man under fire.",
+     "key": false, "side": "right"},
+
+    {"id": "n33", "line": 23, "phrase": "touchy dynamite", "occurrence": 1, "cat": "instinct", "second": false,
+     "tech": "Metaphor · plosive alliteration",
+     "body": "What drives him at the end is not patriotism or courage but **terror**, and that terror is dynamite: unstable and ready to explode. Touchy means it could go off at the slightest touch. The soldier has become **a weapon himself**, which is exactly what the war machine needed him to be. The hard t and d sounds burst like the charge.",
+     "key": true, "side": "left"},
+
+    {"id": "n34", "line": 23, "phrase": "touchy dynamite", "occurrence": 1, "cat": "structure", "second": true,
+     "tech": "Short final line · no main verb · open ending",
+     "body": "The final line is the **shortest in the poem** and has no verb of its own: grammar breaks down as thought gives way to fear. The poem stops mid-charge. We never learn whether he reaches the hedge or dies on the way; he is **still running** when we leave him, like every soldier in every charge.",
+     "key": false, "side": "right"}
+  ],
+  "sections": [
+    {"kind": "table", "title": "Three stanzas, three speeds", "key": true,
+     "intro": "Hughes shapes the poem like the charge itself: run, freeze, run. Learn the pattern and you have a ready-made structure paragraph.",
+     "columns": ["", "I · Motion (ll.1–8)", "II · Suspension (ll.9–15)", "III · Instinct (ll.16–23)"],
+     "rows": [
+       ["What happens", "He wakes into the charge and stumbles towards the hedge under fire", "He almost stops, asks why he is there, and freezes mid-stride", "A hare writhes in agony; he charges past it, dropping his ideals"],
+       ["Pace", "Fast and breathless: no full stop", "Slow motion: a dash, a question, a frozen foot", "Explodes back into speed; ends abruptly"],
+       ["He is", "A body in pain", "A mind asking questions", "A weapon driven by terror"],
+       ["Key words", "“Suddenly” · “molten iron”", "“cold clockwork” · “Statuary”", "“yellow hare” · “touchy dynamite”"]
+     ]},
+    {"kind": "chips", "title": "From patriotism to terror", "cat": "patriotism", "key": true,
+     "chips": [
+       {"text": "patriotic tear", "sub": "l.7"},
+       {"text": "molten iron", "sub": "l.8"},
+       {"text": "bewilderment", "sub": "l.9"},
+       {"text": "King, honour, human dignity, etcetera", "sub": "l.20"},
+       {"text": "luxuries", "sub": "l.21"},
+       {"text": "touchy dynamite", "sub": "l.23"}
+     ],
+     "after": "Follow what happens to the reasons he went to war: a tear of pride melts into sweat, confusion replaces conviction, the ideals are dropped like unwanted baggage, and only **terror** is left. Quoting this journey is the quickest way into a question on **patriotism** or **the reality of war**."},
+    {"kind": "chips", "title": "Man into machine", "cat": "machine",
+     "chips": [
+       {"text": "lugged", "sub": "l.6"},
+       {"text": "numb", "sub": "l.6"},
+       {"text": "cold clockwork", "sub": "l.10"},
+       {"text": "hand pointing", "sub": "l.11"},
+       {"text": "Statuary", "sub": "l.15"},
+       {"text": "touchy dynamite", "sub": "l.23"}
+     ],
+     "after": "Step by step the soldier stops being a person: his rifle is a dead limb, he is a part in a clock, then a statue, and finally an explosive. Hughes shows war turning **human beings into instruments**."},
+    {"kind": "table", "title": "The soldier and the hare", "key": false,
+     "intro": "The hare is the soldier’s mirror image. Use the comparison to show that war reduces a man to a frightened animal.",
+     "columns": ["", "The hare", "The soldier"],
+     "rows": [
+       ["Driven out by", "Bullets tearing up the furrows", "Orders, the nation and the clockwork of war"],
+       ["Movement", "Rolls, crawls, goes round in circles", "Stumbles, freezes, plunges on"],
+       ["Voice", "Mouth open, but silent", "Never speaks in the whole poem"],
+       ["Feeling", "Agony; eyes bulging with fear", "Terror; numbness"],
+       ["What it shows", "Innocent nature destroyed by war", "A man reduced to animal instinct"]
+     ]},
+    {"kind": "techniques", "title": "Every technique in the poem",
+     "rows": [
+       {"group": "Form & structure", "tech": "Free verse", "what": "No regular metre or rhyme scheme", "example": "Whole poem", "effect": "Chaotic and unpredictable, like the charge"},
+       {"group": "Form & structure", "tech": "In medias res", "what": "Starting in the middle of the action", "example": "“Suddenly” (1)", "effect": "No preparation for him or for us"},
+       {"group": "Form & structure", "tech": "Three-part structure", "what": "Stanzas of 8, 7 and 8 lines", "example": "Run (I), freeze (II), run (III)", "effect": "Mirrors the charge itself"},
+       {"group": "Form & structure", "tech": "Third-person narrator", "what": "An unnamed he, never given a voice", "example": "Whole poem", "effect": "An everyman: any soldier in any war"},
+       {"group": "Form & structure", "tech": "Enjambment across a stanza break", "what": "A sentence running from one stanza into the next", "example": "Lines 15–16", "effect": "Gunfire smashes the frozen moment"},
+       {"group": "Form & structure", "tech": "Structural repetition", "what": "A detail that returns later", "example": "“green hedge” (3, 19)", "effect": "He has barely moved; the goal is unchanged"},
+       {"group": "Form & structure", "tech": "Open ending", "what": "The poem stops without resolution", "example": "Line 23", "effect": "We never learn if he survives"},
+       {"group": "Syntax & punctuation", "tech": "Dashes", "what": "Sudden breaks inside a sentence", "example": "Lines 1, 5, 8, 9", "effect": "Breathless; thoughts cut off"},
+       {"group": "Syntax & punctuation", "tech": "Long sentences", "what": "One sentence stretched over many lines", "example": "Stanza I (no full stop)", "effect": "Unstoppable, panicked momentum"},
+       {"group": "Syntax & punctuation", "tech": "Enjambment", "what": "A sentence running over a line break", "example": "“raw” (1–2), “Statuary” (14–15)", "effect": "Speed; the reader is left hanging"},
+       {"group": "Syntax & punctuation", "tech": "Caesura", "what": "A strong pause in the middle of a line", "example": "Lines 11 and 15", "effect": "Freezes the moment, then restarts the run"},
+       {"group": "Syntax & punctuation", "tech": "Rhetorical question", "what": "A question that gets no answer", "example": "“cold clockwork” (10–11)", "effect": "He cannot understand why he is there"},
+       {"group": "Syntax & punctuation", "tech": "Past perfect tense", "what": "An action already over in the past", "example": "“patriotic tear” (7)", "effect": "Patriotism belongs to before the charge"},
+       {"group": "Syntax & punctuation", "tech": "Asyndetic list", "what": "A list with no joining conjunctions", "example": "“King, honour, human dignity, etcetera” (20)", "effect": "Ideals reeled off and thrown away"},
+       {"group": "Syntax & punctuation", "tech": "Verbless final line", "what": "A line with no main verb", "example": "“touchy dynamite” (23)", "effect": "Grammar breaks down as fear takes over"},
+       {"group": "Sound", "tech": "Onomatopoeia", "what": "A word that sounds like its meaning", "example": "“smacking” (5)", "effect": "The crack of bullets passing close"},
+       {"group": "Sound", "tech": "Plosive alliteration", "what": "Repeated hard consonants (c, k, t, d)", "example": "“cold clockwork” (10), “touchy dynamite” (23)", "effect": "Ticking machinery; an explosion"},
+       {"group": "Sound", "tech": "Noise and silence", "what": "Sudden quiet in a noisy poem", "example": "“Open silent” (18)", "effect": "The hare’s agony is beyond words"},
+       {"group": "Imagery & lexis", "tech": "Personification", "what": "Giving a thing a human body or feelings", "example": "“belly” (5)", "effect": "Even the air is wounded"},
+       {"group": "Imagery & lexis", "tech": "Simile", "what": "A comparison using like or as", "example": "“numb” (6), “molten iron” (8)", "effect": "Weapon and body merge; patriotism melts"},
+       {"group": "Imagery & lexis", "tech": "Metaphor", "what": "Saying one thing is another", "example": "“hand pointing” (11)", "effect": "He is a tiny part of the war machine"},
+       {"group": "Imagery & lexis", "tech": "Mechanical imagery", "what": "Images of clocks and machines", "example": "“cold clockwork” (10)", "effect": "War as cold and impersonal"},
+       {"group": "Imagery & lexis", "tech": "Pun", "what": "A word with two meanings at once", "example": "“still running” (14)", "effect": "Moving and frozen at the same time"},
+       {"group": "Imagery & lexis", "tech": "Symbolism", "what": "Something that stands for a bigger idea", "example": "“yellow hare” (16)", "effect": "Innocent nature destroyed by war"},
+       {"group": "Imagery & lexis", "tech": "Colour imagery", "what": "Colours used for meaning", "example": "“green hedge” (3), “yellow hare” (16)", "effect": "Life and nature; fire and fear"},
+       {"group": "Imagery & lexis", "tech": "Agricultural imagery", "what": "Words from farming", "example": "“threshing circle” (17)", "effect": "Farmland turned into a killing ground"},
+       {"group": "Imagery & lexis", "tech": "Abstract nouns", "what": "Words for ideas, not things", "example": "“honour”, “human dignity” (20)", "effect": "Grand ideals that mean nothing under fire"},
+       {"group": "Imagery & lexis", "tech": "Dismissive tone", "what": "A shrug in a single word", "example": "“etcetera” (20)", "effect": "Contempt for the slogans of war"},
+       {"group": "Imagery & lexis", "tech": "Semantic field of the body", "what": "Words about the body and pain", "example": "“raw”, “belly”, “numb”", "effect": "War is felt in the body, not the mind"},
+       {"group": "Imagery & lexis", "tech": "Explosive metaphor", "what": "A person described as a weapon", "example": "“touchy dynamite” (23)", "effect": "He has become a weapon of fear"}
+     ]},
+    {"kind": "text", "title": "Context (AO3)",
+     "paras": [
+       "**Ted Hughes** (1930–1998) grew up in Mytholmroyd in the Calder Valley, West Yorkshire, and was **Poet Laureate from 1984 until his death in 1998**. Bayonet Charge appeared in his first collection, **The Hawk in the Rain (1957)**, alongside other poems about the First World War such as Six Young Men.",
+       "**His father, William Hughes**, fought in the First World War, including the disastrous **Gallipoli** campaign of 1915, and survived when most of the men he served with did not. Hughes grew up with his father’s silences and occasional stories, in a community still mourning the young men it had lost.",
+       "Hughes was **not a soldier in the war he describes**: he wrote the poem about forty years later, imagining a charge from the inside. The poem never names a war, but the khaki uniform, rifles and bayonet fit the **First World War**, which is how it is usually read.",
+       "**Bayonet charges:** infantry left their trenches (going over the top) and ran across open ground towards the enemy under rifle and machine-gun fire, with a blade fixed to the end of the rifle for close fighting. Many were cut down before they got near the enemy: nearly 20,000 British soldiers were killed on the first day of the Somme alone (1 July 1916).",
+       "**Propaganda and patriotism:** recruits were urged to join up for King and Country through posters, songs and speeches that promised honour and glory. The list of ideals in line 20 attacks exactly this language.",
+       "Hughes admired **Wilfred Owen**, whose poems, such as Dulce et Decorum Est, attack the old idea that it is glorious to die for your country. Bayonet Charge continues that tradition, but where Owen wrote as a witness, Hughes **imagines**: the soldier is anonymous so that he can stand for anyone.",
+       "**A nature poet:** Hughes is famous for poems about animals and their instinctive violence (Hawk Roosting, The Thought-Fox). Here the soldier is reduced to the same **animal instinct**, and the hare shows the cost of human war falling on the natural world."
+     ]},
+    {"kind": "text", "title": "Form and structure (AO2)",
+     "paras": [
+       "**Free verse:** no rhyme scheme and no regular metre. The lines vary in length and the rhythm lurches, mirroring the **chaos and unpredictability** of a charge.",
+       "**Three stanzas of 8, 7 and 8 lines** that follow the soldier’s experience: **motion** (I), **suspension** (II) and **instinct** (III). The shorter middle stanza is a **pause inside the action**, like a freeze-frame in a film.",
+       "**In medias res:** the poem begins mid-action and ends mid-action. There is no before and no after, only a few seconds of the charge, stretched out.",
+       "**Third person, past tense**, close to the soldier’s body and thoughts but never giving him a name, a rank or a single word of speech. He is an **everyman**.",
+       "**Punctuation controls the pace:** dashes and enjambment in stanza I (no full stop for eight lines), a question and a frozen foot in stanza II, a sentence that runs over the stanza break into III, and a final line with no main verb. The syntax breaks down as fear takes over.",
+       "**Going nowhere:** the green hedge is his target in line 3 and still his target in line 19. For all the running he has hardly moved, and the poem ends with him still charging: the experience is endless, and repeated by every soldier in every war."
+     ]},
+    {"kind": "text", "title": "Lexis: semantic fields",
+     "paras": [
+       "**The body and pain:** raw skin, heavy sweat, a numb rifle like a broken arm, the chest, the foot. War is felt in the body, not the mind.",
+       "**Machines and time:** clockwork, a pointing hand, a second, a statue, dynamite. The soldier is turned into a mechanism and then a weapon.",
+       "**Nature and farming:** field, clods, hedge, furrows, hare, threshing. The countryside becomes a battlefield, and nature becomes a victim.",
+       "**Fire and heat:** molten iron, a flame, dazzling rifle fire, crackling air, dynamite. The charge is a furnace.",
+       "**Abstract ideals:** monarch, honour and dignity, grand nouns that collapse into “etcetera”."
+     ]},
+    {"kind": "text", "title": "Themes",
+     "paras": [
+       "**The reality of war against patriotic ideals:** the ideals are dropped like “luxuries”, and only terror remains.",
+       "**The individual and the war machine:** the soldier is a “hand pointing” in a “cold clockwork” that does not care about him.",
+       "**Instinct and fear:** thought fails (“bewilderment”) and the body takes over; at the end he is driven by “touchy dynamite”.",
+       "**Nature as a victim of human conflict:** the “yellow hare” suffers for a war it knows nothing about.",
+       "**Time:** a few seconds stretched out, then frozen (“Statuary”), then released."
+     ]},
+    {"kind": "text", "title": "Compare with",
+     "paras": [
+       "**Exposure** (Owen): both show the physical reality of war for ordinary soldiers and nature as hostile. Owen’s men wait and freeze, written from experience in the first person plural; Hughes’s soldier runs and burns, imagined in the third person. Both question whether patriotism makes sense.",
+       "**The Charge of the Light Brigade** (Tennyson): two charges. Tennyson stays outside the action and glorifies duty and honour; Hughes goes inside one man’s head and shows honour dropped like a luxury. The strongest pairing for **patriotism and the reality of war**.",
+       "**Remains** (Armitage): both soldiers act on instinct in a split second. Armitage shows the guilt that follows for years; Hughes stays inside the moment itself.",
+       "**Kamikaze** (Garland): both question duty to the nation. Garland’s pilot turns back when memories of nature and home break through; Hughes’s soldier charges on past the dying hare.",
+       "**Storm on the Island** (Heaney): fear and the violence of nature. Heaney describes a storm as a military attack; Hughes shows a military attack destroying nature.",
+       "**War Photographer** (Duffy): the gap between the comfortable ideals of home and the reality of the battlefield."
+     ]},
+    {"kind": "table", "title": "Quotes to memorise", "key": false,
+     "columns": ["Quote", "Technique", "What to say about it"],
+     "rows": [
+       ["“Suddenly”", "In medias res", "No preparation for him or for the reader."],
+       ["“belly”", "Personification", "Even the air is wounded by the bullets."],
+       ["“numb”", "Simile", "The rifle is a broken part of his body."],
+       ["“patriotic tear”", "Past perfect, patriotism", "His ideals belong to before the charge."],
+       ["“molten iron”", "Simile, heat imagery", "Patriotism melts into sweat and pain."],
+       ["“cold clockwork”", "Metaphor, alliteration", "War as a cold, impersonal machine."],
+       ["“hand pointing”", "Metaphor, pun", "He is a tiny part of the machine."],
+       ["“Statuary”", "Simile, enjambment", "Frozen time; a war memorial in the making."],
+       ["“yellow hare”", "Symbolism, colour", "Innocent nature destroyed; mirrors his fear."],
+       ["“King, honour, human dignity, etcetera”", "Asyndetic list, dismissive tone", "Ideals reeled off and thrown away."],
+       ["“luxuries”", "Simile", "Ideals you can only afford in safety."],
+       ["“touchy dynamite”", "Metaphor, plosives", "He has become a weapon driven by terror."]
+     ]}
+  ],
+  "thesis": "Hughes presents war as a cold machine that strips a man of everything he was told to fight for: the soldier’s “patriotic tear” melts into sweat, his ideals are dropped like “luxuries”, and by the end he is no longer a patriot, or even a thinking person, but a weapon powered by “touchy dynamite”."
+}

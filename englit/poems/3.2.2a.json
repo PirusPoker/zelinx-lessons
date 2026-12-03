@@ -1,0 +1,1282 @@
+{
+ "code": "3.2.2a",
+ "title": "Ozymandias",
+ "poet": "Percy Bysshe Shelley",
+ "eyebrow": "AQA Power and Conflict · Poem 1 of 15",
+ "context": "written 1817, published 1818 in The Examiner",
+ "publicDomain": true,
+ "categories": [
+  {
+   "id": "language",
+   "label": "Language & imagery",
+   "hue": "yellow"
+  },
+  {
+   "id": "time",
+   "label": "Time, decay & nature",
+   "hue": "pink"
+  },
+  {
+   "id": "art",
+   "label": "Art & the sculptor",
+   "hue": "green"
+  },
+  {
+   "id": "sound",
+   "label": "Sound & rhyme",
+   "hue": "blue"
+  },
+  {
+   "id": "power",
+   "label": "Power & pride",
+   "hue": "orange"
+  },
+  {
+   "id": "syntax",
+   "label": "Narration & syntax",
+   "hue": "purple"
+  },
+  {
+   "id": "meter",
+   "label": "Sonnet form & metre",
+   "hue": "lilac"
+  }
+ ],
+ "meter": {
+  "name": "Iambic pentameter",
+  "explain": "Five feet per line, each an **iamb** (da-DUM): the steady, ordered rhythm of the sonnet. But Shelley keeps cracking it: lines open with **trochees** (stress first), **spondees** pile up heavy stresses, and line 10 has an extra syllable. The metre, like the statue, is broken in places.",
+  "feet": [
+   {
+    "name": "Iamb",
+    "marks": "– /",
+    "say": "da-DUM"
+   },
+   {
+    "name": "Trochee",
+    "marks": "/ –",
+    "say": "DUM-da"
+   },
+   {
+    "name": "Spondee",
+    "marks": "/ /",
+    "say": "DUM-DUM"
+   },
+   {
+    "name": "Anapest",
+    "marks": "– – /",
+    "say": "da-da-DUM"
+   }
+  ],
+  "example": {
+   "stress": "-/|-/|-/|-/|-/",
+   "syl": [
+    "And",
+    "wrin",
+    "~kled",
+    "lip,",
+    "and",
+    "sneer",
+    "of",
+    "cold",
+    "com",
+    "~mand"
+   ]
+  }
+ },
+ "stanzas": [
+  {
+   "label": "Octave",
+   "summary": "A traveller describes a ruined statue in the desert: two legs, a half-buried face, and the sculptor’s skill.",
+   "rhythm": "Iambic pentameter, but rarely smooth. Trochees jolt the start of lines 3 and 6 (STAND, TELL) and spondees weigh down “Two vast” and “Half sunk”. Line 5, the king’s “cold command”, runs in five perfectly even iambs: his control survives only in the stone.",
+   "lines": [
+    {
+     "n": 1,
+     "text": "I met a traveller from an antique land",
+     "scan": {
+      "syl": [
+       "I",
+       "met",
+       "a",
+       "trav",
+       "~eller",
+       "from",
+       "an",
+       "an",
+       "~tique",
+       "land"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 2,
+     "text": "Who said: Two vast and trunkless legs of stone",
+     "scan": {
+      "syl": [
+       "Who",
+       "said:",
+       "Two",
+       "vast",
+       "and",
+       "trunk",
+       "~less",
+       "legs",
+       "of",
+       "stone"
+      ],
+      "stress": "-/|//|-/|-/|-/"
+     }
+    },
+    {
+     "n": 3,
+     "text": "Stand in the desert. Near them on the sand,",
+     "scan": {
+      "syl": [
+       "Stand",
+       "in",
+       "the",
+       "des",
+       "~ert.",
+       "Near",
+       "them",
+       "on",
+       "the",
+       "sand,"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 4,
+     "text": "Half sunk, a shattered visage lies, whose frown",
+     "scan": {
+      "syl": [
+       "Half",
+       "sunk,",
+       "a",
+       "shat",
+       "~tered",
+       "vis",
+       "~age",
+       "lies,",
+       "whose",
+       "frown"
+      ],
+      "stress": "//|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 5,
+     "text": "And wrinkled lip, and sneer of cold command",
+     "scan": {
+      "syl": [
+       "And",
+       "wrin",
+       "~kled",
+       "lip,",
+       "and",
+       "sneer",
+       "of",
+       "cold",
+       "com",
+       "~mand"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 6,
+     "text": "Tell that its sculptor well those passions read",
+     "scan": {
+      "syl": [
+       "Tell",
+       "that",
+       "its",
+       "sculp",
+       "~tor",
+       "well",
+       "those",
+       "pas",
+       "~sions",
+       "read"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 7,
+     "text": "Which yet survive, stamped on these lifeless things,",
+     "scan": {
+      "syl": [
+       "Which",
+       "yet",
+       "sur",
+       "~vive,",
+       "stamped",
+       "on",
+       "these",
+       "life",
+       "~less",
+       "things,"
+      ],
+      "stress": "-/|-/|/-|-/|-/"
+     }
+    },
+    {
+     "n": 8,
+     "text": "The hand that mocked them and the heart that fed;",
+     "scan": {
+      "syl": [
+       "The",
+       "hand",
+       "that",
+       "mocked",
+       "them",
+       "and",
+       "the",
+       "heart",
+       "that",
+       "fed;"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Sestet",
+   "summary": "The pedestal’s proud inscription is answered by nothing but empty, endless sand.",
+   "rhythm": "Line 10 bulges to 11 syllables with the king’s name and title. Line 11 opens with a barked trochee (LOOK). After the full stop in line 12 the sentence spills over the line break, and the spondee “stretch far” slows the last line to a standstill.",
+   "lines": [
+    {
+     "n": 9,
+     "text": "And on the pedestal these words appear:",
+     "scan": {
+      "syl": [
+       "And",
+       "on",
+       "the",
+       "ped",
+       "~es",
+       "~tal",
+       "these",
+       "words",
+       "ap",
+       "~pear:"
+      ],
+      "stress": "-/|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 10,
+     "text": "‘My name is Ozymandias, king of kings:",
+     "scan": {
+      "syl": [
+       "‘My",
+       "name",
+       "is",
+       "Oz",
+       "~y",
+       "~man",
+       "~di",
+       "~as,",
+       "king",
+       "of",
+       "kings:"
+      ],
+      "stress": "-/|-/|-/|--/|-/"
+     }
+    },
+    {
+     "n": 11,
+     "text": "Look on my works, ye Mighty, and despair!’",
+     "scan": {
+      "syl": [
+       "Look",
+       "on",
+       "my",
+       "works,",
+       "ye",
+       "Migh",
+       "~ty,",
+       "and",
+       "de",
+       "~spair!’"
+      ],
+      "stress": "/-|-/|-/|-/|-/"
+     }
+    },
+    {
+     "n": 12,
+     "text": "Nothing beside remains. Round the decay",
+     "scan": {
+      "syl": [
+       "Noth",
+       "~ing",
+       "be",
+       "~side",
+       "re",
+       "~mains.",
+       "Round",
+       "the",
+       "de",
+       "~cay"
+      ],
+      "stress": "/-|-/|-/|/-|-/"
+     }
+    },
+    {
+     "n": 13,
+     "text": "Of that colossal wreck, boundless and bare,",
+     "scan": {
+      "syl": [
+       "Of",
+       "that",
+       "co",
+       "~los",
+       "~sal",
+       "wreck,",
+       "bound",
+       "~less",
+       "and",
+       "bare,"
+      ],
+      "stress": "-/|-/|-/|/-|-/"
+     }
+    },
+    {
+     "n": 14,
+     "text": "The lone and level sands stretch far away.",
+     "scan": {
+      "syl": [
+       "The",
+       "lone",
+       "and",
+       "lev",
+       "~el",
+       "sands",
+       "stretch",
+       "far",
+       "a",
+       "~way."
+      ],
+      "stress": "-/|-/|-/|//|-/"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1",
+   "line": 1,
+   "phrase": "I met a traveller",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Frame narrative · first person · anecdote",
+   "body": "The poem opens like a casual travel story, not a royal portrait. Shelley’s “I” never saw the statue: he only **met** someone who did. The king reaches us through layers of retelling (poet → traveller → sculptor → inscription), so his power has shrunk to **hearsay**.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n2",
+   "line": 1,
+   "phrase": "antique land",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Archaic adjective · vague setting",
+   "body": "“antique” = ancient. The land is never named: Egypt is implied, but the vagueness makes it any empire at any time. A timeless warning, not a history lesson.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n3",
+   "line": 1,
+   "phrase": "traveller",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Iambic pentameter · elision",
+   "body": "TRAV-’ller: the word is squeezed to two syllables so the line keeps five even da-DUM beats. The poem starts calm and conversational before the ruin appears.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n4",
+   "line": 2,
+   "phrase": "Who said",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Reported speech · colon",
+   "body": "The colon hands the poem to a second voice, and nothing marks where that voice stops: the traveller is still talking at the last word. Almost everything we learn about the king is second-hand, from a stranger.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n5",
+   "line": 2,
+   "phrase": "Two vast and trunkless legs of stone",
+   "occurrence": 1,
+   "cat": "time",
+   "second": false,
+   "tech": "Juxtaposition · adjectives · fragment",
+   "body": "“vast” (huge) next to “trunkless” (no body): **size without substance**. The first thing we see is what is missing. “stone” should last for ever, yet even stone has broken: time defeats the hardest material and the hardest ruler.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n6",
+   "line": 2,
+   "phrase": "Two vast",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Spondee",
+   "body": "TWO VAST = two stresses side by side. The heavy beat makes the legs feel enormous and slows the line down as we take in their size.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n7",
+   "line": 3,
+   "phrase": "Stand",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Trochaic inversion",
+   "body": "STAND in = / –: the line starts on a stress instead of the usual da-DUM. The legs still stand upright, the last proud gesture left, but they stand on their own.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n8",
+   "line": 3,
+   "phrase": "desert.",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Caesura · pause",
+   "body": "The full stop halts the line after four words: a gap in the traveller’s speech, like a gap in the ruins or the silence of the empty desert. The description itself is broken into fragments.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n9",
+   "line": 3,
+   "phrase": "on the sand,",
+   "occurrence": 1,
+   "cat": "time",
+   "second": false,
+   "tech": "Symbolism · setting",
+   "body": "Sand = time (the hourglass) and erosion: rock ground down to dust. The desert frames the statue at the start and swallows it at the end (“The lone and level sands”, line 14). Nature is the real ruler here.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n10",
+   "line": 4,
+   "phrase": "Half sunk",
+   "occurrence": 1,
+   "cat": "time",
+   "second": false,
+   "tech": "Spondee · verb of process",
+   "body": "HALF SUNK = two heavy stresses. He is only “Half” buried so far: the sand is still burying him and the process is not finished. Time is still at work on the king.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n11",
+   "line": 4,
+   "phrase": "shattered visage",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Violent adjective · elevated noun",
+   "body": "“visage” is a grand, formal word for a face, fit for a king; “shattered” smashes it. The language of royalty is broken in the same phrase. Time has done to him what he did to others.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n12",
+   "line": 4,
+   "phrase": "frown",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Half-rhyme · hybrid rhyme scheme",
+   "body": "stone / frown nearly rhyme but don’t. The whole poem rhymes ABABACDCEDEFEF: **neither Petrarchan nor Shakespearean**, and the patterns keep slipping and overlapping. The sonnet is as eroded and broken as the statue.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n13",
+   "line": 5,
+   "phrase": "And wrinkled lip,",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Listing · polysyndeton (“And… and…”)",
+   "body": "frown, wrinkled lip, sneer: the face is listed piece by piece, like fragments picked up from the sand. Every part shows contempt. His expression is all that remains of his character.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n14",
+   "line": 5,
+   "phrase": "sneer of cold command",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Alliteration · abstract noun · characterisation",
+   "body": "Hard “c” sounds (cold command) are harsh and clipped, like an order. “sneer” = scorn for his people; “cold” = no warmth or mercy. The noun “command” sums him up: a man defined by giving orders. A **tyrant**.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n15",
+   "line": 5,
+   "phrase": "command",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Perfectly regular line",
+   "body": "and SNEER | of COLD | com-MAND: five even iambs. This completely regular line belongs to the king’s rigid control, but his control now exists only in stone.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n16",
+   "line": 6,
+   "phrase": "Tell",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Trochaic inversion · the stone speaks",
+   "body": "TELL that = / –. The broken face is evidence: it “tells” on the king, revealing his cruelty to anyone who looks.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n17",
+   "line": 6,
+   "phrase": "its sculptor well those passions read",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Inversion (hyperbaton) · the artist",
+   "body": "Normal order: “its sculptor read those passions well”. “read” = understood the king’s character perfectly. The sculptor saw straight through the tyrant and recorded his pride and cruelty in stone.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n18",
+   "line": 7,
+   "phrase": "Which yet survive,",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Adverb · irony",
+   "body": "“yet” = still. The passions (pride, cruelty) survive; the man and his empire do not. Only his worst qualities last, and only because an artist recorded them.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n19",
+   "line": 7,
+   "phrase": "stamped on these lifeless things,",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Verb choice · contrast (alive / lifeless)",
+   "body": "“stamped” = pressed in permanently, like a seal on a document or a head on a coin, and also a forceful, stamping tyrant. The life is in the **art**, not the king: “lifeless” stone still carries his passions.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n20",
+   "line": 8,
+   "phrase": "The hand that mocked them",
+   "occurrence": 1,
+   "cat": "art",
+   "second": false,
+   "tech": "Pun (double meaning) · synecdoche",
+   "body": "“mocked” = **imitated** (copied in stone) AND **ridiculed**. “The hand” = the sculptor (synecdoche). The artist made fun of the king while seeming to flatter him. Art outlives power, and art has the last word.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n21",
+   "line": 8,
+   "phrase": "the heart that fed;",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Synecdoche · parallelism · alliteration",
+   "body": "“the heart” = the king’s own heart, which fed (nourished) his cruel passions. The balanced pair “The hand… the heart” (breathy “h” sounds) sets the artist against the tyrant in one line. The passions outlive both.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n22",
+   "line": 9,
+   "phrase": "pedestal",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Symbolism",
+   "body": "A pedestal raises a statue above the people (to “put someone on a pedestal”). Now it holds up two legs and a boast. The base has outlasted the man it was built to raise.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n23",
+   "line": 9,
+   "phrase": "these words appear:",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Volta (octave → sestet) · colon",
+   "body": "Line 9 is where a Petrarchan sonnet turns. The poem moves from the face to the **words**: from what the king looked like to what he said. The colon builds up to the inscription like a drum roll. “appear” is present tense: the words are still there.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n24",
+   "line": 10,
+   "phrase": "My name is",
+   "occurrence": 1,
+   "cat": "syntax",
+   "second": false,
+   "tech": "Direct speech · fourth voice",
+   "body": "The king finally speaks, but through a stone, quoted by a traveller, retold by a poet: the most distant voice in the poem. He introduces himself as if everyone knows the name. Now nobody does.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n25",
+   "line": 10,
+   "phrase": "king of kings",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Hyperbole · religious title",
+   "body": "A title used for God in the Bible and by ancient emperors. He ranks himself above every ruler on earth: **hubris** (fatal pride) before the fall.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n26",
+   "line": 10,
+   "phrase": "Ozymandias,",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": true,
+   "tech": "Hypermetric line (11 syllables)",
+   "body": "Every other line has 10 syllables; this one has 11. The king’s name and title literally **overflow the line**: his ego is too big for the form, just as it was too big for his own lifetime.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n27",
+   "line": 10,
+   "phrase": "kings:",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": true,
+   "tech": "Rhyme as comment",
+   "body": "“kings” rhymes with “things” (line 7): the king of kings is rhymed with “lifeless things”. A quiet joke built into the sound: he has become an object.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n28",
+   "line": 11,
+   "phrase": "Look on my works, ye Mighty,",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Imperative · trochee · direct address",
+   "body": "LOOK on = a barked order that lands on a stress. “ye Mighty” = all other powerful rulers. He is still giving commands, but nobody is left to obey. “works” = his buildings, statues and empire.",
+   "key": false,
+   "side": "right"
+  },
+  {
+   "id": "n29",
+   "line": 11,
+   "phrase": "and despair!",
+   "occurrence": 1,
+   "cat": "power",
+   "second": false,
+   "tech": "Dramatic irony · exclamative",
+   "body": "He meant: despair, because you will never match me. Now it means: despair, because **this will happen to you too**. The same words have turned against him: his boast has become a warning.",
+   "key": true,
+   "side": "left"
+  },
+  {
+   "id": "n30",
+   "line": 12,
+   "phrase": "Nothing beside remains.",
+   "occurrence": 1,
+   "cat": "time",
+   "second": false,
+   "tech": "Short declarative · caesura · the real volta",
+   "body": "Three blunt words after the boast, then a full stop in mid-line: a sudden silence. This is the poem’s real turning point. “Nothing” begins on a stress, like a verdict. “beside” = apart from this, and next to it: there is nothing else, and nothing near.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n31",
+   "line": 12,
+   "phrase": "Round the decay",
+   "occurrence": 1,
+   "cat": "time",
+   "second": false,
+   "tech": "Abstract noun · enjambment",
+   "body": "“decay” = slow rotting, not sudden destruction: time wears power away. The sentence runs over the line break into line 13, spreading out like the sand itself.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n32",
+   "line": 13,
+   "phrase": "colossal wreck,",
+   "occurrence": 1,
+   "cat": "language",
+   "second": false,
+   "tech": "Juxtaposition · echo · pun",
+   "body": "“colossal” = huge (a colossus is a giant statue); “wreck” = ruin. Its first letter echoes “works” (line 11): his **works have become a wreck**. The greatness and the ruin sit side by side.",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n33",
+   "line": 13,
+   "phrase": "boundless and bare",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Alliteration · binomial pair",
+   "body": "Repeated “b” sounds, gentler than the hard “c” of “cold command”, and two adjectives of emptiness. “boundless” = without limits: the only thing without limits now is the desert, not the king’s power. “bare” rhymes with “despair”: the despair spreads into the empty sand.",
+   "key": false,
+   "side": "left"
+  },
+  {
+   "id": "n34",
+   "line": 14,
+   "phrase": "The lone and level sands",
+   "occurrence": 1,
+   "cat": "sound",
+   "second": false,
+   "tech": "Alliteration · long vowels · final image",
+   "body": "Gentle, liquid “l” sounds flatten the line like wind smoothing sand. “level” = everything is equal now: the king is no higher than anyone. The poem ends on nature and emptiness, not on the king. **Time and nature are the real powers.**",
+   "key": true,
+   "side": "right"
+  },
+  {
+   "id": "n35",
+   "line": 14,
+   "phrase": "stretch far away.",
+   "occurrence": 1,
+   "cat": "meter",
+   "second": false,
+   "tech": "Spondee · open ending",
+   "body": "STRETCH FAR = two stresses, slowing the end to a long, empty view. No rhyming couplet clicks shut: the poem trails off into distance, and the traveller’s story ends there, leaving the king far away in space and time.",
+   "key": false,
+   "side": "left"
+  }
+ ],
+ "sections": [
+  {
+   "kind": "table",
+   "title": "The broken sonnet: rhyme scheme",
+   "key": true,
+   "intro": "Shelley mixes the two classic sonnet patterns and follows neither. Saying how and why the form is “eroded” is a top-band AO2 point.",
+   "columns": [
+    "Pattern",
+    "Rhyme scheme",
+    "Example",
+    "What it shows"
+   ],
+   "rows": [
+    [
+     "Petrarchan sonnet",
+     "ABBAABBA CDECDE",
+     "Octave + sestet, turn at line 9",
+     "Shelley keeps the turn at line 9, but not the rhymes."
+    ],
+    [
+     "Shakespearean sonnet",
+     "ABAB CDCD EFEF GG",
+     "Three quatrains + a couplet",
+     "Shelley starts like this (ABAB), but there is no closing couplet."
+    ],
+    [
+     "Ozymandias",
+     "ABABACDCEDEFEF",
+     "land / stone / sand / frown / command",
+     "The A rhyme (land / sand / command) comes back a third time at line 5, where a new rhyme should start, and other rhymes slip (stone / frown). A sonnet crumbling like the statue."
+    ]
+   ],
+   "after": "**Volta:** the formal turn is line 9 (“these words appear”), from the face to the words. The real turn is the caesura in line 12: “Nothing beside remains.”"
+  },
+  {
+   "kind": "chips",
+   "title": "Voices in the poem (frame narrative)",
+   "cat": "syntax",
+   "chips": [
+    {
+     "text": "I",
+     "sub": "the poet, l.1"
+    },
+    {
+     "text": "a traveller",
+     "sub": "l.1–14"
+    },
+    {
+     "text": "its sculptor",
+     "sub": "his art, l.6–8"
+    },
+    {
+     "text": "My name is Ozymandias",
+     "sub": "the inscription, l.10–11"
+    }
+   ],
+   "after": "Each voice sits inside the one before, so the king is the furthest away of all. The man who ordered the “Mighty” to look now speaks only through a stone, quoted by a stranger, retold by a poet. The frame **is** the argument: power that once commanded is now a story someone heard."
+  },
+  {
+   "kind": "chips",
+   "title": "From works to wreck",
+   "cat": "time",
+   "key": true,
+   "chips": [
+    {
+     "text": "sneer of cold command",
+     "sub": "l.5"
+    },
+    {
+     "text": "king of kings",
+     "sub": "l.10"
+    },
+    {
+     "text": "Look on my works",
+     "sub": "l.11"
+    },
+    {
+     "text": "Nothing beside remains",
+     "sub": "l.12"
+    },
+    {
+     "text": "colossal wreck",
+     "sub": "l.13"
+    },
+    {
+     "text": "lone and level sands",
+     "sub": "l.14"
+    }
+   ],
+   "after": "The language of power (command, king of kings, works) is answered by the language of ruin (Nothing, wreck) and finally by nature (sands). Even the spelling ties the pride to its ruin: works… wreck."
+  },
+  {
+   "kind": "techniques",
+   "title": "Every technique in the poem",
+   "rows": [
+    {
+     "group": "Metre & form",
+     "tech": "Sonnet",
+     "what": "A 14-line poem in iambic pentameter, traditionally about love or praise",
+     "example": "Whole poem",
+     "effect": "A form of praise used to mock a king"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Iambic pentameter",
+     "what": "Five iambs (da-DUM) per line",
+     "example": "“and sneer of cold command” (5)",
+     "effect": "Order and control, which keeps breaking"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Trochaic inversion",
+     "what": "A foot that starts on a stress (/ –) where an iamb is expected",
+     "example": "“Stand” (3), “Tell” (6), “Look” (11), “Nothing” (12)",
+     "effect": "Jolts the rhythm; puts force on key words"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Spondee",
+     "what": "Two stressed syllables together (/ /)",
+     "example": "“Two vast” (2), “stretch far” (14)",
+     "effect": "Heavy and slow: size, weight, distance"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Hypermetric line",
+     "what": "A line with an extra syllable",
+     "example": "“My name is Ozymandias, king of kings” (10)",
+     "effect": "His ego overflows the form"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Hybrid rhyme scheme",
+     "what": "A pattern mixing sonnet types",
+     "example": "ABABACDCEDEFEF",
+     "effect": "A broken, eroding sonnet"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Volta",
+     "what": "The turn in a sonnet’s argument",
+     "example": "Line 9; “Nothing beside remains” (12)",
+     "effect": "From face to words; from boast to emptiness"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Caesura",
+     "what": "A pause in the middle of a line",
+     "example": "“remains. Round” (12)",
+     "effect": "A sudden silence after the boast"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Enjambment",
+     "what": "A sentence running over a line break",
+     "example": "“Round the decay / Of that colossal wreck” (12–13)",
+     "effect": "The sand spreads beyond the line"
+    },
+    {
+     "group": "Metre & form",
+     "tech": "Open ending",
+     "what": "No closing couplet or neat resolution",
+     "example": "“stretch far away” (14)",
+     "effect": "The poem fades into the desert"
+    },
+    {
+     "group": "Sound",
+     "tech": "Alliteration",
+     "what": "Repeated consonant sounds at the start of words",
+     "example": "“cold command” (5), “boundless and bare” (13)",
+     "effect": "Harsh cruelty; then soft emptiness"
+    },
+    {
+     "group": "Sound",
+     "tech": "Liquid consonants",
+     "what": "Smooth, flowing “l” sounds",
+     "example": "“lone and level” (14)",
+     "effect": "Flattens the line like wind over sand"
+    },
+    {
+     "group": "Sound",
+     "tech": "Sibilance",
+     "what": "Repeated “s” sounds",
+     "example": "“sneer… stamped… survive” (5–7), “sands stretch” (14)",
+     "effect": "Hissing contempt; a whispering desert"
+    },
+    {
+     "group": "Sound",
+     "tech": "Half-rhyme",
+     "what": "A near-rhyme where sounds don’t fully match",
+     "example": "stone / frown (2, 4)",
+     "effect": "A slightly broken pattern"
+    },
+    {
+     "group": "Sound",
+     "tech": "Rhyme as comment",
+     "what": "Rhyme that links two ideas",
+     "example": "things / kings (7, 10)",
+     "effect": "The king becomes a lifeless object"
+    },
+    {
+     "group": "Sound",
+     "tech": "Long vowels",
+     "what": "Drawn-out vowel sounds",
+     "example": "“lone… far away” (14)",
+     "effect": "Slow, empty, endless"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Frame narrative",
+     "what": "A story inside a story",
+     "example": "“I met a traveller” (1)",
+     "effect": "Distance: power becomes hearsay"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Reported speech",
+     "what": "Words quoted from another speaker",
+     "example": "“Who said” (2)",
+     "effect": "Second-hand, fading glory"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Direct speech",
+     "what": "A speaker’s exact words",
+     "example": "“My name is Ozymandias” (10)",
+     "effect": "He condemns himself in his own words"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Inversion (hyperbaton)",
+     "what": "Unusual word order",
+     "example": "“its sculptor well those passions read” (6)",
+     "effect": "Elevated tone; puts the sculptor first"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Sentence length",
+     "what": "Long sentences against short ones",
+     "example": "Lines 2–8 vs “Nothing beside remains.” (12)",
+     "effect": "A long description cut down to three words"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Imperative",
+     "what": "A command",
+     "example": "“Look on my works” (11)",
+     "effect": "Authority with no one left to obey"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Exclamative",
+     "what": "A sentence ending in an exclamation mark",
+     "example": "“and despair!” (11)",
+     "effect": "A shout of pride, now ironic"
+    },
+    {
+     "group": "Narration & syntax",
+     "tech": "Present tense",
+     "what": "Verbs in the present",
+     "example": "“lies” (4), “appear” (9), “stretch” (14)",
+     "effect": "The ruin is still there, still decaying"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Dramatic irony",
+     "what": "The reader understands more than the speaker",
+     "example": "“Look on my works, ye Mighty, and despair!” (11)",
+     "effect": "The boast becomes a warning"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Hyperbole",
+     "what": "Deliberate exaggeration",
+     "example": "“king of kings” (10)",
+     "effect": "Arrogance; hubris"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Pun",
+     "what": "A word with two meanings at once",
+     "example": "“mocked” (8), “beside” (12)",
+     "effect": "Copied AND ridiculed; nothing else AND nothing near"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Synecdoche",
+     "what": "A part stands for the whole person",
+     "example": "“The hand… the heart” (8)",
+     "effect": "Artist against tyrant"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Parallelism",
+     "what": "Matching grammatical structures",
+     "example": "“The hand that mocked them and the heart that fed” (8)",
+     "effect": "A balance that weighs art against power"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Juxtaposition",
+     "what": "Contrasting ideas placed side by side",
+     "example": "“vast and trunkless” (2), “colossal wreck” (13)",
+     "effect": "Greatness next to ruin"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Binomial pairs",
+     "what": "Two words joined by “and”",
+     "example": "“boundless and bare”, “lone and level” (13–14)",
+     "effect": "A slow, chant-like emptiness"
+    },
+    {
+     "group": "Rhetoric & irony",
+     "tech": "Polysyndeton",
+     "what": "Repeated “and” in a list",
+     "example": "“And wrinkled lip, and sneer” (5)",
+     "effect": "Piles up the details of his contempt"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Visual imagery",
+     "what": "Description of what we see",
+     "example": "“Half sunk, a shattered visage lies” (4)",
+     "effect": "A broken, buried face"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Symbolism",
+     "what": "Something that stands for an idea",
+     "example": "sand (3, 14), pedestal (9)",
+     "effect": "Time and erosion; fallen status"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Personification",
+     "what": "Giving life to something not alive",
+     "example": "“passions… Which yet survive” (6–7)",
+     "effect": "Feelings outlive the man"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Archaic lexis",
+     "what": "Old-fashioned words",
+     "example": "antique, visage, ye",
+     "effect": "An ancient, epic register"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Semantic field of ruin",
+     "what": "A group of related words",
+     "example": "trunkless, shattered, sunk, decay, wreck",
+     "effect": "Power collapsing"
+    },
+    {
+     "group": "Imagery & lexis",
+     "tech": "Abstract nouns",
+     "what": "Nouns for ideas, not things",
+     "example": "“command” (5), “passions” (6), “decay” (12)",
+     "effect": "Power and time as forces"
+    },
+    {
+     "group": "Structure",
+     "tech": "Octave and sestet",
+     "what": "Eight lines, then six",
+     "example": "1–8 / 9–14",
+     "effect": "The image, then the words and the emptiness"
+    },
+    {
+     "group": "Structure",
+     "tech": "Framing image",
+     "what": "An image at the start and the end",
+     "example": "“sand” (3) → “sands” (14)",
+     "effect": "The desert surrounds and outlasts him"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Context (AO3)",
+   "paras": [
+    "**Percy Bysshe Shelley (1792–1822)** was a **Romantic** poet and a radical. He hated tyranny, monarchy and the power of the Church, and was expelled from Oxford in 1811 for a pamphlet called *The Necessity of Atheism*.",
+    "**Ozymandias** is the Greek name for **Ramesses II**, a pharaoh of Egypt (ruled about 1279–1213 BC) famous for huge temples and giant statues of himself.",
+    "Shelley never saw the statue. He drew on the Greek historian **Diodorus Siculus**, who recorded an inscription: “King of Kings am I, Osymandias. If anyone would know how great I am and where I lie, let him surpass one of my works.”",
+    "Written in **December 1817** in a friendly sonnet-writing competition with his friend **Horace Smith**, and published in *The Examiner* in **January 1818** under the pen name “Glirastes”. At the time a huge head of Ramesses II was being shipped from Egypt to the British Museum, so ancient Egypt was in the news.",
+    "**The real target:** Britain was ruled by **George III** (and the Prince Regent), whom Shelley despised. After the Napoleonic Wars (1815) there was poverty and protest at home, and kings across Europe were back in power. The warning is to every “king of kings”, including Britain’s.",
+    "**Romantic values:** nature and time are greater than human power, and art and imagination are what truly last. The poem itself is Shelley’s own “work”, set against the king’s."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Form and structure (AO2)",
+   "paras": [
+    "**Sonnet:** 14 lines of iambic pentameter. Sonnets are traditionally poems of love or praise; Shelley uses one to mock a king.",
+    "**Hybrid rhyme scheme** ABABACDCEDEFEF: neither Petrarchan nor Shakespearean, with no closing couplet. The pattern keeps slipping, like an eroding monument.",
+    "**Octave and sestet:** lines 1–8 describe the statue (what he looked like); lines 9–14 give the inscription and the empty desert (what he said, and what is left).",
+    "**Volta:** the usual turn comes at line 9, but the real reversal is the caesura in line 12: “Nothing beside remains.” A long sentence of description (lines 2–8) is answered by a three-word one.",
+    "**Frame narrative:** poet → traveller → sculptor → king. After the colon in line 2 the traveller speaks to the end, so almost the whole poem is a stranger’s story. Layers of distance turn power into hearsay.",
+    "**Metre:** iambic pentameter cracked by trochees (Stand, Tell, Look, Nothing), spondees (Two vast, Half sunk, stretch far) and an 11-syllable line 10. Enjambment across lines 12–13 lets the sand spread over the line break."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Lexis: semantic fields",
+   "paras": [
+    "**Power and royalty:** command, king of kings, Mighty, works, pedestal.",
+    "**Ruin and decay:** trunkless, shattered, sunk, lifeless, decay, wreck.",
+    "**Emptiness and nature:** desert, sand, boundless, bare, lone, level.",
+    "**Art and making:** sculptor, read, stamped, hand, mocked, words.",
+    "**Cruelty and emotion:** frown, sneer, cold, passions, despair.",
+    "**Register:** formal and archaic (antique, visage, ye, beside), lofty language for a fallen ruler, mostly told in plain, calm sentences by the traveller."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Themes",
+   "paras": [
+    "**Power is temporary:** “Nothing beside remains.”",
+    "**Pride and arrogance (hubris):** “king of kings”, “sneer of cold command”.",
+    "**Time and nature defeat human power:** “The lone and level sands stretch far away.”",
+    "**Art outlasts power:** “The hand that mocked them”.",
+    "**Tyranny:** “cold command”: Shelley’s attack on George III and all absolute rulers.",
+    "**Memory and legacy:** the king is remembered only as a ruin, a story and a warning."
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Compare with",
+   "paras": [
+    "**My Last Duchess** (Browning): two proud rulers who reveal themselves through their own words, and both use art. The Duke still controls his wife’s portrait; Ozymandias’s statue now mocks him.",
+    "**London** (Blake): Romantic attacks on those in power, both told by a first-person walker or traveller. Blake shows power still crushing people; Shelley shows power already in ruins.",
+    "**Extract from The Prelude** (Wordsworth): human pride humbled by nature. The boy’s pride is crushed by the mountain; the king’s by the desert and time.",
+    "**Storm on the Island** (Heaney): nature’s power over people. Heaney’s storm is sudden and violent; Shelley’s desert wins slowly and silently.",
+    "**Tissue** (Dharker): human power and buildings are fragile and temporary. Dharker finds that freeing; Shelley finds it a warning.",
+    "**Checking Out Me History** (Agard): who controls how the past is remembered. The king is remembered only through other people’s versions of him."
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quotes to memorise",
+   "key": false,
+   "columns": [
+    "Quote",
+    "Technique",
+    "What to say about it"
+   ],
+   "rows": [
+    [
+     "“Two vast and trunkless legs of stone”",
+     "Juxtaposition, spondee",
+     "Size without substance: what is missing is the first thing we see."
+    ],
+    [
+     "“sneer of cold command”",
+     "Alliteration, abstract noun",
+     "Cruel, emotionless authority, preserved by the sculptor."
+    ],
+    [
+     "“The hand that mocked them and the heart that fed”",
+     "Pun, synecdoche, parallelism",
+     "The artist copied and ridiculed the king: art outlives power."
+    ],
+    [
+     "“My name is Ozymandias, king of kings”",
+     "Hyperbole, hypermetric line",
+     "A title fit for God; an ego that overflows the line."
+    ],
+    [
+     "“Look on my works, ye Mighty, and despair!”",
+     "Imperative, dramatic irony",
+     "The boast has become a warning to every ruler."
+    ],
+    [
+     "“Nothing beside remains.”",
+     "Short sentence, caesura, volta",
+     "Three words answer a king."
+    ],
+    [
+     "“colossal wreck, boundless and bare”",
+     "Juxtaposition, alliteration",
+     "His works are now a wreck; only the desert is boundless."
+    ],
+    [
+     "“The lone and level sands stretch far away.”",
+     "Alliteration, spondee, open ending",
+     "Time and nature are the real powers; everything is levelled."
+    ]
+   ]
+  }
+ ],
+ "thesis": "Shelley presents human power as arrogant and temporary: the boast “Look on my works, ye Mighty, and despair!” is answered by “Nothing beside remains”, and the broken sonnet, like the broken statue, shows that time, nature and art outlast the people who believe they rule them."
+}
